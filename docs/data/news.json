@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:34:55.215Z",
+  "generatedAt": "2026-12-20T22:49:10.387Z",
   "siteTitle": "Clarity",
   "tagline": "The day's most important stories, clearly.",
   "categories": [
@@ -27,10 +27,23 @@
   "articles": {
     "ai": [
       {
+        "title": "Senate passes export-control legislation as scandal engulfs Nvidia over CEO, Chinese access",
+        "url": "https://nypost.com/2026/12/20/business/senate-passes-export-control-legislation-as-scandal-engulfs-nvidia-over-ceo-chinese-access/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T22:27:04.000Z",
+        "category": "ai",
+        "summary": "The Senate-passed bill is set to be considered by the US House of Representatives on Monday.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
         "title": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing. - The Washington Post",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0hkaG4zRndWRTExR2dxaTEwd2lTejMzc0c2dlZTVTk4UGhvN1ZVaER4UTg0VXBXLTJDcHpQWEVWYWhOLWVtWk94dFFKQXNLd3pvSGh1SFlHN1V3MlBMcEo5dFpYNUNzSHJINktac0xLNG1PYnFnYW1VLUJPVkFxZ3dnV3FsRVp1TVc3WmdIQkZXY0RYRVgtbnAzRU9KQXU4RU8tR29kbHNSVVhrV2ppWVFzU3Q?oc=5",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-20T19:25:57.000Z",
+        "publishedAt": "2026-12-20T22:23:56.000Z",
         "category": "ai",
         "bias": {
           "score": -32,
@@ -39,47 +52,152 @@
         }
       },
       {
-        "title": "Nvidia wants to rent out AI GPUs for $5 per hour to curb chip smuggling to China - TechSpot",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd0NPTGY4WmVzMjFhWmxTU1hMR0IyUGpLVlZMUXdqNldsM2JvM191V2o3TnlwcTdJOUFTSzM3RWZ6LWNDanZvSDdzNXEzSkJXVGlLWXZoVGJ5NmR0bktZbG55ZmhmYUp5aEEyNmt2SXVYYXk4dFZ1SmkzSkpfN01WRUVKazY?oc=5",
-        "source": "TechSpot",
-        "publishedAt": "2026-12-20T19:12:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Second Google engineer resigns publicly amid AI concerns - ABC7 Los Angeles",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjZVlqX2M2OWM3aFREV0NzSzJWYWo1NmtFendiQ21sOHFyRjVhR0lQejBTbUJmQlBkMFpuREx3aTNGNTlVWXc1YWhFbVA?oc=5",
-        "source": "ABC7 Los Angeles",
-        "publishedAt": "2026-12-20T18:56:39.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue - CBC",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5",
-        "source": "CBC",
-        "publishedAt": "2026-12-20T18:56:15.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "FAA officials push for AI to take over some air traffic control duties - WKRC",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORktTbGZyb3k4Q29XenNENVQtUlJsdWJySW9YZ21aNmpwZGJxVGIwWmI4cEwwUnhqMXhSYVFWeUtPQVpoZER5RG4za3dOYUxJbmZrSmhoVU84cm03WWRSSFN0c3JGREZnbDQ0ck5qMzI0TDcyazJmLU4xM0dnV2JORkFVdXk5RXdHbnh5RkpnM0lkM0IteEsxb1JoSXRSaGwzUXU2allId0s4OFdx?oc=5",
-        "source": "WKRC",
-        "publishedAt": "2026-12-20T18:56:15.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
+        "title": "Democrats rally around Timothée Chalamet’s SNL plea for AI guardrails - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYW5ORkgtbmFhbWhtNXRqc3l5czBWa2ZEUnVuSkFwdDNxdm1ZSkxzRFpIYVd4dlVtUzNMbVJnRExRYm1oYmEzdE1YelBOaG45UWNwSXN2VVNkOF91VmlUUHMxajMxSVpSN3UzNVJtMVh0UTM2QjJmOVBNcDZlS3BuNXJxR203S3UxdFY4VFYzN0ZySjUyUjhucUJRbnhzUDlzZWlrSVprM0lYZ2hOZkx2cVZjY0NWcnZ5OVlFNC1xVUZiSDNrek5paw?oc=5",
         "source": "The Washington Post",
-        "publishedAt": "2026-12-20T18:32:54.000Z",
+        "publishedAt": "2026-12-20T22:16:19.000Z",
         "category": "ai",
         "bias": {
           "score": -32,
           "label": "Lean Left",
           "source": "The Washington Post"
+        }
+      },
+      {
+        "title": "U.S. Economy and Retirement Funds Bet on AI: The $1 Trillion Gamble Shows Cracks - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejFNUnlVYURqcVdGcTlvd1kwOTNLV3JRckg2S2hiMjVua2loYnJzaWZPbndadTJXSTUwMnNpNUQtZ3hFODFGQVdWc2dJd2hVOWdfSUpSSWltTHhxcWVjbTJfdVY5Vmd6OTY2NDhkYVBkd3A5TU9nMjNMNjNZRW9zQ3UtYnhyVDBqTWV4R01n?oc=5",
+        "source": "조선일보",
+        "publishedAt": "2026-12-20T22:39:58.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "AI chip export controls pass US Senate in measure aimed at China - The Spokesman-Review",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1dLcU1WY3NXM1c5eWFuMEluV2FmbkxGN0RTZ25fUjEzck5EX3dfOGF6ZE4tVWNpRmNyeUdKNFM5SFRCUHlmV21vM3hTVVAtVGxnS1YwcmtPa0lndDBSdFNkMUZGYnFvdmx2NWRyWGpUYTB0Z28xeWtrUHZlN201TGVWSjE2OV9mWDZtUFNNcmhucld6N1FXZVBXcko0QQ?oc=5",
+        "source": "The Spokesman-Review",
+        "publishedAt": "2026-12-20T22:37:29.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Microsoft’s Satya Nadella’s says cyberattacks are entering a dangerous new era with artificial intelligence | Hindustan Times - Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRjI3cEhzUFpXYmg0U19nUEdvR0RDb2hqMDAweHdoMHQwOV9iLTZqR2tqbXU2UzJMTDlfcTRjMWltZ2ZmeEFmRExsNEtvWUxGVFMwTW4xdFBkNGxYR2g3Vl8ydUgwMWEtaGZpemRBdEhhSWdSRmd2OFFVcWZsMHNHXzVscm5Zc2hHZ1I5dFNiMGtGV1J3aE9DN1FZQnd6OHowUndpYnl1ZlN4RmRqZGNsbTJwVEJpRGIyRG1faFhCTTlxZWF6RDhaMUtYVHpzVHlWdmdwMmtVSjV1a2pwZ3YxTnMzNXRtaVQ4aF9FYXV2YUpPRUdENUc2VGxCdEx5VURmNXFDZ2x1S0HSAY4CQVVfeXFMTVZtUDQxTUhJYkdrb1M0YWJUZ0pISmdrWnZSWElGYW9YVkVtT2h6UXBsMmlZSkRpZmRfbUlKYUlFTlVBN29ZUEdBeG5CSHljdkgyWnlyQVdrRGtxQm1OU2ZUT2d1RV9kVmNwS3NFeVNicGo3QXJBREU1Unp3dFgwZ1N3TUw4S1JfRk1VcWxtUkRTQXYwekdpNFQ2YWJOTE1vakt4bFI5RXo4dzAxWGQxUFJDVllQbi1ZWk9ZT1VfZ2JIOXotYmdqaGJhU3hPc01MS0pTQnhWSmZZenkteWFsZndrZXFtenJKYWRVaTVBX1pSdVdxcnVKSlkwVEFyMlc2ZTlhNjRPVVBQQ25ldjFB?oc=5",
+        "source": "Hindustan Times",
+        "publishedAt": "2026-12-20T22:35:41.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "ASU-affiliated research papers in several fields increased 30% in two years. Is AI responsible? - The State Press",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEJPTmhJQ01ITVVkMzRuRzVaM3QxWHcxZFJIMF92X3dCcGNSSmNWZGE0Q1RNUk85cjhXV0U3MTZjdFFSV2RNc0lOSEdaX1A0ellBRW92cUpoWGZVcjBZNjBfaVlMY1lQNHlBMXRxTEpCa2ZaNDZBdWxqckw4R0tFMHFGcEFjNWJYMnFV?oc=5",
+        "source": "The State Press",
+        "publishedAt": "2026-12-20T22:32:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "AI Data Centers Delivered in Containers as Construction Delays Mount - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWVsbkpjU1ZSU3k2VFFETlBMcTJxdEpaOVdiaGRnTm84Z1ljUlBoRnRfQUswY3FxQk9hN3E1bFJwUVBXV09LU2UyNUZzbnFjcDlOeEpuMS1ybmpHX3BHRG1pVW0yblJfT3Q2NURaODBFNHNxS0tobjgyaU5tRVhSdjlPazRqUVUw?oc=5",
+        "source": "조선일보",
+        "publishedAt": "2026-12-20T22:30:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Can Frank Pallone pull off AI? - Punchbowl News",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hdEhJLV9MYVc3cjk2RnZ5a1BWZTJ3QnJmOXRyUV9sSXA1cVNxVU1UdGh6QXE5WHBsenJSTjlTelFYVHc3Z3NZRXVpcWh0Y2FIT04tTWsyMzA1N1JvUl9OVExnbG5QYUY2d1hBbg?oc=5",
+        "source": "Punchbowl News",
+        "publishedAt": "2026-12-20T22:15:17.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "New Claude Restrictions on AI Research Prompt ‘Declaude’ Backlash Against Anthropic - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM?oc=5",
+        "source": "Forbes",
+        "publishedAt": "2026-12-20T22:14:08.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "U.S. Congress Tightens AI Chip Export Controls After NVIDIA Scandal - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5",
+        "source": "조선일보",
+        "publishedAt": "2026-12-20T21:59:31.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "GOP Sen. Tim Scott warns insiders may be ‘jeopardizing’ Trump’s reputation in Nvidia probe",
+        "url": "https://nypost.com/2026/12/20/us-news/gop-pol-warns-insiders-may-be-jeopardizing-trumps-reputation-in-nvidia-probe/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T20:57:07.000Z",
+        "category": "ai",
+        "summary": "Sen. Tim Scott warned Sunday that Trump administration officials may be “jeopardizing” the president’s reputation as Congress investigates how advanced Nvidia artificial intelligence chips were allegedly smuggled into China.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0RWbG1USlpBZnV4d29GMG52WDJtaVp6OTA1ajBOdmt3bFhEZmszeXZMcVJBamM0ZldvTF9ZMnRxOGZBSGpTLWc5MXhud3pvbHR4WDBGRENiQVNoaFZIb3lfS3hGclZtT0k5dzkwWkFoRTg5UmlVcXdzVUpsa3RIckxESnZQQUNkTl9kNm42OWtCbXpTX1Y2dEVqbXRjNWFnSWR4bUVENndTZVRHZ3pN0gG0AUFVX3lxTE5mSzVhM0hES0I4YzBGYVhubnJkRzJLbVNjY2djbWtFSGpHQmlma2JWS05VNEc4THNONzk4bnBmYXh2clNVVURNVzQzNmx5cVpZWjN4dnNlNldHbTJmXzFyaV9UczE2OUtKLTY3TnpjVDQtazU3bVluZDVEWnlBSnRlcXFIeXVNRkJKNzJsRVpmeG1QdWVsQ2lEdXpyeGZYVXVpMGpUNmcyTlZ3VUNHcklCcE03bw?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "publishedAt": "2026-12-20T20:24:28.000Z",
+        "category": "ai",
+        "bias": {
+          "score": -18,
+          "label": "Lean Left",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        }
+      },
+      {
+        "title": "People voice concern over the use of AI-equipped cameras at swimming spots - ABC News & Headlines – Australian Broadcasting Corporation",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXVaLTZXMTEwcllteXJSNWNLTzRaazNlWnNZZGdsX1V1SzlQVDI1TVVWTE9EUEVQOEcyLTdHT3V3N2kxSkwxbUxnX1h5V3VqZ2JEMU9jOGszTEhST1NVbkEzREtZQXJPaE9tWVlvSzFpYVY5aU1oSkNDQndONG9RdkxlZXZ3bXktZ1djajFMS3phUjNWV0w5NFAtT21faFNJcGx5VzdCY3A3UkZHYm9B?oc=5",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "publishedAt": "2026-12-20T19:56:00.000Z",
+        "category": "ai",
+        "bias": {
+          "score": -18,
+          "label": "Lean Left",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        }
+      },
+      {
+        "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds - The Washington Post",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
+        "source": "The Washington Post",
+        "publishedAt": "2026-12-20T19:00:00.000Z",
+        "category": "ai",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The Washington Post"
+        }
+      },
+      {
+        "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
+        "source": "Bloomberg.com",
+        "publishedAt": "2026-12-20T18:46:35.000Z",
+        "category": "ai",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg.com"
+        }
+      },
+      {
+        "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails - Fox News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQmNnQm5WN1ZlR1M5UWRMbzBSTlI5dlJvRmVWN3A2MHBETjFsYlkyYkZncUJURFlscmVXU2NJOG1fa0g4MTI3bVVReTRDUjUyYnBVcDdKNThtYmNka19WeGNXWk8zRFhialFlWXR6bkx0ZEZWSXdKUE5LdU92ZkNrUGM5dV9OUExIMFJuSkp0cWxDazRQVG16TU0tc3Bpc1N5VzZ4RE0za0hzcHo2aVRPcjRsMDhuVjZWZFHSAb8BQVVfeXFMTmNmSnc5X1FtMVJZQ3JvZllkZVJoYnJES0lfWFlmMjNhbmRnQlhHUVEtUVE3ODNpUkNmZUNWSE0wb1JscmhTRlRhQTFvcl9ZYThvZ1ZBMDk2NmtIVnNjLWMwM0I4WnVLYmRXeFNjMlMteEJlRjhPT1pJbjI2cTdMbGpUZW02ZkdvYnhCNV9uZ01qWlJYVW5ZcEFTTlROUEhPOHdRZzI3VEhCZURnVFZxaExwR19FLVNLZFdmRFhkWlU?oc=5",
+        "source": "Fox News",
+        "publishedAt": "2026-12-20T18:32:18.000Z",
+        "category": "ai",
+        "bias": {
+          "score": 55,
+          "label": "Lean Right",
+          "source": "Fox News"
         }
       },
       {
@@ -186,6 +304,70 @@
         }
       },
       {
+        "title": "Hendersonville high schooler helps shape city's AI policy through revived Youth Advisory Council - News Channel 5 Nashville",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcVZpenpPT1ZFM25fLVd2bGE3RkwtOC1tek1DWkJZNjdEcEtzRzNRZDNsNDNjSDE3encxNVU5dk12UW9HWjR4UC1SYllmY2RmdkxCdEl3aXBoYVZ6VzJaN0c2YnZuM1ZPWXJtOWhrQnBYZVJ6S2ZQNk1STkVFZWt4OVhJbGxQN21TQTRJOUU5LWZtYnFXSS1pR1ppR3NabFE2d016WXhocFNpSXk1TDFtWjJTYjk3SWRXazRQSHN1WmZ6Rnhmb1ZNWg?oc=5",
+        "source": "News Channel 5 Nashville",
+        "publishedAt": "2026-12-20T21:40:56.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-20T21:07:03.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - PBS",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRGZMNGM4VmtfTmtQM1R1czlwUzNfZlJNSjNWMm5nOWZvRk5HMGszcHBscVdVdUE0X0J5cjNpZC1xVWNYN1doLXZ0Q0V4LXpyLVlfaXpUOVpKZFpoSDgzUUJuNThaNnN6eHlEZGpEQlR5R0FScThUZTFCUldPaXlKMHlIRWZibWtpREc0UHVFcl9MM2paRDU2c1lDc05xTmwwdUxPYkdsbnlXUEl0enRnRjF5c3RwaHRVQ3V3Q0hn?oc=5",
+        "source": "PBS",
+        "publishedAt": "2026-12-20T21:03:37.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "How Artificial Intelligence is Finding its Place in Commercial Real Estate - Realty Plus Magazine",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ003WnNKQjl3MWJBSXY2ZmxVQTk1bU5HamJTZnJPaGdNalZCQmlSYlhqRTBDUjJIeEdkUGtuVHVMZHRoczZVUWN6dHhKTUJ1bmxLaDIwYXhlb0tJSDJ1d3JsNktJUFNLa1pGaUp4TWluUm9CQ1Z2WXBfTGVqRWxhZkxscFJ0VGhTSUpVbE9NN05mazM4ZXRhUFB3VXJNU2xha0tGNGM5X3U4YkhjS0wxbzZLeGhRWnR5VEU0emRVd0prUTU5?oc=5",
+        "source": "Realty Plus Magazine",
+        "publishedAt": "2026-12-20T20:41:08.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue - CBC",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVE4eC1ZLUJWRllMUnNucndteEVVazBxQWNtR2doM0RpSHM3ZUR5eG0tZDJZdHdBYmpLYTllZmZXMm9aWktUczlzLXFsM1ZiOFM4bXJZVERFSDRDLTRqYWgxZjVUeVFtcGItNGFNR2ZkeG5ka1lzeWY0S0l2TUNrTmdWYXNiNTJ3eUlGS1ZlMXNkS3R3OGc?oc=5",
+        "source": "CBC",
+        "publishedAt": "2026-12-20T20:28:57.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "AMD Powers America’s New AI Supercomputer: Can It Challenge Nvidia in 2027? - Coinpaper",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSnJlTjB3Q2Q3RWx3eEVob3MwZF9qMGVYQm9URVJpYV9JQmg2MHNERHRWY1J2eWNFUXU0dHBPeHFFRXR2OHItWldGV0FZY2ZlNk5FRDNkdWRUR2pHcVBBMktiMkxfMjl5bzFndGhTbFk4Sld4NzlXZEM2NWV5WksyS2dUelR0ZGdDV25aNXRGSl9YMWlmNkpKd3dyS0czWFlHczBF?oc=5",
+        "source": "Coinpaper",
+        "publishedAt": "2026-12-20T20:20:51.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Indian-origin researcher quits Google, warns of ‘AI Chernobyl’ - The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSlhDSGZfZHltdEhDZE9jSUV1MHNFV29NQm5NbnZteWVmSWU0bFdCdUpiNnRBdFlrTk1FQzlxTEFWOHBDdU9kX3dfQjlOcG45MURJQkI5N2poeG5XT09WU3dqN3ZfdDRnVXhHSFVrOHhvc2U4Tk9rMnQtSl9sSUktb0U3Z0Z3RGM1c3ZWazZZOENqNlFQR1VCM0xMb2IwN1RLeUFvN3FDUDhCN1RBTUcyc293cjZGbmVlVFpWbE9CUVBzYkNNYW5lNzVn0gHPAUFVX3lxTE9ldDZsRmFvT3RkR3UtV2xEN0RLc19jZFhBa0pDcjk2TklTZVhoX1c0NHU1T0YyZnlrOTFWbS00RVR5UkNiOXdvMW96RVNpemR3Ym5Pc0Z0akYyQkt5MUFxTDJIYkdLV0VBRjFGQnNsSlhZZXlNdW95UTM2R3RIMzNEMjREdncxM2NLM2RwRW1lYkhDOWlkN1pBUTBRbGVBcjltMVpVcmg3X2lIQTFyWHZyMEhIcUNTcVZ6RExfb2hTYWhWS0Uya25kOUZmUmtMNA?oc=5",
+        "source": "The Times of India",
+        "publishedAt": "2026-12-20T20:16:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Bitcoin Mining vs. AI Mining: Can Nvidia GPUs Create a New Source of Crypto Income? - Coinpaper",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeTJEWGllQ1FqQnR1OFBDVWkwQVNOR3g4ZE5IbU9RQXVxOEQxQUU3MzhzbG50UVc2OERJQTdxdDlQUWpYYm9JZmJ6Q2lldEtLRGNKeWI1dk5iLUNIcXlGdkNKdWV3TTNrV3p1bHU4c1A0TFM2Rk5BUzZZMHBfQUxGTGZNSGNxaS1yRkNNSjc2TzF5S0p6alk1ZVpqM0lxNFRkRzdVSmxkMjdPUmxGc0E?oc=5",
+        "source": "Coinpaper",
+        "publishedAt": "2026-12-20T20:10:51.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
         "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
         "url": "https://www.bloomberg.com/news/videos/2026-12-20/senate-passes-bill-to-tighten-ai-chip-export-controls-video",
         "source": "Bloomberg",
@@ -221,19 +403,6 @@
           "score": -48,
           "label": "Left",
           "source": "CNN"
-        }
-      },
-      {
-        "title": "Lawmakers must urgently protect healthcare data in the AI sandbox",
-        "url": "https://thehill.com/opinion/healthcare/6291047-health-care-ai-regulatory-sandboxes/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T16:00:00.000Z",
-        "category": "ai",
-        "summary": "Across much of the country, there is remarkably little comprehensive legislation establishing the guardrails for AI in clinical practice.",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
         }
       },
       {
@@ -299,102 +468,6 @@
         }
       },
       {
-        "title": "Nvidia to help develop research centre with Israel's Sheba medical center - Yahoo! Finance Canada",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTAxa3JvMUJGZTRsUHJxak5IejVfUkU5ejZGQXlwZV9LeUYwblppNzVLaHFmVjFhUGZ5SVVNdEI3QV93NldPRzFJVzE3UVhZdFRmbzZ4RVN3TVFoUnJlMGRqNVNUbDduck5MRVFvOEF2eTRFMFpMUjRsSk9ha0loRWN2RDItRlhEZFN2aQ?oc=5",
-        "source": "Yahoo! Finance Canada",
-        "publishedAt": "2026-12-20T18:33:50.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
-        "source": "CNBC",
-        "publishedAt": "2026-12-20T18:14:56.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "China’s AI industry is in a dark mood - Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFBPZkE0b3VSdVRoX1lUaDVDRG9HbWd5QWVXaDFXYnBKaXQ1dWxTR2V4ZXVqTFVOOU1Bd1lUY2tkU2J0ZWo0YTYwN1B4b0l3UWc4N21BZmdwZEhjclNXeDc1eVU0b3JGZUx5aHdMX2tqQmtPTUg2UEl6NVpwcnBCOV92bkE?oc=5",
-        "source": "Financial Times",
-        "publishedAt": "2026-12-20T18:00:01.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
-        "source": "CNBC",
-        "publishedAt": "2026-12-20T17:39:54.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGJyV1UwV3RlYzZlZUpidFZ0b2NULTlFMUQxWlVjOTEwQUhMZHJ2eVRWUGtsM1pUWkViMGdpcHhMNk5OOTZQb09vWHNkb3RiMzJaVHRhbGowT2VFOXpDLXh6cFNTaWRFb3R0V1B4LWRVRDNBakxGVkRUWHlUMkNKbWZGSVZqaV9TVEVXWXB3ZVlJMXlKZFVBT3F4S0FpZC11enMtYVFKbjhXT3lLRmJUenFiWkM2OWtUYk5wV3ZYUGdyb3VRSElhNQ?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-20T17:30:01.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "How should NYC prep for an artificial intelligence boom or bust? - Gothamist",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk1qVE10TWg2bVNUWEZNRE14c2Vtd1FJbGNiNnNxVnBpR1pGamdBaVFKZkVTQ1ppSWg5eE5CdldCaVAzaXR2OWdHdzZIS2NUaUFmT3VtakNiblQ4UnhSdEJNSUlCU3k4ZlVhV0RLMTM2OU1DM0I1ZnRjS0ZDdk5KWTdZcXZPckFxMHkxeGJKQzdYLWVX?oc=5",
-        "source": "Gothamist",
-        "publishedAt": "2026-12-20T17:29:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways - TIKR.com",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU1VLZFgwNnRKM2lvWTBLZ0xLZE1JN3MzamdTRmRWZnJIUl9KbVZ4bTFITURtNmdZN2YwdEo3LUExb0FmSU1UNHp2MUlMcm84TlpLMGFncWJrRGp0M2U2dmlQUnExV2UtRHB3T3o1TERJZTdPVGNHNF8yZTF2SFE4Ml9PbFlCaEpuS3hHZ09DdUZPX1BJNVQ2YndVLXdVZy1zYjE5emJUbUZSQU01cDBVUThiT1JxdDN5NTZhTkZ3R0t3Y2hSLUtNZkV3?oc=5",
-        "source": "TIKR.com",
-        "publishedAt": "2026-12-20T17:15:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Egyptian justice proposes international framework to humanize Artificial Intelligence at UN Forum in Nairobi - Ahram Online",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RMnhIR1BrSWw1R3QtSnNMSF8yUjdFVmVGVm1lZ2RsdFR3OVlPZk9VZkEtS0J6V3FWa2pfVnpVVk1JQzlqdWJjOTFVVEQ0dXdWRHFlUUxGUXI?oc=5",
-        "source": "Ahram Online",
-        "publishedAt": "2026-12-20T17:03:08.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaXV0TWd0XzhwLUw2aHJqTklMTi1KbXplUVRUclNLcGVJVFJ2Q0EyMlFma3NJYTNabkZzZHo5eTNPY1Z0blJMVTFnYVZ1SkxDZHF0QlNKUm9zMk1QN2ZGTjdhLVd2cFR5VzFHdk5ib1ZRbzFtXzcwNnYyRzhsbzN0WDJ4SzcxV2t4S180MlBjbkJ2bWJIclFBb3FZM2E?oc=5",
-        "source": "Nasdaq",
-        "publishedAt": "2026-12-20T17:03:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Four States Sue to Halt 'High-Risk AI' - Tech Policy Press",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92ZFJwM1FnckJHR3ZoX2pHVXZoMy0wWW5ySExuckt6V09OaTdlRUE1M3VTUXo3WnhyZ0ZnRjgxRU5uclhma1ZSdDhOejBWeXBsNU5yZC12RnlqYzdlUzJwa1lLSEM1akkwZXBVOTZlR285SU9D?oc=5",
-        "source": "Tech Policy Press",
-        "publishedAt": "2026-12-20T17:00:19.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "‘Protect public privacy’: Portland City Council moves forward with AI moratorium - KOIN.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXzl6SW1IVmJIRVZoNkdDc1ZraTVPZU5lTnhBX0MyUmdrVDViMVFXeEVJekJLdlF1bWF0cXM4Y2YzckV0M1RyWkpvMnhTN1ExbEVycDU4VEVROEw2VXcwQVozV1k0eURSWGtKWFBmZjBiMXFLaWk2MzEzOVd2cWNBR3hyQk5QanVBVjFWT3pCZHZIdjd5bWdwUnZCM3pldzJrV0NraFp1MjFxV2VHMThOQTc5NNIBuAFBVV95cUxOOTVfQUJKdTBUb0RTSzZXa3FoZ0tUTXcycTJCblNHaTljMnE4YW82MGxiNmc0TkNKNDlqWDRCZjNJa3g0NHl5TzdRMlMxNDc0YVNSX2NzaEVLSTVqQjRpWXZLQWVLU1RwRDdUWTJibzI4Zkk0QjNKNXdneTFfcENibktBR3JCWl83Tk5WUGY2cE85cFNYQnNlZlJJTGIxbTNJVDE3UEwtamRqbWVqTUNsMEp3OWNmMEZS?oc=5",
-        "source": "KOIN.com",
-        "publishedAt": "2026-12-20T17:00:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "California lawmakers could take action on AI within a matter of months | CA Politics 360 - KCRA",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZEU5UVdYc1pVVktlVkVKdjdHZEdabHlVaFhKZFM4ZkxLLWZ6ZFNtc0p6a1lmMmdDY3VKWU9PZ0QtTXRmb0RIY1ZndU5aeVhfVnl6Y2RSeGVBdWxOeTlnS19oV1VUZlhFb0VFZ0RqV3VuX0ZGN1hLUS1tVGJvekxWVk9NYW5TZC1WZ2c?oc=5",
-        "source": "KCRA",
-        "publishedAt": "2026-12-20T16:25:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
         "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
         "source": "Bloomberg",
@@ -408,15 +481,15 @@
         }
       },
       {
-        "title": "Timothée Chalamet calls for AI guardrails during Saturday Night Live end speech - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzJZb1d4XzJiRDZWc1NSajJfNVRDUDhnM2wySUx4VUptV1VmRHVSZEpFRjNCSUdURDZFbTBvRktWZ3NyLXkwSVF2OVRRQ21SRVJyS2Y2UG5YdHNHU2lPUWNaWDRoa1g0ektVODUzeGRxQ2Itb2VucXNzWDkxeG4yOTBQZnp1SVNFYVhyY1Nn?oc=5",
-        "source": "CBS News",
-        "publishedAt": "2026-12-20T12:43:00.000Z",
+        "title": "Walmart Heiress Speaks Out About Her Fears for Humanity - Bloomberg",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTVaMlpDT2x5ZGpIXzUzOV8yN0drUzA0VFZUcXRESWZaNjJuVjJxbU4zYVk0aXZuQ09EZERKSjVPUjdVZEpiMmVTNWtzenFJRE5GckJBdFJTOVJWUUNheTJvSDgtdjVtV0tyMWR2cEVGdnNKdHlTMWJPVEpRal91ODBwSUF5Rlp0c29nZGJNb3RYM2ppc3RqeEZKdDZ5bS1VTHhhNDRoSUlyQQ?oc=5",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-20T12:00:00.000Z",
         "category": "ai",
         "bias": {
-          "score": -18,
+          "score": -12,
           "label": "Lean Left",
-          "source": "CBS News"
+          "source": "Bloomberg"
         }
       },
       {
@@ -432,18 +505,6 @@
         }
       },
       {
-        "title": "Opinion | How Can A.I. Be Moving So Fast and Changing So Little? - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeFgtZnhoeG90MUhvSmpkSGNJTUF0VzNrakhRQVR5UkJ5aDFRR0JJMVVFZkE3djAzclJsYXBoenRpUzlCNkJPMzdpMjVWYmpTTWhZVzZXa2twdzl6ZjliZnhieG52LU9VOU84OGN5TkdNVms5aEVudE00cmVNeGJ3cXd1NGd1dXdtek1nWEdFMHhHdlJ0SXc?oc=5",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T06:00:12.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
         "title": "Trump admin’s clumsy Nvidia moves are more crony than capitalism — and have crippled its stock price",
         "url": "https://nypost.com/2026/12/19/business/trump-admins-clumsy-nvidia-moves-are-more-crony-than-capitalism/",
         "source": "New York Post",
@@ -454,43 +515,6 @@
           "score": 52,
           "label": "Lean Right",
           "source": "New York Post"
-        }
-      },
-      {
-        "title": "AI bot phone calls are turning the tables on call centres - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51bDhEb0hST01jdHBpY3hHVU5ObDRZMDVLd1ZWOHpNNC1YN0JFdlNPRE0tdENrQ3dfMUhfY3A3UUt2dlFIcTNRU3YwVDZfVzRGWGFqS09XNk5seVE?oc=5",
-        "source": "BBC",
-        "publishedAt": "2026-12-20T00:40:33.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC"
-        }
-      },
-      {
-        "title": "I asked an AI bot to make my phone calls. Here's what happened",
-        "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-20T00:40:33.000Z",
-        "category": "ai",
-        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
-        }
-      },
-      {
-        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5",
-        "source": "BBC",
-        "publishedAt": "2026-12-19T23:05:29.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC"
         }
       },
       {
@@ -520,18 +544,6 @@
         }
       },
       {
-        "title": "California cops caught circulating bogus AI-altered suspect photos with details that never existed - New York Post",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVTRma1AwMGVkcFAxVFpSdFhvWTZCU0hHUTdBZ1pGWDg3a21hVTlOWEsyekhBOWw3SFpqOXZCU19lTEVadEV6U2o1bDRzN0lsZ3FNbjl4dG10Ni1jZ3g1OHIyR3ZINE1qWGZMcnBBdTF2SmpveXdMX0k2c0I0Nklac242cENqZW1Cbk5RYWtDZ1AtSHR0VVkta2FFWXUyWGtRX2FvZVBRNFVwUTdF?oc=5",
-        "source": "New York Post",
-        "publishedAt": "2026-12-19T20:19:00.000Z",
-        "category": "ai",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
         "title": "GOP Sen. Justice: Need 'Every Safeguard in the World' on AI",
         "url": "https://www.breitbart.com/clips/2026/12/19/gop-sen-justice-need-every-safeguard-in-the-world-on-ai/",
         "source": "Breitbart",
@@ -543,29 +555,29 @@
           "label": "Right",
           "source": "Breitbart"
         }
-      },
-      {
-        "title": "Gutfeld Proposes a 'Second Amendment for AI'",
-        "url": "https://www.breitbart.com/clips/2026/12/19/gutfeld-proposes-a-second-amendment-for-ai/",
-        "source": "Breitbart",
-        "publishedAt": "2026-12-19T15:12:07.000Z",
-        "category": "ai",
-        "summary": "On Friday's Fox News Channel \"Gutfeld,\" host Greg Gutfeld argued for a Second Amendment approach to artificial intelligence (AI) that would limit a government monopoly on the technology. The post Gutfeld Proposes a ‘Second Amendment for AI’ appeared first on Breitbart .",
-        "bias": {
-          "score": 78,
-          "label": "Right",
-          "source": "Breitbart"
-        }
       }
     ],
     "political": [
       {
-        "title": "Pentagon was ‘reluctant’ to meet with Democrats on failed defense bill, Kennedy says",
-        "url": "https://www.washingtonexaminer.com/news/senate/4840965/pentagon-reluctant-meet-democrats-defense-bill-kennedy/",
-        "source": "Washington Examiner",
-        "publishedAt": "2026-12-20T19:26:18.000Z",
+        "title": "Epstein files contain ‘embarrassing’ material about Trump, Melania: Massie",
+        "url": "https://nypost.com/2026/12/20/us-news/epstein-files-contain-embarrassing-material-about-trump-melania-massie/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T22:48:04.000Z",
         "category": "political",
-        "summary": "Sen. John Kennedy (R-LA) said Sunday that the Pentagon was reluctant to meet with Democratic lawmakers during negotiations over the annual defense policy bill, arguing the lack of communication may have contributed to the legislation’s failure to advance in the Senate. Speaking after the Senate fell short of the 60 vot",
+        "summary": "Photos from the 1990s and early 2000s have shown the Trumps with Epstein and his convicted sex-trafficking gal pal Ghislaine Maxwell at several parties, but their ties are said to have been severed sometime in the early 2000s.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "Minnesota senator says Border Patrol agent charges ‘not about politics’",
+        "url": "https://www.washingtonexaminer.com/policy/immigration/4841008/minnesota-senator-agent-charges-not-about-politics/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-20T22:37:10.000Z",
+        "category": "political",
+        "summary": "Sen. Tina Smith (D-MN) defended the recent charges brought against the Border Patrol agent who allegedly killed activist Alex Pretti in Minneapolis last February on Sunday. “Minnesota will get accountability even if the federal government refuses to do any investigation,” Smith said while speaking with Kristen Welker o",
         "bias": {
           "score": 48,
           "label": "Lean Right",
@@ -573,25 +585,347 @@
         }
       },
       {
-        "title": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails",
-        "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-20T19:20:15.000Z",
+        "title": "Dingell criticizes Newsom over understanding of politics",
+        "url": "https://thehill.com/homenews/house/6293756-debbie-dingell-criticizes-gavin-newsom-presidential-run/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T22:26:11.000Z",
         "category": "political",
-        "summary": "AAA data shows regular gasoline at $3.34 a gallon, the lowest since early March, as a 12-week slide in gas prices arrives just as holiday travel ramps up.",
+        "summary": "Rep. Debbie Dingell (D-Mich.) declined to back a potential 2028 presidential run from California Gov. Gavin Newsom (D), saying she didn’t believe he understood politics. “I'm not the biggest Governor Newsom fan because I don't think he understands politics, and I would encourage him. Like if you're going to campaign in",
         "bias": {
-          "score": 50,
-          "label": "Lean Right",
-          "source": "Fox Business"
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
         }
       },
       {
-        "title": "NFL week 15: Bengals v Panthers, Browns v Giants, Ravens v Steelers, and more – live",
+        "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
+        "source": "NPR",
+        "publishedAt": "2026-12-20T22:23:28.000Z",
+        "category": "political",
+        "summary": "NPR's Felix Contreras talks with Dan Diamond, a Washington Post reporter, and Shrai Popat, of The Guardian, about a surge in productivity in the GOP held Senate just before a Democratic majority takes both chambers of Congress.",
+        "bias": {
+          "score": -25,
+          "label": "Lean Left",
+          "source": "NPR"
+        }
+      },
+      {
+        "title": "One Shot Dead in Lebanon’s Beirut as Hezbollah Protests Continue",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/one-shot-dead-in-lebanon-s-beirut-as-hezbollah-protests-continue",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-20T22:19:03.000Z",
+        "category": "political",
+        "summary": "One man was gunned down and others injured in Beirut after Iran-backed Hezbollah staged an anti-government rally in the Lebanese capital, where the militant group has been protesting almost daily for weeks.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-20T22:08:55.000Z",
+        "category": "political",
+        "summary": "Giants hold NFC East edge with win over Browns Jaguars, missing Lawrence, clinch AFC South Saints rally to end Buccaneers’ playoff hopes The Steelers and Ravens added perhaps the oddest chapter to one of the NFL’s most bitter rivalries, playing to a disjointed tie in Pittsburgh. The Steelers (8-5-1) remained a half gam",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Democrats, after huge midterm victories, worry about over-promising to voters",
+        "url": "https://thehill.com/the-120/6292210-democrats-house-senate-plans/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T22:00:00.000Z",
+        "category": "political",
+        "summary": "Democrats have big legislative plans in the next Congress, when they’ll control both the House and Senate. But some are also worried about overpromising to voters in ways that could backfire in the next elections. The Democrats’ midterms message centered around vows to lower consumer costs and rein in political corrupt",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "This week on the Hill: House holds last votes of the year",
+        "url": "https://thehill.com/newsletters/this-week-on-the-hill/6292446-house-scheduled-ai-chip-votes/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T22:00:00.000Z",
+        "category": "political",
+        "summary": "The House isn’t out for its two-week holiday break –– well, at least not yet. While the lower chamber was ready to jet off last Thursday, GOP leaders, in a surprise twist, scheduled votes on Monday at 4 p.m. The lower chamber will take up an AI regulation and chip export controls package under a...",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "Video: JD Vance Heckled at Turning Point Conference - The New York Times",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNWdLdlRBMVpWd2VFamk2dkwyYzZDdF9jaDdOdDNzU3JCMGlQSkI4YnRiM05GMXNGN09scWw2bkpEZ20tY1FJb25QS2h3T3ZYSFBlVUQ0Ry1iSUJpWTB0MmxVUVlPWmlMWWZibHhMZGlqa0JqM1o0a0haSjE1MmVPTGpiZ1lMSV81VmQ2RTZTcVJQYnlqcEVERllfbWJuU2VYTXgxblNPTE41cU0?oc=5",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T21:56:52.000Z",
+        "category": "political",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "JD Vance Heckled at Turning Point Conference",
+        "url": "https://www.nytimes.com/video/us/politics/100000011349226/jd-vance-heckled-at-turning-point-conference.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T21:56:39.000Z",
+        "category": "political",
+        "summary": "A year after Charlie Kirk’s widow endorsed him for president at Turning Point’s AmericaFest, Vice President JD Vance was met with hecklers and mixed reactions at the event. Our political correspondent Emily Davies was in attendance.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
+        "url": "https://www.foxnews.com/politics/attorney-cancel-andrew-jackson-leads-group-gave-1m-obama-presidential-center",
+        "source": "Fox News",
+        "publishedAt": "2026-12-20T21:55:45.000Z",
+        "category": "political",
+        "summary": "Graham Grady, who leads the push to rename Jackson Park for Jesse Jackson, chairs a foundation that gave $1 million to the Obama Presidential Center.",
+        "bias": {
+          "score": 55,
+          "label": "Lean Right",
+          "source": "Fox News"
+        }
+      },
+      {
+        "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWVkZ1doTXpPN0VHdGdncWI5LVZ5anFzdzcyQk05bWRfWWFRd3U3TmExR1FmcHlpYnJyYng2UnVTaVNfWnplYzA3X3RfdWRScUxvTzg3UlZ0djdwOHdUWEZ4bnpNcXg0cXcwM2lIV3hVTE9pVWZQMWVBekdxMkExd04zNjhoUDJwX2h3ellWMVpZNmVYNzJBb3Y3QVdGZkt0c0FDclJlTGdlMjF4SDZQV0h1Vi1pb0JiN2doYg?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T22:35:14.000Z",
+        "category": "political",
+        "bias": null
+      },
+      {
+        "title": "Incoming Senate Armed Services chair says Trump must consult Congress before any military action in Cuba - ABC17NEWS",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVlRaWmQ4bkduZm5iUEhCMkpLTWpwdllzbWFDOE02dEtiVTJvYWk1bFJuNkE0azM3TzdkSWFRei05NThOZjVxZnl1aVRDdjRwblhmaDNBckdlMktEZS1Yb3ZXRGlXZmlpVmtVRzBFWTNjT05ZQTRpZzMteFEyQ0VUZWVuQ2dLQXV2a0p3LVg0MXp6WWlTU1FsVWxFWGU1cm1uWWl6UVdWQzhnTjdsQzc4MVVWWTRLQ2hvZmhLMUxrV29TakxHVTd0Z3R2eWhCOVhqOXZ6VDJxeG5BVXpwb1lYNEtfWWxKTEZjWFhLTl96QV82NzNuYkRmNnlEemlsOW1jMFJiM0JUS3gya1Q4VEE?oc=5",
+        "source": "ABC17NEWS",
+        "publishedAt": "2026-12-20T22:21:26.000Z",
+        "category": "political",
+        "bias": null
+      },
+      {
+        "title": "Marco Rubio’s secret 2028 prediction warns of bad news for the entire Republican Party - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc3hySXluZ0tHTWpwdFY4N2EtWmMzRVZnN1FFZXZvd1U1ZXRfdHFJMzJHMDdmU0RNQ1VCcTNlNU5DNF8tRnBnUm83d2hLS0taeWNrbXZQZ1lTUm5nNUFublRJVExybXFVOWJZRVJnV2otSmVNbFpKNVF4MHZIenZMV3FIQmhyZ2NJQWZHWkRyY2NaQU43aTBIdkJkVWlHQnlLM3JZR3pOVG9yVTE4Nm9tVGc2QS0?oc=5",
+        "source": "The Independent",
+        "publishedAt": "2026-12-20T22:14:00.000Z",
+        "category": "political",
+        "bias": null
+      },
+      {
+        "title": "Colombian immigrant delivers brutal breadline warning to the new socialist leaders of his beloved California city",
+        "url": "https://nypost.com/2026/12/20/us-news/burbank-man-warns-dsa-council-of-bread-lines-with-new-policies/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T21:48:56.000Z",
+        "category": "political",
+        "summary": "A Colombian-born Burbank businessman gifted the city’s socialist-majority council a bread basket, warning of future breadlines in Burbank.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "NFL week 15: Panthers clinch NFC South with Bengals demolition, Jaguars take AFC South, and more – as it happened",
         "url": "https://www.theguardian.com/sport/live/2026/dec/20/nfl-week-15-bengals-v-panthers-browns-v-giants-ravens-v-steelers-and-more-live",
         "source": "The Guardian",
-        "publishedAt": "2026-12-20T19:20:02.000Z",
+        "publishedAt": "2026-12-20T21:46:40.000Z",
         "category": "political",
-        "summary": "NFL updates from the 6pm GMT / 1pm ET kick-offs Bills battle past Bears to clinch AFC East | Mail Graham TOUCHDOWN! Colts 0-7 Titans 10:33, 1st quarter C Ward to E Ayomanor for 10 yards A Szmyt 27 yard field goal Continue reading...",
+        "summary": "The Carolina Panthers clinched the NFC South with a stunning 45-20 win over the Cincinnati Bengals while the Jacksonville Jaguars claimed the AFC South crown TOUCHDOWN! Colts 0-7 Titans 10:33, 1st quarter C Ward to E Ayomanor for 10 yards A Szmyt 27 yard field goal Continue reading...",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
+        "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T21:35:59.000Z",
+        "category": "political",
+        "summary": "The Senate confirmed President Trump’s pick for surgeon general, Nicole Saphier, on Sunday in a 50-47 vote, ending a nearly two-year vacancy after the upper chamber rejected previous nominees. Saphier, director of breast imaging at Memorial Sloan Kettering Cancer Center-Monmouth and a former Fox News contributor, is a ",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+        "url": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T21:08:29.000Z",
+        "category": "political",
+        "summary": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+        "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T20:59:44.000Z",
+        "category": "political",
+        "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
+        "url": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T20:48:10.000Z",
+        "category": "political",
+        "summary": "Wisconsin Health Secretary Kirsten Johnson on Sunday said that the number of reported measles cases in her state have been undercounted, and she encouraged people to get themselves and their children vaccinated as cases surpass those seen in Pennsylvania. “We are doing everything we can, working with our local health d",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "Senate’s new rule bans randy pols from having sex with staffers: ‘Gallego rule’",
+        "url": "https://nypost.com/2026/12/20/us-news/senate-bans-senators-from-sex-with-staff-in-new-gallego-rule/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T20:47:29.000Z",
+        "category": "political",
+        "summary": "The US Senate unanimously agreed to a new rule Sunday to ban members of the upper chamber from having sexual relationships with any employee. “Most Americans would be surprised to learn that today, nothing in the Senate rules stops a senator from dating staff, interns or other Senate employees,” Sen. Katie Britt (R-Ala",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "Ford Recalls 343,122 Mustangs Due to Airbag Problem",
+        "url": "https://www.breitbart.com/economy/2026/12/20/ford-recalls-343122-mustangs-due-to-airbag-problem/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-20T20:45:48.000Z",
+        "category": "political",
+        "summary": "Ford is recalling over 300,000 of its Mustangs in the United States due to an airbag issue that could result in injury. The post Ford Recalls 343,122 Mustangs Due to Airbag Problem appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "These 7 senators voted to sink Trump nominee who attacked McConnell",
+        "url": "https://thehill.com/homenews/senate/6293650-seven-senators-sink-trump-nominee-who-attacked-mcconnell/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T20:44:53.000Z",
+        "category": "political",
+        "summary": "Seven Republican senators voted Sunday against President Trump’s pick for U.S. ambassador to Colombia following the nominee’s attacks against Sen. Mitch McConnell (R-Ky.). Republican Sens. Shelley Moore Capito (W.Va.), Susan Collins (Maine), Joni Ernst (Iowa), Lisa Murkowski (Alaska), Thom Tillis (N.C.), Roger Wicker (",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "Jim Banks: 'I'm Outraged' by the Senate's Inability to the NDAA",
+        "url": "https://www.breitbart.com/clips/2026/12/20/jim-banks-im-outraged-by-the-senates-inability-to-the-ndaa/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-20T20:42:44.000Z",
+        "category": "political",
+        "summary": "During this broadcast of Fox News Channel's \"The Sunday Briefing,\" Sen. Jim Banks (R-IN) said he was \"outraged\" by the Senate's inability to pass a National Defense Authorization Act (NDAA), ending a 65-year streak. The post Jim Banks: ‘I’m Outraged’ by the Senate’s Inability to the NDAA appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "Senate fails to pass defense bill, breaking 65-year streak as lawmakers head home for holidays: ‘Running out of bullets’",
+        "url": "https://nypost.com/2026/12/20/us-news/senate-fails-to-pass-defense-bill-breaking-65-year-streak-running-out-of-bullets/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T20:37:08.000Z",
+        "category": "political",
+        "summary": "The Senate broke a 65-year streak of passing its annual defense authorization bill, leaving a massive military funding package in limbo as lawmakers head home for the holidays.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "Israeli PM Eisenkot decries violent anti-government protests that left dozens injured",
+        "url": "https://www.washingtonexaminer.com/news/world/4840980/israel-eisenkot-violent-netanyahu-protests/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-20T20:33:55.000Z",
+        "category": "political",
+        "summary": "Israeli Prime Minister Gadi Eisenkot condemned escalating violence during anti-government demonstrations across the country over the weekend. On Sunday, Eisenkot called for restraint and national unity as protests continued to spread across Israeli cities, leaving dozens injured, including at least 43 police officers, ",
+        "bias": {
+          "score": 48,
+          "label": "Lean Right",
+          "source": "Washington Examiner"
+        }
+      },
+      {
+        "title": "'Let It Rip': Kennedy Calls for Full Release of the Epstein Files",
+        "url": "https://www.breitbart.com/clips/2026/12/20/let-it-rip-kennedy-calls-for-full-release-of-the-epstein-files/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-20T20:30:46.000Z",
+        "category": "political",
+        "summary": "During this week's broadcast of FNC's \"Fox News Sunday,\" Sen. John Kennedy (R-LA) argued for the full release of the Epstein files, but with some caveats. The post ‘Let It Rip’: Kennedy Calls for Full Release of the Epstein Files appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "New White House staffer Caroline Wren publicly mocked Trump in 2012 tweets",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-20T20:29:16.000Z",
+        "category": "political",
+        "summary": "Communications aide offered biting criticism of Trump during 2012 election, before becoming ‘a true Maga warrior’ Caroline Wren – a newly appointed White House political and communications staffer, hired to work alongside new press secretary Mike Waltz – is “ a true Maga warrior ”, according to the Donald Trump ally St",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+        "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T20:14:51.000Z",
+        "category": "political",
+        "summary": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Mike Johnson defends decision to override Trump veto of Epstein files bill",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-20T19:52:11.000Z",
+        "category": "political",
+        "summary": "Outgoing Republican speaker says ‘equities of House needed to be respected’ after 415-5 vote to reverse veto After Congress defied Trump, what happens now with the Epstein files? In one of his last moves before stepping down as the US House speaker, Mike Johnson , a staunch Donald Trump ally, defended his decision to o",
         "bias": {
           "score": -55,
           "label": "Left",
@@ -612,19 +946,6 @@
         }
       },
       {
-        "title": "Scott says he's unsure Lutnick gave 'the whole truth' in Senate Banking testimony",
-        "url": "https://thehill.com/homenews/administration/6293531-scott-questions-lutnick-testimony/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T19:01:07.000Z",
-        "category": "political",
-        "summary": "Senate Banking Committee Chair Tim Scott (R-S.C.) said Sunday that he was unsure Commerce Secretary Howard Lutnick offered “the whole truth” in his recent hearing before the committee. “Did you think Secretary Lutnick was being truthful, senator?” NBC News’s Kristen Welker asked Scott during an appearance on “Meet the ",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
         "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
         "url": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
         "source": "The New York Times",
@@ -635,31 +956,6 @@
           "score": -32,
           "label": "Lean Left",
           "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Conservatives we lost in 2026",
-        "url": "https://www.washingtonexaminer.com/premium/4836629/conservatives-we-lost-2026/",
-        "source": "Washington Examiner",
-        "publishedAt": "2026-12-20T19:00:00.000Z",
-        "category": "political",
-        "summary": "2026 was a hard year for conservatives, and not just because of November’s midterm blowout. Even before that wave, conservatives suffered a series of losses with the deaths of some notable heroes, thinkers, appointees, politicians, activists, and entertainers. As conservatives seek to plot their next steps to win back ",
-        "bias": {
-          "score": 48,
-          "label": "Lean Right",
-          "source": "Washington Examiner"
-        }
-      },
-      {
-        "title": "Florida Police Foil Alleged Antisemitic Terror Plot - Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15d2dNVHJCWTB0ZWxfRWFfSGRNencwaUJvdzNsQjVTZHRlbDJMOTNwVUhjc052TUE3bkZmVHlrZ2tMaHM0eS0zakdVVUJxRmdDZlNTTVhXLVB3Ri1KcS1ZMEpVS1pZSGd2alhBd0kzd1pxajdyS2tBVWhyZXBVZw?oc=5",
-        "source": "Newsmax",
-        "publishedAt": "2026-12-20T18:39:54.000Z",
-        "category": "political",
-        "bias": {
-          "score": 68,
-          "label": "Right",
-          "source": "Newsmax"
         }
       },
       {
@@ -676,117 +972,6 @@
         }
       },
       {
-        "title": "Sanders says he has 'no apologies' after not passing annual defense bill",
-        "url": "https://thehill.com/homenews/senate/6293324-sanders-no-apology-ndaa-vote/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T18:36:56.000Z",
-        "category": "political",
-        "summary": "Sen. Bernie Sanders (I-Vt.) on Sunday said he would not apologize for voting against the annual defense bill after the Senate failed to pass the legislation after Democrats and the White House failed to agree on language over President Trump's authority over military operations against Iran. Sanders told \"Face the Nati",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "Israeli City Celebrates Interfaith Holiday Even as Arab-Jewish Tensions Escalate - Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSG1fU1ZvaDFQdVhHYnpEWkxCMG5aczlPVWM4SDRwTF9CbmIwWlBHWUtHWmJMR1Y4Z21SSVZ5ZGx0RWppWGY3bTN0bkZGdWotRjZydHNZdVk2MVNEajJTdnFpV0syUnlsamVrZmtMajcyVFRLdU52dGp5TnIwN043bHBLRkFYX1E3dWJJSy1ONTZuRm50LWNsUjllbzdRdjdKZWJXODVSQ0dKczY0V0tRNjVHQTg2UF9FVnQ0RXY3cDdJSEE?oc=5",
-        "source": "Newsmax",
-        "publishedAt": "2026-12-20T18:35:07.000Z",
-        "category": "political",
-        "bias": {
-          "score": 68,
-          "label": "Right",
-          "source": "Newsmax"
-        }
-      },
-      {
-        "title": "Mike Johnson dismisses notion Trump family saw windfall from White House return - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXVTRTQ5NlF4aC1CcmlRR0RHNkp6czhYcFR2Z1J0T2tIYzNtVXAwVWVPMDlkeGFFQ015d3diUU5rY0JvaXREcW42TUF6cU1vUG04YVVzZWMzekJmTE16cHBGMHNabElhSEk0OGZhUlpQNmtzRVpmTHVuSkxtNjhyR2lCMlZrR2F2TG1MV3cwaWdZTGRMNDBEU3BXcXhEUjR3dDhuNDZkZ3MwYXVVckE?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-20T18:35:00.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-        "url": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T18:31:12.000Z",
-        "category": "political",
-        "summary": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Dem Rep. Dingell: I Don’t Think Governor Newsom 'Understands Politics'",
-        "url": "https://www.breitbart.com/clips/2026/12/20/dem-rep-dingell-i-dont-think-governor-newsom-understands-politics/",
-        "source": "Breitbart",
-        "publishedAt": "2026-12-20T18:27:31.000Z",
-        "category": "political",
-        "summary": "Sunday on CNN’s “State of the Union,” Rep. Debbie Dingell (D-MI) said Gov. Gavin Newsom (D-CA) does not understand politics. Anchor Kasie Hunt said, “I actually briefly want to ask you about Gavin Newsom and Ro Khanna got into it The post Dem Rep. Dingell: I Don’t Think Governor Newsom ‘Understands Politics’ appeared f",
-        "bias": {
-          "score": 78,
-          "label": "Right",
-          "source": "Breitbart"
-        }
-      },
-      {
-        "title": "Live updates: Lame-duck winds down after early Senate votes",
-        "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T18:18:29.000Z",
-        "category": "political",
-        "summary": "It was a busy night for the Senate. Senators worked into early Sunday morning to wrap up the GOP-led 119th Congress, passing several big bills and confirming a group of controversial nominees that were among President Trump’s highest priorities for the lame-duck session. They passed the House-amended Protect College Sp",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "Four dead in strike on alleged drug boat in Caribbean, US military says",
-        "url": "https://www.washingtonexaminer.com/policy/defense/4840954/us-strike-kills-four-suspected-drug-boat-caribbean/",
-        "source": "Washington Examiner",
-        "publishedAt": "2026-12-20T17:55:26.000Z",
-        "category": "political",
-        "summary": "U.S. Southern Command said late Saturday that four people were killed in a U.S. military strike on a vessel suspected of drug trafficking in the Caribbean, the latest in a series of operations targeting boats allegedly used to transport narcotics through the region. In a statement, SOUTHCOM said the strike was carried ",
-        "bias": {
-          "score": 48,
-          "label": "Lean Right",
-          "source": "Washington Examiner"
-        }
-      },
-      {
-        "title": "Senate extends surveillance power without new safeguards for Americans",
-        "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-        "source": "Fox News",
-        "publishedAt": "2026-12-20T17:46:44.000Z",
-        "category": "political",
-        "summary": "The Senate&apos;s 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump&apos;s desk.",
-        "bias": {
-          "score": 55,
-          "label": "Lean Right",
-          "source": "Fox News"
-        }
-      },
-      {
-        "title": "Tim Scott: We Are in a 'Crisis of Integrity and Trust' in This Country",
-        "url": "https://www.breitbart.com/clips/2026/12/20/tim-scott-we-are-in-a-crisis-of-integrity-and-trust-in-this-country/",
-        "source": "Breitbart",
-        "publishedAt": "2026-12-20T17:42:12.000Z",
-        "category": "political",
-        "summary": "Sunday on NBC’s “Meet the Press,” Sen. Tim Scott (R-SC) said we are in a “crisis of integrity and trust” in this country while discussing Congress overriding President Donald Trump’s veto of the Epstein Files Transparency Act II (EFTA II). The post Tim Scott: We Are in a ‘Crisis of Integrity and Trust’ in This Country ",
-        "bias": {
-          "score": 78,
-          "label": "Right",
-          "source": "Breitbart"
-        }
-      },
-      {
         "title": "French Banker Pigasse Calls to Rally Around Far-Left Mélenchon",
         "url": "https://www.bloomberg.com/news/articles/2026-12-20/french-banker-pigasse-calls-to-rally-around-far-left-melenchon",
         "source": "Bloomberg",
@@ -797,19 +982,6 @@
           "score": -12,
           "label": "Lean Left",
           "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "Kennedy: Trump 'did not like the language' in part of the annual defense bill",
-        "url": "https://thehill.com/homenews/senate/6293323-kennedy-ndaa-iran-dispute/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T17:36:32.000Z",
-        "category": "political",
-        "summary": "Sen. John Kennedy (R-La.) on Sunday said President Trump did not approve of the language included by Democrats in the annual defense spending bill, which failed to pass in the Senate earlier in the morning. Senate Democrats and the White House held negotiations over the bill’s authorization for Trump to use military ac",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
         }
       },
       {
@@ -825,174 +997,58 @@
         }
       },
       {
-        "title": "Senators Ban Sexual Relationships With Their Employees",
-        "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-sexual-harassment-rule.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T17:27:52.000Z",
+        "title": "Senate approves controversial spy powers renewal despite privacy concerns - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN2NwTEhpdUZZU2xUZWV4UWRWVVhjNzQyRUJBcWpucEVKbjVqbEs4QnplcEItR0QwRlhqZWtXamIyelZ2eUwzdnBVMDlUelhQZS1hMnFZalFwMTB4U3pTMENEWU1TTVpoY0pNd1ExazdBM3NaUHRLRTQySnhWb0JFN0Z3WkxrSDFKOTdFbTJIQ2NhSEVFQU5Sa25ucDlvdFA1WURxVTVJemJWbm8?oc=5",
+        "source": "The Independent",
+        "publishedAt": "2026-12-20T21:40:00.000Z",
         "category": "political",
-        "summary": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
+        "bias": null
       },
       {
-        "title": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-20T17:25:11.000Z",
+        "title": "U.S. spy powers are set for a temporary extension as Congress gives final approval - Pittsburgh Post-Gazette",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWtrc1FSeUs4Y2lERXdZaU5ER3VnQWZLaTZFS3NSUlBmWC1raEptZEFvOTk5OXJLQTUtWE9yOVFIY0NlNzdPYzVUY25RNjN1a3FhY2FyVXM1UFZiRExxMnFJcHFkc1JxaHVWNExsSml0cExnblZBU3ZCM1BiZm1Od1JUWWFVYlZYUUszUmlJWUFVWV8tOE8yU0laSVhadGt5Um5CUA?oc=5",
+        "source": "Pittsburgh Post-Gazette",
+        "publishedAt": "2026-12-20T21:34:00.000Z",
         "category": "political",
-        "summary": "Despite multiple damning revelations, Fifa’s president is the favourite to win a fourth term in office in March. Fans must hope for a shock result That there is to be no 2026 winner of the Fifa peace prize must count as one of the least surprising outcomes of the sporting year. Gianni Infantino’s craven invention of th",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
+        "bias": null
       },
       {
-        "title": "Four arrested in connection with fatal shooting of teen camping in Florida",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-20T17:23:26.000Z",
+        "title": "Trump sees dramatic drop in approval from Evangelicals - once his key support group - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTEhBSS1oU1dzSEc5anVhUWxPcTN4Mks2bTZNZnFnN1pRVUF6dU8zWklNa0tTR3JNTnJhRWZEU09UeURmQk92VTZqd1BzUkFSdmpsMzZkZ2QxT1BmMzZWUTVkakVVMXNSVHl6ZnhiWlgwTW53SExnWWxyNlZJT2JhOXpHNkVTa3hPRGVaR3lMZFhnRmdxdng0dktlZWxTdDZRb24yTG1uT1hoYzQ?oc=5",
+        "source": "The Independent",
+        "publishedAt": "2026-12-20T20:47:00.000Z",
         "category": "political",
-        "summary": "Charges include providing false information but none have been charged directly with causing death of Carey Vinson Florida authorities have arrested four young men after the fatal shooting of a college student who was struck by gunfire while camping – a move they made when faced with public criticism over their initial",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
+        "bias": null
       },
       {
-        "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-        "url": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T17:23:02.000Z",
+        "title": "What’s Next for the Epstein Files After Congress Overrides Trump’s Veto - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHJPTVF6cFdDbWUyaGVKZUlEVlJidWJ0ZjlMZDRfWHdCZHJqQm1SWkdxUWlYMVNWMndFNkFfRlpVRzQ1cXRvZzIxMlRNNWI0cFBoSG9Kb2RfS2FrWUFVRURqLW5PN1JzVDJoUkJXXzJlVEZVblZNZHlCT3FELVlkWWctcEttQUNSdFJRSERhaFRJTE1QRHZ1bzJsTTNZTVI4QzVqdXFXVmpINWxQRU9MZWd0Zmo?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T20:36:07.000Z",
         "category": "political",
-        "summary": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
+        "bias": null
       },
       {
-        "title": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
-        "url": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
-        "source": "Fox News",
-        "publishedAt": "2026-12-20T17:21:08.000Z",
+        "title": "Opinion | Can Trump Save the GOP in 2028? - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OSnFXU194LUZidVBRVjNuTlVaa3lPVW04ZEN0YjJ1RW5lcDVoRVBmbWVHN3hkVG41d1hEelJhcV9wTVhqTU1uc2RlVnd4Zi1VNjNPb0pteHYyVGNMcGFwNEdxNk5wM2RZX3BRNHNibDNiZDk4Umc?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T20:30:21.000Z",
         "category": "political",
-        "summary": "Radiologist Nicole Saphier cleared the Senate in a 50-47 vote as one of 103 Trump nominees confirmed in a rushed weekend slate before Congress expires.",
-        "bias": {
-          "score": 55,
-          "label": "Lean Right",
-          "source": "Fox News"
-        }
+        "bias": null
       },
       {
-        "title": "Kennedy on export control changes: 'This is pancreatic cancer serious'",
-        "url": "https://thehill.com/homenews/senate/6293325-kennedy-nividia-national-security/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T17:17:48.000Z",
+        "title": "Mike Johnson dismisses notion Trump family saw windfall from White House return - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXVTRTQ5NlF4aC1CcmlRR0RHNkp6czhYcFR2Z1J0T2tIYzNtVXAwVWVPMDlkeGFFQ015d3diUU5rY0JvaXREcW42TUF6cU1vUG04YVVzZWMzekJmTE16cHBGMHNabElhSEk0OGZhUlpQNmtzRVpmTHVuSkxtNjhyR2lCMlZrR2F2TG1MV3cwaWdZTGRMNDBEU3BXcXhEUjR3dDhuNDZkZ3MwYXVVckE?oc=5",
+        "source": "The Independent",
+        "publishedAt": "2026-12-20T18:39:00.000Z",
         "category": "political",
-        "summary": "Sen. John Kennedy (R-La.) on Sunday emphasized the Senate’s passage of strengthened AI chip export enforcement in the wake of the Nvidia national security scandal. “They’re not being enforced, and this is serious,” he said on “Face the Nation” to CBS News’s Margaret Brennan. “This is pancreatic cancer serious.” Kennedy",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-20T17:12:28.000Z",
-        "category": "political",
-        "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
-        }
-      },
-      {
-        "title": "Trump’s Epstein Veto Override Tests GOP Unity",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/trump-s-epstein-veto-override-tests-gop-unity-video",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-20T17:10:29.000Z",
-        "category": "political",
-        "summary": "Republican Strategist Leslie Shedd and Democratic Strategist Ravi Gupta join Bloomberg This Weekend to debate the political implications of Congress overriding President Donald Trump’s veto of Epstein-related legislation and whether it signals growing Republican independence from the White House. Speaking with hosts Da",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-20T17:00:29.000Z",
-        "category": "political",
-        "summary": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Jorge Perez, Related Group, Founding Executive Chairman, Tony Crescenzi, Executive VP and Generalist Portfolio Manager ",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "Free congressional housing is a bipartisan anti-corruption reform that America needs",
-        "url": "https://thehill.com/opinion/congress-blog/6291488-lowering-barrier-public-service/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-20T17:00:00.000Z",
-        "category": "political",
-        "summary": "Author Charles A. Lewis proposes the establishment of a nonpartisan, government-owned Congressional Housing Facility to address the financial barriers, ethical risks, and security vulnerabilities faced by lawmakers in Washington.",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
-        "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T16:23:06.000Z",
-        "category": "political",
-        "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Antti Niemi, Finnish ice hockey legend and Stanley Cup winner, dies aged 43",
-        "url": "https://www.theguardian.com/sport/2026/dec/20/antti-niemi-finnish-ice-hockey-legend-dies-aged-43",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-20T16:20:46.000Z",
-        "category": "political",
-        "summary": "Niemi became the first Finnish goaltender to win NHL’s Stanley Cup in 2010 when he played for Chicago Antti Niemi, the first Finnish goaltender to win the Stanley Cup, has died at the age of 43. Niemi died Saturday, Finnish hockey club Kiekko-Vantaa said in a statement. Niemi’s wife, Jonna Nummelin-Niemi, told Finnish ",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
+        "bias": null
       },
       {
         "title": "Thomas Massie claps back after Melania Trump demands apology - and calls out her random Epstein press conference - The Independent",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS0RHbUJya0J3WktfODJQenFKRElIUFA4aGcybVlqTkRMaVF4S2tVN3NTc19EOVhvV2ZxSXdKZEd1RFFXM2ZtNDlhSzQ5OFJiSUtGSUxCQlc5ZVZuUFpGeGlwNTFoem9zbHVMUmNhdV9fZV9uSnRmWkVYNmhYNWxtWXMyOGo3MjV4TU84Vk03NUNaTGZzLVhlQ3JPY1pkSXI1MmhMZTJaanFGWEYweXRxT2x2RnhuUlRCdmRBeXVFaw?oc=5",
         "source": "The Independent",
         "publishedAt": "2026-12-20T17:32:00.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-20T16:31:37.000Z",
         "category": "political",
         "bias": null
       },
@@ -1021,30 +1077,6 @@
         "bias": null
       },
       {
-        "title": "Senate passes college sports overhaul and key surveillance bill, but fails to pass defense policy package - KVIA",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3lOUnVJNlA5OGhNRW1JZEQ4bjhPTDZfUFFVME9OdWROUzlqUkMtMzVGTlZVTzkydHJ6YWlNMzJ4VnFHUXBNLUxYSkpZRXJzZmd2Zy1FRkpQenZTQ253UUNoYXk4WGMycFU2VWk1ODcxaDFXUWd2dUN4YWQ3aXpNdnRyWnFXYmxnZHBCSWhfU3F2bk9PdFpuNXRwZ3pqYXE2ZVB0ZHlHdVAtSVhUQWJOdHVDb2w5Z2t3eUE2Vi1qMi1EZXB2aHI1WUh5My1HaWpQaF9VMU9MeURMazNHZTcwUg?oc=5",
-        "source": "KVIA",
-        "publishedAt": "2026-12-20T14:12:34.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Trump’s pick for top government watchdog blocked by Senate ahead of Democrats takeover - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYkE4dDRvYWNlQkNVb2tFWkVERVkwOU1adHJSN3N2X3RDMjlGeTktMVJLcTc4R0dUSWNZQTVpYVRBTjFwTEwxZ0tGV1BOd3U4amFROXdEYXpqSnJ4WE5DMDZPSjAwdThOcGI4QTRIdEtlcFNva2g4eFMycW1VYkdpY2NlTFk4OVpnYlZKYTlxUWZheENPWXpHbXB1NDE0dkk4MWhJejYtbWVld3lsVThDZ1g0dkpWTmFadVByeXNuRlY3c29uT1h1cWVn?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-20T13:43:00.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Weapons Expended in US-Israeli War Replenished: Top Iranian General - Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb21DdE9hbVdZaXdOMnZNX2RkVmZJejlvRXBaYk5wWGlXY0plQlFVSUVLQ0VtQUN5ZFBhenNOY2lORVNiTXV3WGpucklWeU96WEtyak8yYndyN19zNXhBMXdHVzFQMmdOdUdjYWotTDl4MnpQNHFUVXZWSjY0WlRUdW5mYm9MTWRZN2ZIZEt6YlNreXFwUEIzWllnQXQyaF9fbXFiUkRiM0EwckltUU9odkkybWJ5SjVrRXJV0gHAAUFVX3lxTE9Edkg1SDA4b19UTzVNcUxTaXZIT1FGVWI4NTFfNWloRDBiczg0Slh0WE9peUM0OHhzMUEzVnVGamctMm1sd2xCMnFnVkJQQjlqUkdleC0tVUtHUjE5aWdseWM5WWZvNDF3bTBjbWVSRTh4eldHMC1rd0o0SWtUckNVckRmdjNLaHcwZ2haLVctWjh2QkJXZTY3Y25DSFl2RTFFRVRtZDNTNGFZUUxXaWtkWHJNenVkb1lfcnBtd081UA?oc=5",
-        "source": "Tasnim",
-        "publishedAt": "2026-12-20T13:32:02.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
         "title": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific - WTAJ",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeVJMdklFMTFiMjd2WG1vczB3ZGRkel9ncFVXVHpMakpOVmJEbDUtYS1LaDlxSXhVVHdXbmVuZUhWdWN2eW1Lc042U3YyaEpHMVFESnBSQUNPd0x0TEhWNDZUR3pDZVdBaW1BaHpFQ3hEdkNDcGZaV1lxQ3hJbURQNFNhU0dEX1JnYVRybUNBb3B6SW9nTHMzbGs1UHltemJxd2NWQWtELUV4MFJNdk8ybTBVRFg2S2xrbUlkVlo3bUUyUdIBxwFBVV95cUxQNXdSenBkV0wwUU11RE1wc3ZDdEZoR0ttdnllRmNGZ1NMS0NRc2ViMGg3alVSZURfNGtuMzJ1VlZUN3ZYX2FJa2l6YjBlcW96YVNMQzJOZ245dGJfZFpkMU9BZ3czMlBxVUptYXFwZ2Nfb1RtZURyUmMzSFM2QURSNHJScUl0bnZqZThGTlJnUmtLRjJ2N3E3QlBoUnI3SzRXd0lvdEN6OHdSTGFjZHlSazJBSjVXS0JTd3JJT3AxSUFMSlRfUUZN?oc=5",
         "source": "WTAJ",
@@ -1061,54 +1093,26 @@
         "bias": null
       },
       {
-        "title": "‘This is a house of cards’: Experts say the US health care system is not prepared for a major calamity - KRDO",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObzl0b3M5OTNOT2w1Q3g0ZmhRbnA1VEUtMEJJMkVVWXBuWHZQa2E3X05qMVFhdkhUY2t5ZHJKWEZJRlpGWHN2UGVVQTJqWHBwX3RRLXMyNGNqWmVKX1NwdHREcVdYTlp2WHVsQzViYm02aWx0eTFYODd5NXNOOGZFR3NTcS0tbUVOcWw0a3oyWW9FZHlOS2x2MWJKa2Y2d1ppOHRwd0hZaUEwcG9SVmJUVUhXa25ZLTBuMDcyeUZNQVVyOVg5NzE4M3NNbl9EQQ?oc=5",
-        "source": "KRDO",
-        "publishedAt": "2026-12-20T13:07:13.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
         "title": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence | The 10-Point for Dec. 20 - WSJ",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGtSQkJveWtId2gxVUxxZFQ3aS1Ga3V3elVxSTVRdWxjenlkMDRyNGRyR0pucHl5SExVeU03R1puWXU3aERSNHJwaFB4MVZMRFE5ZzM4NGp1SkFzalNuMFlTMDBablZ1R01VNE5IZjB4OGpDdzVxcTRVbmZuRWFwc1BxSlhxc1l2dkRuRURQNkxIRjNXQjFXakIySWhzRFBpYWJfcmVwcEFkdDVMR1JHY2x5eHJqUWc?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-20T12:02:00.000Z",
         "category": "political",
         "bias": null
-      },
-      {
-        "title": "Democrats plan major changes for Congress when they take power - KVIA",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT0VxQXpnNlA3WXhzSVJFUHJPY2RNc0l4eW1pc08yMFFmQVJXR1FyTW9hSDIzejBQX0xxREFWRGRISzJ1Um10Z3dzVGFjSm1kNlNKeGhvaVB2ZnF5dDFuWi1fU0hKcFJkTTBNSFdMZWZ2YzFLYVZKU2xZU2Z0VlQydlVPSVNOVWY3TEZUS1lUcUhKQjZGWktjbnltSmZqdHJWYW02Umo3a1FvZmNFVVc4ZGJtQVB6R1VSby0yQThoSGM3Mkx6UUxN?oc=5",
-        "source": "KVIA",
-        "publishedAt": "2026-12-20T10:10:13.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtM19yVWNoeXB2YVRid1NjSzBkNUVUQ2NJSlBocWp2OFI3VEJycFVXaEFlWnQxb1JyQktSbjZMNTY2QjRoTmtDWUEzbWY1d1A2c2NkQ3NpTTNTTFVWaVctZXRPTkUtN1ZPakVITVJn?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-20T10:00:00.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "A new rule bans sexual relations between US senators and staff - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWmdFb2pqaGxCNE9KeWR5dzZaMnJDTTVwSlVaT0xaVEpOSmthM1BuWGNhQkJILVJfSXlVOGRxNkNMSnhpbXBvY3A0NGpOVFAxT0tvZWtaSnpjTGJia2FXTkJ6QjFaaTZhRTMzcTB5NnpXd0l6UEFaTFBINkFZbFRFNWJMNDNBYVd2ajA1WHE0V1kwYVl3R3lKUk5iV0tUU293bkE?oc=5",
-        "source": "WTOP News",
-        "publishedAt": "2026-12-20T09:42:08.000Z",
-        "category": "political",
-        "bias": null
       }
     ],
     "economic": [
       {
-        "title": "Vanguard challenges Fed’s approach to fighting inflation - TheStreet",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUtrOXJlRzhTY1FHR3VBMVBkWFk1SmtiWjA3ZUhCZWdCRjlFU2NxQ3FfdDEwams4eFliTmdaUFJfckpGUXhiMkF4VGVUeFhFV2hBcTB2eENMQllBaEZLZW02Z0hFb01acFRDYg?oc=5",
-        "source": "TheStreet",
-        "publishedAt": "2026-12-20T16:47:00.000Z",
+        "title": "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+        "source": "Bloomberg.com",
+        "publishedAt": "2026-12-20T20:00:00.000Z",
         "category": "economic",
-        "bias": null
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg.com"
+        }
       },
       {
         "title": "New York City Council passes rules restricting Amazon's use of third-party drivers",
@@ -1137,17 +1141,20 @@
         }
       },
       {
-        "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-19T21:00:00.000Z",
+        "title": "Vanguard challenges Fed’s approach to fighting inflation - TheStreet",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBacUtrOXJlRzhTY1FHR3VBMVBkWFk1SmtiWjA3ZUhCZWdCRjlFU2NxQ3FfdDEwams4eFliTmdaUFJfckpGUXhiMkF4VGVUeFhFV2hBcTB2eENMQllBaEZLZW02Z0hFb01acFRDYg?oc=5",
+        "source": "TheStreet",
+        "publishedAt": "2026-12-20T16:47:00.000Z",
         "category": "economic",
-        "summary": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
+        "bias": null
+      },
+      {
+        "title": "How justified are US recession fears? - Tomorrow's Affairs",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSVFMyMlo0M1BsUWt0WkMtd3NocmgyZk1oRFNYdVg5ZlczbnhlNDJ5Y3h0S2FDenZSSktNb0g2Y0liMGMzZXh0SG91czdzc1N3Qi1zZTAtMDN6QWE3aF9zQnBNSDBfbzZqTXFmQXY1dmxvQWM?oc=5",
+        "source": "Tomorrow's Affairs",
+        "publishedAt": "2026-12-20T15:19:36.000Z",
+        "category": "economic",
+        "bias": null
       },
       {
         "title": "Gold, silver prices outlook: US inflation data, Fed signals to keep bullion volatile next week - The Times of India",
@@ -1158,9 +1165,9 @@
         "bias": null
       },
       {
-        "title": "Bullion Outlook: US Inflation, Fed Signals, Crude to Drive Prices - Rediff Money",
+        "title": "Bullion Outlook: US Inflation, Fed Signals, Crude to Drive Prices - Rediff MoneyWiz",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcVNvZ0pjVUp5dV9NajZsWlhXTjVLRnNhV2c4NkE3U2FlalRNblpBRmVFUng0NzctNVZqYVM1SnVyVGt2eVlXcHFFWE13amxDdE14QU9HLUs0MTcxZ0ZKdlJCTnR1MnBCSFBCZHJSM3FyMUtXSEJHeTVLeWg1Y0ZTUVhFTzI1Qm9Lc2I3WEg5MmdhekJhT19JVjZqanB0RWtrT0FvT08yamo4Qnk3S2kxVENQWm_SAboBQVVfeXFMUF9XY3FONTdWc2VKSXZhR0FudG00YnNaZFNvQ01pd2pYRnBYZHhCYmtuRWFDVFNqQ0pDNUpGUEJlTGdEMkxnYVZxQTl3THIyaXVhLUpqc1VaSjNSRXF5eU9qc1JBcGdhUDk4UjJOeXFMalhRdlVMeDJMQ1IydndQNFowQzBlUkFSYmI4NUdPMFJtOEluejM2OGlaZ0hZbHpDcGZ3TFp0TUQ2Qktyak9HMVVGYm5UeHRYeXRR?oc=5",
-        "source": "Rediff Money",
+        "source": "Rediff MoneyWiz",
         "publishedAt": "2026-12-20T11:41:27.000Z",
         "category": "economic",
         "bias": null
@@ -1172,6 +1179,19 @@
         "publishedAt": "2026-12-20T11:00:00.000Z",
         "category": "economic",
         "bias": null
+      },
+      {
+        "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-19T21:00:00.000Z",
+        "category": "economic",
+        "summary": "The Federal Reserve’s favored gauge of underlying inflation probably moderated last month, yet likely not enough for policymakers to consider a detour from their path of higher interest rates.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
       },
       {
         "title": "Where did Nike go wrong? Retail analyst Matt Powell on how it lost its footing",
@@ -1213,6 +1233,18 @@
         }
       },
       {
+        "title": "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMUVwSFRCbFF1T3dtZlliZG5IbFVQODl5YkIyOHQzV3pmbVFDb0IyUVBzTVlCeVRPZks4VXh1QmpLeV9TOW5MV1ZXZ2ZPOGhPbnVOaXZWQ09SWTZQaVpjQk12b0pCd3h4NzU3bmNnaGVSTllNQ3dqQmxXRGVtWVNzbEc4dEN0TEZHd1VaMXhLWHpYLTBiZzRJejdac1pYd2EtaDlXNmpKb19aTWd3Q2l5d3lTd0I2bl9USmprSXVQMzR1cFNHcnNPTi1R?oc=5",
+        "source": "Reuters",
+        "publishedAt": "2026-12-18T16:22:40.000Z",
+        "category": "economic",
+        "bias": {
+          "score": 0,
+          "label": "Center",
+          "source": "Reuters"
+        }
+      },
+      {
         "title": "How does parental leave affect consumption habits?",
         "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
         "source": "NPR",
@@ -1239,18 +1271,6 @@
         }
       },
       {
-        "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-        "source": "Reuters",
-        "publishedAt": "2026-12-18T10:04:00.000Z",
-        "category": "economic",
-        "bias": {
-          "score": 0,
-          "label": "Center",
-          "source": "Reuters"
-        }
-      },
-      {
         "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
         "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
@@ -1264,23 +1284,18 @@
         }
       },
       {
-        "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-        "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-        "source": "NPR",
-        "publishedAt": "2026-12-17T22:09:22.000Z",
-        "category": "economic",
-        "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
-        "bias": {
-          "score": -25,
-          "label": "Lean Left",
-          "source": "NPR"
-        }
-      },
-      {
         "title": "BMO Viewpoint: While You Were Out Doing Some Last-Minute Holiday Shopping - The Dark Side Of The Boom",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYmFhcV9KQld2NXJfdGQ2aXhVenR2WUpvVTJnRXk3RDlwV0IwS2xBNUJMV3g1cjRkU2dFU2RXSG83QXN1bjd0ZXZ2alYwcnd1ay1kLVoybkFiRkZ1QnRTUEVUUDlFaFBRYWphdmNMdEtpS2xqU0dxSEhPTzNIN2dyMFpn?oc=5",
         "source": "The Dark Side Of The Boom",
         "publishedAt": "2026-12-19T17:30:43.000Z",
+        "category": "economic",
+        "bias": null
+      },
+      {
+        "title": "Inflation is supposed to cool in 2027, but the flare-up risks are just around the corner - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaE0tZGY4UFZBMkUtanFZRVJueUFxUXljQ1pEeGpWSjRZd0pfakpwVDZqMDU1S283YS1XM29IUWR4a2piUVFJVTR3Y2wzNklCNE1lbUJfRGpsbUw5QUhHMnVXbkhiX2RqTFVZVHBJX3Mxc1dlU3lPVkdTTDYyRVZtU3h6X0lralBpa0gxdDJjbjJuOUtGX1JUUGJBbDY4ak1PNWE5UEI1RTNZX1E3NE54QlJPNy1zeW5aQlItQzI2UEVGZVZjTEVuSUtTeU9QNGpVTWFKamtDY1pYZ1A4?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-19T11:00:00.000Z",
         "category": "economic",
         "bias": null
       },
@@ -1325,18 +1340,18 @@
         "bias": null
       },
       {
-        "title": "Gold Gives Back Gains as Interest Rates Weigh - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhhLUdwMXNEQmIzSkRmTmM4NmpnWjRqOW9ZV1N4Z0FPaTVSajZOendSblEyS1BCMjQwSzlySkxhbmw0Wjl2QnlCcDh2U1drb1VOZUJ4bkUtQmU3MlJrUi1CQjVqQW9lelpiTGxldGZKSVd6bEYxSkhXUVpfVUlkQUlqcXJCOVZScnU5VjZVbUtCTG9IZ201SzFqLVNwOEMxYkxfQmNQbU84WVVB?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-18T19:12:00.000Z",
+        "title": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027 - Morningstar",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFlMUGR2OVk2MlFvOFI1SGxzTTRELWJ6UlZNSnlnOWl3VFVwZ0VuZVp6cmlnNWUteVJhX2YxaHJVNGdFeXRsYURGdF9vUjNFemdONWRmSVFYa2xlUFk1RU5uUDlodEZlZDJBSmNpaHhmNElxNkl6cGVWSDd4dDdTZVM1eEFXbUxDb1dHa1F1bXJMQ05D?oc=5",
+        "source": "Morningstar",
+        "publishedAt": "2026-12-18T19:19:24.000Z",
         "category": "economic",
         "bias": null
       },
       {
-        "title": "Top Fed official warns of an ‘inflationary mindset’ as job candidates reject offers over pennies - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEY3R2ZSOFJpdG16X1ROM2ZhcWMtSWhFVHhNQkl2RU12aUlKemd6bjJZaHh0anpiNFBqbW4xS3oyc2lIYlVsSzZGSnE1NnBodm8zaFhRTlV1UjQtTTV1WXVDcFhodDhORVFTQ2lPaGFER3VKX09UODJ2UW5EWklRazlMQU41YXF5VGNURnJNc3ltYVB6anlyMVdkOVhBaS10TGRqdDhoeEtINW1qUGMyYWxIRQ?oc=5",
-        "source": "Fortune",
-        "publishedAt": "2026-12-18T18:17:00.000Z",
+        "title": "Gold Gives Back Gains as Interest Rates Weigh - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVXhhLUdwMXNEQmIzSkRmTmM4NmpnWjRqOW9ZV1N4Z0FPaTVSajZOendSblEyS1BCMjQwSzlySkxhbmw0Wjl2QnlCcDh2U1drb1VOZUJ4bkUtQmU3MlJrUi1CQjVqQW9lelpiTGxldGZKSVd6bEYxSkhXUVpfVUlkQUlqcXJCOVZScnU5VjZVbUtCTG9IZ201SzFqLVNwOEMxYkxfQmNQbU84WVVB?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-18T19:12:00.000Z",
         "category": "economic",
         "bias": null
       },
@@ -1365,18 +1380,18 @@
         "bias": null
       },
       {
-        "title": "Fed's Williams Says Demand-Driven Inflation Calls for Tighter Monetary Policy - CNBC - US News Money",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0lBcnpSR2EwZ1p4NUl1QTY5emQ0TFVqckd0aG9sYm9JV1lZVmsteGtMLS1qWm5TMnQ4YkNIay1wYzRyZTRvcFM2YXdTQkhqWFFXOWxVV3hqVVVaNUlqNjd3azdJemk4cy1WOVd5dUFuZUJiT0thRUJsNG1ka1F4SFBwYzVlQkRpZE5GRnJYV3hiYjBiVFJMYlh2S1AtSVVObVZGbUtxeVV3amcyb3JuMGphdHVtVllibV9jSkRtMGtLc1V5aGUxYVJiNkFsYkhtR2VnX1ZVYmk?oc=5",
-        "source": "US News Money",
-        "publishedAt": "2026-12-18T15:43:23.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
         "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? - CNBC",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
         "source": "CNBC",
         "publishedAt": "2026-12-18T15:02:49.000Z",
+        "category": "economic",
+        "bias": null
+      },
+      {
+        "title": "New York Fed Pres. John Williams: Expect easing energy, tariffs factors will help cool inflation - CNBC",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTER4WXM5RDFGR05IN2JtWjU1NVZFVlRZMmlRcVpzR0NHZkRnLXNNZ2ZCbjBUWmpSb2lQdEpBWGF2OVJkM3pKQ1h5dWVLT3R4ai0tTzd5YUhzV1k3a3ZzcVZvdWZ2cHRkYVhXQWI0Y3IxSk9iV29IUi1LUlRTM3lseUVZcmx3c3hPNS1hXzFPRXE0Y3lISkNJMlVpMDdwcC1EOVFNRjlXVWxHTUVrWVlJNG9Pem9VcFUzTUc3UVFDWTA0VlJrX2JadW9XVnFxeVdfV3c?oc=5",
+        "source": "CNBC",
+        "publishedAt": "2026-12-18T13:52:00.000Z",
         "category": "economic",
         "bias": null
       },
@@ -1395,6 +1410,19 @@
         "publishedAt": "2026-12-18T08:00:00.000Z",
         "category": "economic",
         "bias": null
+      },
+      {
+        "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+        "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+        "source": "NPR",
+        "publishedAt": "2026-12-17T22:09:22.000Z",
+        "category": "economic",
+        "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+        "bias": {
+          "score": -25,
+          "label": "Lean Left",
+          "source": "NPR"
+        }
       },
       {
         "title": "Fed United on Inflation Fight But Split on Rates - Newsmax",
@@ -1490,18 +1518,18 @@
         "bias": null
       },
       {
-        "title": "Exclusive | Private-Equity Firms Back Volume I to Invest in the ‘Culture Economy’ - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUJZdjJWbkZXTWtKSlVwdmRQeTlBLW1HbVBqZGZadGNfYzllRmJBT3NWc0tCOGVaV0FuZ2pNWHJLNVVkU0ZzaUljdW9WTTN1ejVTYkstOGQ3TEVLWU5tMHh6RWdsS1NDNkx6eFhMekljMF9MVjVTeGl4VzRpU0hOZGd3TmJheWJVOHh1OV9mLWotc2xqdzVpbDdWMFpnT3BaNW1zZElkVUt5QUpDMUFkUGRvQnUyUQ?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-17T12:00:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
         "title": "The Perils of Pressuring the Fed - WSJ",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zcHNXRlphaXl4UzFzZ1N5RWpyQ0M3WlZHVU1Ndl9WZEhORlQ3ZnRWTlM4Wml3X0dJOU5IcFBmcm96RFVxbS1pOE13V2J2Q25iYkw1S0VkcFJqRFhEQ29ZajY3UWgtRU1ZaFU5Y2NEMEcyXzdtRF9FUQ?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-17T10:59:00.000Z",
+        "category": "economic",
+        "bias": null
+      },
+      {
+        "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-17T10:30:00.000Z",
         "category": "economic",
         "bias": null
       },
@@ -1512,33 +1540,74 @@
         "publishedAt": "2026-12-16T22:12:00.000Z",
         "category": "economic",
         "bias": null
-      },
-      {
-        "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0lYQ2w4UVNmVEQ0Z0lnaGpnTGZycmo2YXhZNUxPVTY1YUNHTkVySkRPcTBQcE5Rd18tbFoyNHQzc1dScWJnT0tVZjh6T01BUUJTS0FLanh6WGZmNHRfM3JmQjRKMWlUNEd4TjBRSk1mS25pVWR1WHJkQWJSWUhVcW9QRkgxd2RzMnRKa3luRmN2cHlid1U0U3VxX1VfaERaYUNmbXM5T29kcWdQUmZSVHAwX0h0Zw?oc=5",
-        "source": "Nasdaq",
-        "publishedAt": "2026-12-15T22:38:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Lower Fuel Costs Have Reduced Inflation Risks, Bank of Canada Governor Says - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU216WHpKQkRfVnRiUnBaelk0WXprQ1lhUWVIU19ESTVGV1Vsb3BEVDh1RnluVmhqSklXaGI4VzdiWHpZOXZXWnhmaVR2OXVOWWNSaHNZWmVfZkcwTmoyekNvRjB2RDhndmV6ZjZ1REgxQkdYSjJDWnJza3BRUlNHQ2N1OVNfbE1mN00wOUlyaWtXM0p3MEZvdFhEVGh4YmhmMWhFZGY4d1FSX2doNVZTMzlXR0U4QWRKNm9jS3A1M0FlLVluNkE?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-15T22:08:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15 - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGlXVXNSLWR4T1p2UXJ5dzJyaVV2MXAtSlVYU3F2UHBRSVA0Wl81OWY2anJkMVZZY1Y5dE1SdkxkNkk1OTRkcS1lNmZrUmNyZmMydXBUVmNWNklMaFRHTFRYS0ZwUXlVT1ZiQ25VNE5Oa282eDdyeURQY0tCNUtlUFVxQTZhbHRaR2RjLQ?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-15T21:27:00.000Z",
-        "category": "economic",
-        "bias": null
       }
     ],
     "financial": [
+      {
+        "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-20T22:04:44.000Z",
+        "category": "financial",
+        "summary": "Asian stocks faced renewed headwinds as US legislation aimed at curbing China’s access to AI technology threatened to stall a tech rally heading into a holiday-shortened week.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Bank of America warns of holiday scams and the 'double dip' trap targeting victims",
+        "url": "https://www.foxbusiness.com/lifestyle/bank-america-warns-holiday-scams-double-dip-trap-targeting-victims",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-20T21:56:06.000Z",
+        "category": "financial",
+        "summary": "Bank of America’s Jennifer Ehresman urges shoppers to slow down and verify before clicking &quot;buy,&quot; warning that &quot;nobody is immune&quot; to increasingly sophisticated scams.",
+        "bias": {
+          "score": 50,
+          "label": "Lean Right",
+          "source": "Fox Business"
+        }
+      },
+      {
+        "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-20T20:36:26.000Z",
+        "category": "financial",
+        "summary": "Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC’s second-largest producer.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
+        "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T20:34:37.000Z",
+        "category": "financial",
+        "summary": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Bond Traders Look to January Data With 2027 Fed Bets at Stake",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-20T20:00:00.000Z",
+        "category": "financial",
+        "summary": "The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
       {
         "title": "Madison Avenue is Manhattan’s most supercharged development corridor",
         "url": "https://nypost.com/2026/12/20/business/madison-avenue-is-manhattans-most-supercharged-development-corridor/",
@@ -1553,27 +1622,6 @@
         }
       },
       {
-        "title": "Hochul Vetoes Plug-In Solar Bill Over Safety Concerns",
-        "url": "https://www.nytimes.com/2026/12/20/business/hochul-ny-plug-in-solar-veto.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T19:14:23.000Z",
-        "category": "financial",
-        "summary": "Gov. Kathy Hochul of New York became the first governor to block a measure that has been enacted by 10 states and the District of Columbia.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Dow Jones 49,575: Futures Reopen After Hormuz Tanker Fires - FinanceFeeds",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2ZqOVJQNHdpOG8zcWV5UW5TbjlSU0JTWUR1ZjYyaWRrbXFCTFQ2VWRWNjNGUWhXNmotel9MZmlPdjRoTWp3STNOaF9xZ29KOVJEdGZfNUQwRUpfS1U3YzBQdXR1enFrdkhqMjZlcEx1WFZoOXVIYmN2ZWJ0MFRibDVxclFfV2xWTkc4RWN4djhWWDB2aTRNeDZYT0JyQ3U5d1RTaFZGelF5Y1NPblVtYjdaR3Y1V042WWV3MENZXzMtUms?oc=5",
-        "source": "FinanceFeeds",
-        "publishedAt": "2026-12-20T19:18:07.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
         "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
         "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
         "source": "The New York Times",
@@ -1584,6 +1632,18 @@
           "score": -32,
           "label": "Lean Left",
           "source": "The New York Times"
+        }
+      },
+      {
+        "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOalp3MmY3WXVDVmR3Nm8tWHAtQ2hsSmwtY244eXcydWZORVN5MENBdFhjV2dtamRxbjBaeUt3dlNsNThqcU44Q1VRNmoxSGxDcHBXSWhkcmQ5RnA0TTY1OGtSelBrbkI0bV9aY0NQR29FR1ZNSkY2cUlnMmZFOTFzVUN0Q2Q?oc=5",
+        "source": "CNN",
+        "publishedAt": "2026-12-20T17:25:06.000Z",
+        "category": "financial",
+        "bias": {
+          "score": -48,
+          "label": "Left",
+          "source": "CNN"
         }
       },
       {
@@ -1610,6 +1670,38 @@
           "label": "Left",
           "source": "CNN"
         }
+      },
+      {
+        "title": "Luigi Mangione Sentenced in CEO Killing - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWTBlNzF6MVp6cURuQ19scmhObFpDTEhxckJLaEVXTzJCUnNuT050T3JXREdwcVY4M05LZG1OZDlXeEdCMUJBandrLXgybU1JTmFXSXpVUl94VTdWWlR0WGlub1NvRFk3Vk8tY0Q1aS1WUXh6YVBKVkk4dXllQlJubnJB?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T19:53:18.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Dow Jones 49,575: Futures Reopen After Hormuz Tanker Fires - FinanceFeeds",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2ZqOVJQNHdpOG8zcWV5UW5TbjlSU0JTWUR1ZjYyaWRrbXFCTFQ2VWRWNjNGUWhXNmotel9MZmlPdjRoTWp3STNOaF9xZ29KOVJEdGZfNUQwRUpfS1U3YzBQdXR1enFrdkhqMjZlcEx1WFZoOXVIYmN2ZWJ0MFRibDVxclFfV2xWTkc4RWN4djhWWDB2aTRNeDZYT0JyQ3U5d1RTaFZGelF5Y1NPblVtYjdaR3Y1V042WWV3MENZXzMtUms?oc=5",
+        "source": "FinanceFeeds",
+        "publishedAt": "2026-12-20T19:18:07.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys - Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
+        "source": "Investor's Business Daily",
+        "publishedAt": "2026-12-20T18:33:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Opinion | The CFTC Chairman Defends Its Prediction Market Rule - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOFlIcVR0UTRyQXpFRFJPdkdERzU1eG01eWptaVpvWjg4SUZZS20ydElLM1MxUTNNWUJ3SmpfMjJrMmg2NFJ0S2lxV25YcGJMLVkzYkNLTjF5ODNPMW1sRndnLUxKOEpYYTJLQ3FTQ00zTUlmRzBGWmJPMllWZXl5UU9DQWlUZGZYVUVhNWwwX0xOUW8?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T18:19:00.000Z",
+        "category": "financial",
+        "bias": null
       },
       {
         "title": "Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey",
@@ -1716,57 +1808,23 @@
         }
       },
       {
-        "title": "BTW: Headlines You May Have Missed",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/btw-headlines-you-may-have-missed-video",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-20T14:10:22.000Z",
+        "title": "CEO SUNDAY: How Warby Parker’s Neil Blumenthal is leading the company into the smart-glasses era",
+        "url": "https://www.foxbusiness.com/retail/ceo-sunday-how-warby-parkers-neil-blumenthal-leading-company-smart-glasses-era",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-20T12:00:37.000Z",
         "category": "financial",
-        "summary": "The opening of the Guggenheim Abu Dhabi, the growing popularity of old fashioned cocktails in airport lounges, Pop Mart’s New York City retail expansion amid questions about Labubu’s staying power and the challenges parents face preparing second dinners. Join Christina Ruffini, David Gura and Lisa Mateo for a roundup o",
+        "summary": "From donating 25 million pairs to launching AI smart glasses, Neil Blumenthal shares why Warby Parker’s next chapter still comes down to the details.",
         "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
+          "score": 50,
+          "label": "Lean Right",
+          "source": "Fox Business"
         }
       },
       {
-        "title": "Chastened Stock Watchers Sees Rocky Path to Eventual Gains in 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/chastened-stock-watchers-sees-rocky-path-to-eventual-gains-in-2027",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-20T14:00:01.000Z",
-        "category": "financial",
-        "summary": "In mid-September, as the S&P 500 Index was marching toward a high above 7,800, Jefferies LLC’s Jane Gibbons predicted the gauge would surge to 9,000 by the end of 2027 on the back of strong earnings.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-20T13:41:47.000Z",
-        "category": "financial",
-        "summary": "Thousands of right-wing protesters, including freshly-ousted members of Benjamin Netanyahu’s former government, faced off with riot police and shut down a Tel Aviv highway after he promised a “relentless struggle” to bring down his more centrist successor, Prime Minister Gadi Eisenkot. Bloomberg News Middle East Report",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "After Three Big Market Days, 17 Stocks In Buy Zones - Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaF9nRldGbHFMa0lpZldjUXRIeWhwNGViQnpUMG90UlU0cFJTWGFTOXBURXB5QXM2RS12WWhxVktKQTgtR1dXdDNvWnRyOTB1VFJxZXh5eklIWGJqaUkybTdxU251UTBfUmpCNU9GOFpubVdwNk9SUFhtRWlMc2RBcllrMzJhc3JjYU9yVVZGZEtYLTN2Qjl4eTFJeGVJUHpNTVowb0ppLUxkUldCM0VRMXV0ZzNsdw?oc=5",
-        "source": "Investor's Business Daily",
-        "publishedAt": "2026-12-20T16:40:00.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "The PCE Report Could Disrupt the Stock Market’s Holiday Calm - Mott Capital Management",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0ZUVzJHT1JUZ2dIRDZCb0NkMHVkSDVRMGZPVzhNci1JUThrUGxrM3VVNnExbmFGMXJQb2VKMTNmbFRkc25DWmVtUFZGZ1FhWl95SDRqeng4dzZyQzdWZTdKTjIwSFhVRC16TVJsVjlZVWdqYk1sNVUxV3ZETkJNMXJLZHpiMktKOTJMU0JrT0FpV25sSkVXRDBB?oc=5",
-        "source": "Mott Capital Management",
-        "publishedAt": "2026-12-20T15:51:53.000Z",
+        "title": "$1,000 Invested in Archer Aviation Today Could Be Worth This Much by 2030 if Its Air Taxis Take Off - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVHBjX1RmU2otYnlPbWxNc015N3A1d3I2dzNXMWc1QmRBSWR0Z2E0X0drU1dPZS1HUE5lQUNzYVpkWFdYbE45RFI4eEp2c3JfVVRoYk9lTHA1UW9xTFpmSWdjellwaTBiOExuUl8zWjBleU51VGY2Q1A4VVRMbUhpdWFhZ1Vhak9hd0swZUpTUlF1MEpMaDNQeWNIaTdfUlRESlFCMHpLa3FrTU5zdWJRUzJZdzVyanFvWUdxZUNyTi05NlJYRmYxSG56YzZSLWVFbTA0TW1XQzItUzdq?oc=5",
+        "source": "The Motley Fool",
+        "publishedAt": "2026-12-20T15:23:02.000Z",
         "category": "financial",
         "bias": null
       },
@@ -1785,53 +1843,6 @@
         "publishedAt": "2026-12-20T14:00:00.000Z",
         "category": "financial",
         "bias": null
-      },
-      {
-        "title": "A Double-Overtime Miracle Just Decided the College Football Game of the Year - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXdvYnZRajZ6ZExJdUdFTEE0QXc1ZGZ0UnlsVjRvMlFTdTRsbVphendxQ1ZESmU4V0lXZEV6NW81MVR4QnIycWxEQ1pXZGF0bmVjNDloSFNfT2RvYXhtTGxBeGppNkktRHFtWEprcHhOMURPYjBRM3ZuZERfQ3VzZnRMV2lmLUl6ZVZ0OU1yNA?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-20T14:00:00.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "De Pimco a BlackRock: las mejores apuestas en los mercados emergentes para 2027",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-20/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-mxvvvfeu",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-20T13:30:12.000Z",
-        "category": "financial",
-        "summary": "El entusiasmo por los mercados emergentes dio paso a la cautela. Con el dólar fuerte y la Fed elevando las tasas, seis grandes gestores revelan sus apuestas y los riesgos que ven para 2027.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "CEO SUNDAY: How Warby Parker’s Neil Blumenthal is leading the company into the smart-glasses era",
-        "url": "https://www.foxbusiness.com/retail/ceo-sunday-how-warby-parkers-neil-blumenthal-leading-company-smart-glasses-era",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-20T12:00:37.000Z",
-        "category": "financial",
-        "summary": "From donating 25 million pairs to launching AI smart glasses, Neil Blumenthal shares why Warby Parker’s next chapter still comes down to the details.",
-        "bias": {
-          "score": 50,
-          "label": "Lean Right",
-          "source": "Fox Business"
-        }
-      },
-      {
-        "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
-        "url": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-19T21:35:30.000Z",
-        "category": "financial",
-        "summary": "Commerce Secretary Howard Lutnick testified on Capitol Hill, New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
-        "bias": {
-          "score": 50,
-          "label": "Lean Right",
-          "source": "Fox Business"
-        }
       },
       {
         "title": "Prediction: This Will Be the Best-Performing Space Stock of 2027 - The Motley Fool",
@@ -1858,18 +1869,18 @@
         "bias": null
       },
       {
-        "title": "The Stock Market Is Flashing a Warning Seen Only 2 Times in 155 Years. History Says This Is What Stocks Do in 2027. - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZVRxSXpZcjd5Z0YzaUNVRm51ckpsQlo4WXZDLWEyb0FUeE1nUkk4VUVfYTlNTkI1bkVsRzlBX21LdFUyaVEtM2FENmRuS0hGN2pSVWF3a21wTy1Bbk5yS1dvN3lJN2MyY2c1VzJ0eDR5d1dVTUt3ck9KQ0wwVFAzd0lSSEJWamRSd0FKbG9ldUtKM0ZtM1RnMF9kY3ppLTdYVEdrSVVTRXJwb2o1ZjhlVWcxUjN5aUhxR2VjMkh1VUNsM1U4bVE3NFBIbHh4MEFBOE8waVVHWl9HUE13amtYdE0tdVZZdGhCZFhUMQ?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-20T09:45:01.000Z",
+        "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtM19yVWNoeXB2YVRid1NjSzBkNUVUQ2NJSlBocWp2OFI3VEJycFVXaEFlWnQxb1JyQktSbjZMNTY2QjRoTmtDWUEzbWY1d1A2c2NkQ3NpTTNTTFVWaVctZXRPTkUtN1ZPakVITVJn?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T10:00:00.000Z",
         "category": "financial",
         "bias": null
       },
       {
-        "title": "Should You Buy Micron Technology Stock While It's Below $1,000? - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTQ2OHU3SUQ4VEFTd1FRR1hiVXlSUTUxb0hJS3RhcDJaVDMyOXZxbzdFQ0p5S0FKNzJ5MWsxb2hLUk12WF96UDRUUzN2U016dzhxSEIteU4zWVd6MmxMNm1DRTRmMmpjZmhaaUt4VHZVTVdfLVVCUERQdTQwYUxfTE45M2JwckZGRFB0bHZjTGhoYV8zR3JBRW5nQWxFbWVCb1plcg?oc=5",
+        "title": "The Stock Market Is Flashing a Warning Seen Only 2 Times in 155 Years. History Says This Is What Stocks Do in 2027. - The Motley Fool",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZVRxSXpZcjd5Z0YzaUNVRm51ckpsQlo4WXZDLWEyb0FUeE1nUkk4VUVfYTlNTkI1bkVsRzlBX21LdFUyaVEtM2FENmRuS0hGN2pSVWF3a21wTy1Bbk5yS1dvN3lJN2MyY2c1VzJ0eDR5d1dVTUt3ck9KQ0wwVFAzd0lSSEJWamRSd0FKbG9ldUtKM0ZtM1RnMF9kY3ppLTdYVEdrSVVTRXJwb2o1ZjhlVWcxUjN5aUhxR2VjMkh1VUNsM1U4bVE3NFBIbHh4MEFBOE8waVVHWl9HUE13amtYdE0tdVZZdGhCZFhUMQ?oc=5",
         "source": "The Motley Fool",
-        "publishedAt": "2026-12-20T09:31:01.000Z",
+        "publishedAt": "2026-12-20T09:45:01.000Z",
         "category": "financial",
         "bias": null
       },
@@ -1880,6 +1891,19 @@
         "publishedAt": "2026-12-20T08:10:41.000Z",
         "category": "financial",
         "bias": null
+      },
+      {
+        "title": "Week in review: Lutnick testifies, NYC takes on Amazon and fresh economic data",
+        "url": "https://www.foxbusiness.com/economy/week-review-lutnick-testifies-nyc-takes-amazon-fresh-economic-data",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-19T21:35:30.000Z",
+        "category": "financial",
+        "summary": "Commerce Secretary Howard Lutnick testified on Capitol Hill, New York City approved new delivery regulations targeting Amazon and economic data offered a mixed year-end picture.",
+        "bias": {
+          "score": 50,
+          "label": "Lean Right",
+          "source": "Fox Business"
+        }
       },
       {
         "title": "Dave Ramsey warns debt from holiday ‘easy payments’ could haunt shoppers well into spring",
@@ -2034,27 +2058,6 @@
         }
       },
       {
-        "title": "Cash App’s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges – after execs laughed off crime surge",
-        "url": "https://nypost.com/2026/12/18/business/cash-apps-owner-to-pay-nearly-1b-over-rampant-money-laundering-human-trafficking-doj/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-18T18:49:10.000Z",
-        "category": "financial",
-        "summary": "It’s the same money transfer app whose founder Bob Lee was brutally stabbed to death in San Francisco three years ago by an IT consultant during a confrontation about the killer’s sister.",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOXJwV1IwRFdZSEI2SlBKVE5MTmlsa1lLNHJrNjZHYnNGTEREOHV2TEZKQ3luMjAxcWsycjc5NXN5dGtPcmVEanR6cC1Da2xSb3EzZUFNTTVnZWJQa1R0YUloT2hEaTAyNDRsOHBmTzVjRDUzY2ZNWkdCQWV1aGpud3NSc252VFF6MmM3YUgydmdESXBTeTVIV3hnR1VBVmNqREN3T3ZDbTlmb1AwTnYw?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-19T19:19:00.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
         "title": "Euro Struggles as Markets Expect Limited ECB Rate Rises - WSJ",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLU50MXZxbFN0cEZkazJOcF9CXzNuQ083bVF0c0lFXy1JRkRKcU5TdGc2X2U5V19EeFZETzFaZU0yOFZQY3U5QmRFWDVFTk5Zdmh4V3JvOXRZd2hlZk9sUkxhMGYwQmZpWXB4M0FfdDNJZkFhWEROQ09ySkVlSkdxdHIxU180WTY0ZzBiZVZHckFoMXJUaWpjZzdxQlFYb1pxOWZjb1U2ZGEtZllfUU9hN3lPcnlfcGdk?oc=5",
         "source": "WSJ",
@@ -2063,23 +2066,140 @@
         "bias": null
       },
       {
-        "title": "Finance and Markets - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBLcXBCR0lVVEpyNElYSXM1Um5FZ1RyRDdjX3dWNWIydi1IOFJLYThiQXg5cEZnOXRKcGJBYXVZb3A?oc=5",
+        "title": "News Quiz for Dec. 19, 2026 - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xWWlnUGlsanl0Ujhnb1ZkOFl2Ykk4d2JEblgxXzdKcElhdHY2STVocy1QdGF4RG56RG03OHRmU1ZFMXVmcWlPVmtDdlJEZ29pWjc4OW8yRjd6bHFJRV9raF82UFFqSXRhczE2QmRnZ1Q?oc=5",
         "source": "WSJ",
-        "publishedAt": "2026-12-19T15:15:46.000Z",
+        "publishedAt": "2026-12-19T11:00:00.000Z",
         "category": "financial",
         "bias": null
       },
       {
-        "title": "Smart Investor: 2027 Fed and Economic Outlooks, and Best Dividend Stocks - Morningstar",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWXZ3cmV5Wm90YkstcUFoQnZqT19uTTVRVFUxQS1BNkJHa3hCOEhMSHBFR2loRnZkX2hZLXljN2hFV3NtTkdfMVZpUS1hT2FEcjdKdnFfX2RHaVl1U0l0VUhubUhKeVl0NXZ0dXhHS0FuMFBpTUtWSG1TV1hDbkRPSjVTYUV5UHNBNW4tR3QwTUI5dV9VVU82bnlCeUJOdE0?oc=5",
-        "source": "Morningstar",
-        "publishedAt": "2026-12-19T13:00:00.000Z",
+        "title": "Prediction: $10,000 Invested in Apple Stock Today Will Be Worth This Much in 2031 - Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRktNMlpUajBzZExUbTNtSm1QZUZaNE1EbFJSUTJ4WkpYU2lJUl9xYmRUZ2NnV0RCdU5FVXVIWlNIMzhHQWprWFl0VEEyQWlNazg4SURES3NiZXZfSjY2clZzZUczZUxmNmZsMVBlaGt2MG9pRlBsWnNmbV9vVjF5VEJTaWxLcGxhUW9RSmFNSzktRk9ELTFsWm9IUW95ekZM?oc=5",
+        "source": "Nasdaq",
+        "publishedAt": "2026-12-19T08:20:00.000Z",
         "category": "financial",
         "bias": null
       }
     ],
     "geopolitical": [
+      {
+        "title": "Bullet found outside home of Israeli police minister Yair Golan as protesters block car, torch tree",
+        "url": "https://nypost.com/2026/12/20/world-news/bullet-found-outside-home-of-israeli-police-minister-yair-golan-as-protesters-block-car-torch-tree/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T22:31:45.000Z",
+        "category": "geopolitical",
+        "summary": "Public Security Minister Yair Golan’s security detail found the bullet on the sidewalk outside his residence in Rosh Haayin, a city east of Tel Aviv.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+        "source": "NPR",
+        "publishedAt": "2026-12-20T22:28:46.000Z",
+        "category": "geopolitical",
+        "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
+        "bias": {
+          "score": -25,
+          "label": "Lean Left",
+          "source": "NPR"
+        }
+      },
+      {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "publishedAt": "2026-12-20T22:19:15.000Z",
+        "category": "geopolitical",
+        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+        "bias": {
+          "score": -8,
+          "label": "Center",
+          "source": "BBC News"
+        }
+      },
+      {
+        "title": "Top Iranian missile scientist killed by car bomb: Tehran state media",
+        "url": "https://nypost.com/2026/12/20/world-news/top-iranian-missile-scientist-killed-by-car-bomb-tehran-state-media/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-20T21:22:24.000Z",
+        "category": "geopolitical",
+        "summary": "\"If the enemy harms our scientists, the country's talented people and scientists will continue on their path with even greater determination,\" said Hossein Taieb, senior Iranian cleric and member of the Islamic Revolutionary Guard Corps.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+        "url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-20T21:13:42.000Z",
+        "category": "geopolitical",
+        "summary": "Iran will close its government offices nationwide on Tuesday as a U.S. naval blockade and natural gas shortages strain the country’s energy supply heading into winter. The Cabinet approved the closure to save energy, state TV reported Sunday, saying, “All government offices and state-run centers across the country will",
+        "bias": {
+          "score": 48,
+          "label": "Lean Right",
+          "source": "Washington Examiner"
+        }
+      },
+      {
+        "title": "Israel Gives Hamas Three Months to Disarm or Face Action",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-20T20:23:06.000Z",
+        "category": "geopolitical",
+        "summary": "Israeli Defense Minister Avigdor Liberman gave Hamas three months to disarm itself or face potential military action.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "A Deadly Virus Nears a Megacity",
+        "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-20T20:22:25.000Z",
+        "category": "geopolitical",
+        "summary": "Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
+        "url": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-20T20:10:18.000Z",
+        "category": "geopolitical",
+        "summary": "Rep. Thomas Massie (R-Ky.), who has been a staunch opponent of the war in Iran, suggested Sunday that the 2028 Republican presidential nominee has to denounce the conflict in order to clinch the White House. “I’ll tell you what the next Republican nominee needs to do if they’re going to win the general election, and...",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-20T19:53:55.000Z",
+        "category": "geopolitical",
+        "summary": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia will face a sweltering lead-up to Christmas as the Bureau of Meteorology issued heatwave warnings for New South Wales",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
       {
         "title": "‘Hilarious’ video captures hair-raising moment boxer’s wig flies off",
         "url": "https://nypost.com/2026/12/20/world-news/video-captures-hair-raising-moment-boxers-wig-flies-off/",
@@ -2091,6 +2211,19 @@
           "score": 52,
           "label": "Lean Right",
           "source": "New York Post"
+        }
+      },
+      {
+        "title": "Fears England’s ‘world-first’ plan to force retailers to sell healthier food could be scrapped",
+        "url": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-20T19:24:32.000Z",
+        "category": "geopolitical",
+        "summary": "Exclusive: Anti-obesity policy has been opposed by industry lobbyists and government sources say it is no longer a priority A bold “world-first” government plan to force supermarkets to sell healthier food has stalled after a lobbying campaign against it, prompting fears that it is being axed. It has been 18 months sin",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
         }
       },
       {
@@ -2151,7 +2284,7 @@
         "source": "New York Post",
         "publishedAt": "2026-12-20T18:46:15.000Z",
         "category": "geopolitical",
-        "summary": "Demonstrators clashed with police, setting fires and shutting down a major highway during a nighttime protest.",
+        "summary": "New Israeli Prime Minister Gadi Eisenkot on Sunday condemned the violence that rocked Tel Aviv -- as his ousted predecessor, Benjamin Netanyahu, urged supporters to keep trying to bring down what he called a “government of lies, deceit and broken trust.”",
         "bias": {
           "score": 52,
           "label": "Lean Right",
@@ -2250,18 +2383,6 @@
         }
       },
       {
-        "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - CNN",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSldNMEZZUVQwa010QmMyYzJfUzY5TXFWLVlyVkxUVHNvcEtjZWZkbU9SX1BXaGNIajRZSTVybXlPUF9yWEc5YWxpVzlUU0JZbjhsZUgtTzdKWTUzNGZDdHI0aFRjOFlkZ0NoZ2ZmYThFZkczZVA2MF9EZWtOSFYzamxBZzd0UDNzREdBSjFHVmpLeFFKS0tFdnIydDE4c3N2cWdmUjg2VkxISHNocHRyS0FjQzd4Y1BKVVpN?oc=5",
-        "source": "CNN",
-        "publishedAt": "2026-12-20T17:25:06.000Z",
-        "category": "geopolitical",
-        "bias": {
-          "score": -48,
-          "label": "Left",
-          "source": "CNN"
-        }
-      },
-      {
         "title": "U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes",
         "url": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
         "source": "The New York Times",
@@ -2301,16 +2422,39 @@
         }
       },
       {
-        "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-        "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-20T16:34:34.000Z",
+        "title": "Will These Glasses Help Amazon Deliver Your Packages Faster? - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkprc0lDUHBOS0ZVT1ZHOW9Rc1lnU2xGMjlQMzcyTDY2N1FLcVh1VTJJMmNObDBKeEFjZno5N1pzOGhuUzJiQnduVTN0WUxGbFNIMThneDBSaXQ1bXVzb0RtX25zZEdJQjJmQTNDU1RqY1J3b0RVeVlKMUtMcjk5eTgzc1F1eERyWHc?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T19:30:54.000Z",
         "category": "geopolitical",
-        "summary": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+        "bias": null
+      },
+      {
+        "title": "Opinion | Why Philanthropy Doesn’t Always Help - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIM1BGQ0x4OWd0ODFWT21HZHdzUVBEcEZTOVdyT2pheE84Mk1FeW93SFY2WktuVjhSZUJZMVBZa2xnOWdlQkpxUG8yNVZ4MkprN090SlRaeDJaaEhFdmZFeVZWY2tyWm1uMVpfR2p0MWZOUURieVlaRXR3RV8?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T18:14:00.000Z",
+        "category": "geopolitical",
+        "bias": null
+      },
+      {
+        "title": "‘Two Nations Under God’ Review: What America Owes to Israel - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQVEyTmtXenRBUnE1YWw3TkZvbGVRQlRLc0x5TE1WZmVheFZJOVZmUlA4RlluQ2owcUlNM0h0eHV4UzNYZUYxSWI2ZmVvb21nRFJsWHNGNWdVNUp1QzFDcnlmQ3UwaXdxV2ZzQ0cyQXZQdEhkT0tKaFBMOWdvbF9SOEZwQmxsTTBXTDViQTMzUG1DYXVrZzFZa2l5SE5XbTZ3MVd3ZzJtbw?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-20T18:00:00.000Z",
+        "category": "geopolitical",
+        "bias": null
+      },
+      {
+        "title": "The 'Christmas Coronary' Is Real. Here's How to Avoid Heart Trouble During the Holidays - Newsmax",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVUUzTTNrNVJhdWpJN0NmaFZlYXhzU1B5ZzEydnZVODNHQ1cwcVhuci1QUzdQc3VuMVpLVFJrUnozb0JvbGVXcUFzR0FIcEpPb25zRmh4LUdub2pxeW5YLU1KWDFnb2pXeXRRMXpKckstNGRkRjFwTnF0S0dUSU5nRGhCMjJxZGJsQmJqTGRfejdUNGViSnRVUFhqbUVfVTIxaHhSRFZLMHRtUzduRFpF?oc=5",
+        "source": "Newsmax",
+        "publishedAt": "2026-12-20T16:29:42.000Z",
+        "category": "geopolitical",
         "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
+          "score": 68,
+          "label": "Right",
+          "source": "Newsmax"
         }
       },
       {
@@ -2327,19 +2471,6 @@
         }
       },
       {
-        "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-        "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-20T16:23:27.000Z",
-        "category": "geopolitical",
-        "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
-        }
-      },
-      {
         "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
         "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
         "source": "Fox News",
@@ -2350,45 +2481,6 @@
           "score": 55,
           "label": "Lean Right",
           "source": "Fox News"
-        }
-      },
-      {
-        "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-20T15:57:53.000Z",
-        "category": "geopolitical",
-        "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be overhauled, after a court suspended Fiennes’ wife’s lasting power of attorney (LPA) over the 82-year-old explorer. Alex Millington-Cotes wa",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – as it happened",
-        "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-20T15:52:00.000Z",
-        "category": "geopolitical",
-        "summary": "At least 45 people, including many officers, were injured after a night of protests in Tel Aviv We have video from the streets of Tel Aviv yesterday, where violent protesters wounded a number of police officers. Police responded by deploying water cannon, mounted officers and stun grenades to break up and dispel rioter",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-20T15:50:30.000Z",
-        "category": "geopolitical",
-        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
         }
       },
       {
@@ -2430,19 +2522,6 @@
         }
       },
       {
-        "title": "Russian attacks kill 4 in Ukraine while Kyiv struck Kerch Bridge for second time",
-        "url": "https://nypost.com/2026/12/20/world-news/russian-attacks-kill-4-in-ukraine-while-kyiv-struck-kerch-bridge-for-second-time/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-20T13:47:31.000Z",
-        "category": "geopolitical",
-        "summary": "A brief ceasefire between the two countries is planned for Christmas and New Year's.",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
         "title": "Violent Demonstrations Signal Fresh Risks for Israel - WSJ",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXVjUFo2Rzc1czMzMWpoSGtCWjVyOUxZSGhQalprU19CT2RBWkNGd09OOU1TTEVBeWNtR1pMSDhtMmNsR3ZuWHZ5NGdSdkEySzhlTG53UnNRZVB3YkE4RFhkX3Nack1QZGkzTnVxcVV5cjBuVTUyVllkYWlKcmNpTGlrckFkcHY5dzBzUWsxc2plWDA?oc=5",
         "source": "WSJ",
@@ -2459,63 +2538,20 @@
         "bias": null
       },
       {
+        "title": "Key tech staff face China travel curbs - Taipei Times",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qWlJtWDlhVG1wdm1nSWRqOEQ3d0E3cjRyaE1uZWZYNi1rZUs5N0lxcGxiS2lRUlo5T21DUjFHOVMydTg4X05XaVpDd3NOWnl1dENZMFUxLVV6TUZ4MTA2MHhSQk5wQTBtVGlETDNJOEFmYTRzR29wMw?oc=5",
+        "source": "Taipei Times",
+        "publishedAt": "2026-12-20T16:00:00.000Z",
+        "category": "geopolitical",
+        "bias": null
+      },
+      {
         "title": "Senators pass sweeping college sports changes as Iran war derails defense bill - WTOP News",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVR3Qk90djl3Ni13TTI3RVBJNVhyUUZSbi16NzJzRnJ5ZVVDb2Jmd28xX2xMdHBNcVhSemRydFhKT040aVhUQVdNYnpiODBCZ3BSWHhSQ0J4cGNmZ0RiWlJmQVpkc3UyUjhtWTBhVE5GVGp2dEFhczltaFpuZDV3bk8weFJZeDlpOXNKWDlEZzZNVmFSZ0ZaRWRHWXpvV2VBUktOaW9IMVEzZXNWRTluQzRqM2haSWs?oc=5",
         "source": "WTOP News",
         "publishedAt": "2026-12-20T15:40:17.000Z",
         "category": "geopolitical",
         "bias": null
-      },
-      {
-        "title": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
-        "url": "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians",
-        "source": "Fox News",
-        "publishedAt": "2026-12-20T11:59:56.000Z",
-        "category": "geopolitical",
-        "summary": "U.S. Ambassador Mike Huckabee discusses the Trump-Eisenkot summit, the strength of U.S.-Israel relations, the war with Iran and the growing Christian population in the Holy Land.",
-        "bias": {
-          "score": 55,
-          "label": "Lean Right",
-          "source": "Fox News"
-        }
-      },
-      {
-        "title": "Neither at war Nor at Peace, NATO Weighs Security Needs on Its Eastern Flank as New Challenges Loom - Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeG1HTDJVOVltVXQycTh2b19uV3BvLWFPRU05Y08xYTRFRTlYb0k2djZ5LUpzc1hEa21DVEswOWdnQ0FQTzUwWlhjdFVhTG1NaGNPWkpGNVBBdUwwajNteFVGTHhwSUhOb3Z6cEJYVUlvOXZZSjJJMFIwMUY1WERQbVRoLXZfZE5Nb3ktczh1RGc0bWVrWWVycmNVbWE4Z2laRmd4bVhHYXM3QVFYaGt4SmV5QjlPb3lT?oc=5",
-        "source": "Newsmax",
-        "publishedAt": "2026-12-20T10:52:55.000Z",
-        "category": "geopolitical",
-        "bias": {
-          "score": 68,
-          "label": "Right",
-          "source": "Newsmax"
-        }
-      },
-      {
-        "title": "Thief steals Brazilian news reporter Bruna Carvalho’s phone during live TV report",
-        "url": "https://nypost.com/2026/12/20/world-news/brazilian-news-reporter-bruna-carvalho-has-phone-stolen-during-live-tv-report-on-sbt-rio/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-20T09:16:07.000Z",
-        "category": "geopolitical",
-        "summary": "“No. I don’t believe it. They just robbed Bruna Carvalho’s camera.”",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
-        "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
-        "source": "Fox News",
-        "publishedAt": "2026-12-20T01:56:42.000Z",
-        "category": "geopolitical",
-        "summary": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
-        "bias": {
-          "score": 55,
-          "label": "Lean Right",
-          "source": "Fox News"
-        }
       },
       {
         "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land - WSJ",
@@ -2538,22 +2574,6 @@
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05TmwzdTYwR0xUcnI3am44akJqNFU5d2VnMG1TQVV3VHU3Y3lyUWJOTEljeVhkT1dlbjE5TnY1MW91YkxUNzlscUhiNE9QYTJTZGtGaUo0ME9KVjZ0TXBrU09IVnQ?oc=5",
         "source": "The Jerusalem Post",
         "publishedAt": "2026-12-20T06:20:38.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "Will These Glasses Help Amazon Deliver Your Packages Faster? - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkprc0lDUHBOS0ZVT1ZHOW9Rc1lnU2xGMjlQMzcyTDY2N1FLcVh1VTJJMmNObDBKeEFjZno5N1pzOGhuUzJiQnduVTN0WUxGbFNIMThneDBSaXQ1bXVzb0RtX25zZEdJQjJmQTNDU1RqY1J3b0RVeVlKMUtMcjk5eTgzc1F1eERyWHc?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-19T19:30:54.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "ICYMI: Our Favorite Features From 2026 - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CV0hvMDZKbUNISDRNbU1PV0c0a0hyLTU0RkhaWm9ycVVJLVVJSmJSTU9qbXpoOUFEMnNrX2FMUVpBd09LOVJaQ09qUG9NengxR0Q5cmg1SjlRYnd3WGRMckNSTXNIem9TaklVaVFIZlo3bWtGblJlU3hfcUI?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-19T13:25:00.000Z",
         "category": "geopolitical",
         "bias": null
       },
@@ -2582,26 +2602,10 @@
         "bias": null
       },
       {
-        "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know - Al Jazeera",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXzFHdVVNaDZ3X3c4S1Z3dnhiRkRvbXg1elg3QUI2ZmdRY1oySjluWGY4cVB5LVctX3o1QzE0QzAwbno3cEZkRlBub2wyNmJpc2RWREs1d283TkNxQ1JGUzY0bDJuWW80ZWd2OHpUNmpRM0JFMmc0dWhHNzB1S2c2MVNJZTNfNFVXM1VQcmRueUYzd3dYZEVUNjEtbWtqRVhaOFJVaGoyRWZYVTNB0gGyAUFVX3lxTE5QVzZXTWlxa1I0Vk1xQWRqUjNPWDE0OGN6dmtCa252dDI5a2x2Ymw4RjZGUDVlLTVMZFNGUVlfWFZFNGNXNmdfejF5d0U2T1YwSVlHWVVwRnlicmlPUm0ySHdmZ09Zc09pUHZwMUJQY2FRS2pMbkNiekdJTkpFM3JRNXM0cWNUdDA5NmI1U0F3cUtLd2h0RjVUNGdjeVJIcWNsQ3hFRy1aVkJRWDRUYlJ3S2c?oc=5",
-        "source": "Al Jazeera",
-        "publishedAt": "2026-12-18T23:01:57.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
         "title": "Opinion | A Sports Mogul’s Bewildering Insurance Scandal - WSJ",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemtZSEtQdFJuUTJIdDFyYzdyRXo5WkVHdkJPVlpEa2xSMUJ4ZVNLV0wwZm9NVWNBY2ZSRllfUWQ5eXlvVW5QdGdabVlYMkpwdndpTERvZl9PV0tXZmRCT2F2SnJoZWN5LWNYdjE3akVlZGpPVVdXTWJZZWprbmZvczYtTjZ1NWVUdlE?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-18T20:50:00.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "Exoskeletons and Sock Robots to Aid Japan’s 100,000 Centenarians - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Q1dXcydW5wdjIwWll0dlB3MU94V0d0ZFpXNm5BZVZ3TWJwLWtINldsMWlqVWdpUnJUcm4xNFV2VWloMHBUZ3N0RG0wYmNvdExpZ2NodVNBbmFndEtaQnEzQnJFdm9ILVRKNE5WZWR0dy12ME11dW81TUpITGViWmc5aE5OdTdVMGFmV2FZVGxEemZnY0Zabml2aHFJdw?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-18T16:55:00.000Z",
         "category": "geopolitical",
         "bias": null
       },
