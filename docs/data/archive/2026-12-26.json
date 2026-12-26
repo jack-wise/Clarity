@@ -2628,6 +2628,986 @@
       "publishedAt": "2026-12-24T19:35:00.000Z",
       "category": "geopolitical",
       "bias": null
+    },
+    {
+      "title": "Western public opinion towards AI defined by distrust, survey finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T08:08:11.000Z",
+      "category": "ai",
+      "summary": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according t",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T08:00:16.000Z",
+      "category": "ai",
+      "summary": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "SpaceX Could Be Worth This Much if Its Nvidia-Powered Space Data Centers Take Off - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGxVQWNTQTZ0XzBqOFFGQlMyWlF0NUVhZVIzQmdQM2x0WEhrTlpWaUQxWHp6VEdTN2wxN2JSRmlVMGFfeTVZanZ6czZGTk9DRWczWFlwdkRIYm9NdDh1Z1BvejROZVF6al9aaHFzNkdwTWZGdWllT3lXMjV0aUtHbXRZYXp2TVBDOUVYN293cGdpQ1piYWF2eG9YOWFLTlhrN3g4c0VsYWJrV3lCUldyQXdxUHpJVnc2UWU2VTF1ZHE0QQ?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-26T08:30:01.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "AI, Divine revelation and the future of humanity: Can artificial intelligence and spiritual consciousness coexist? - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajBfM3hPazdKUllQNHJRTWpSZVhCTG9PRnhob3VSTzJxcXlOTDNTTDk3X0xkbWtTSXgyYlBkajk1clJoZ2lIa25xa2pfOFhqNmNIN0tNVkNjQm14dFBsbHQ4SUZDMFFTV1U2WGZRMkpXbS1TbzU4QlBOWXhWUXljWFNwaktfbHhQRjRBT2ZVMWgtVGpyQU5mNGI5Q2dUQ3lzVFVFX2hrTTFyNTAzVWtDd0Q2aDZlNlU?oc=5",
+      "source": "Newswav",
+      "publishedAt": "2026-12-26T08:00:25.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China - CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZV9RUXUzWXVLUGV3eEZ2WDJWbVktamF3VGRMaGVBWEhpUk11S09DTXlJNDVCeGhOQjMzblE4bW1nVUt5aUowVEVHZExwakxRbHdLRlhpUlB6SUhZUHZOd1VvS3BZaGxJOGFjbWhPQTdYdEV3VkhJV056MkhsZjNoeg?oc=5",
+      "source": "CNN",
+      "publishedAt": "2026-12-26T05:05:44.000Z",
+      "category": "ai",
+      "bias": {
+        "score": -48,
+        "label": "Left",
+        "source": "CNN"
+      }
+    },
+    {
+      "title": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-26T05:01:53.000Z",
+      "category": "ai",
+      "bias": {
+        "score": 0,
+        "label": "Center",
+        "source": "Reuters"
+      }
+    },
+    {
+      "title": "'The King and AI' and 'Cancer waiting time target missed' - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iQkVfUzIteGhzZWR3b1lMWFVOZG1FbWg3OTBDZHl1ZFRFYzE5Y0RsNjFSeWs3QzFOV1Y0NWtlT2NDRVU1QlR2SDlkRWFpaHpFbHQ1dDNQbjNIbzA?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-12-26T04:52:17.000Z",
+      "category": "ai",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC"
+      }
+    },
+    {
+      "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFNSWUNoaHNySjBJUS11ZGpyS1pIcDNCZ2dhbEZ0bXJXeUlOck0wMkd3M2RhaUd0a2lMTWJlcTBnRnZtVTNhMXhmQUhsZ0R3bWp5TFVVSkh1Q2F1MGVpNjF1aHVQN21CWXd1UjlrN3poNjdlZHJLODNkdkNTczlOa2VhNEZuTHc0M3BwaElmdVRCU0w5eUxSam52bmtTQ3ZVaFktWlhyNFQ3LWlZNWluRi13?oc=5",
+      "source": "Bloomberg.com",
+      "publishedAt": "2026-12-26T03:58:00.000Z",
+      "category": "ai",
+      "bias": {
+        "score": -12,
+        "label": "Lean Left",
+        "source": "Bloomberg.com"
+      }
+    },
+    {
+      "title": "Safety tests for powerful models, role-based duties, liabilities among AI consultation agenda - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOS2xOWE9QcXJ5QVZkcjBQb2ZCUnF5TmRvalBlZHpkZE1WbFJJUzlhQl9YbW13QXRzMm9BQ3gtT3Z0bVh1N1lVVnVSUVhzak1oRXlpVFlEdjh6TDRrelBfd09POUJqZHplZnAtWXdKZmp2TlhEalVjMGVrWWpPbm01alNVRU1MaHhIc09kLUNjVjVaWGgtdzVRUFpvT0M2dC02TFBxQ29DWDdsWEthVWpmTG50TzVpNU9SOEdhYnBFanhNa0RUVVBIRUpseFNhb3JfZ1lJWWlFWEV0dFZEczdxbGoxQUhKQi04QXdLWDVaYnplbzh2dmhqcNIB_gFBVV95cUxOcF9Pc0Ffb2xEOTkwVVpGQWpMQTBHZ3k2ejBEQUl6NG1xZENicjR5SktXUGxpVGNaYkZBb19wTVdWZlhuSFJiSXBYdE9mUkxWb3FYNl9vdkpSclc0am14VTRWTVNZallYSHZZQU9NMEkxSURlMUhHbUtPUVd0dm1KTVg3RnByNEktZzlTcEcwSkFfTlJhLTNrRE40OFVfSDRMNjN1NmNoVG0tZTFYRnpjLUFJS1pzcklKWkdNYW5UQkJra0NDQkhOamR4Q19ka3NIVm1OVUYtclRuSHpBQnptajNjUlZVVG1jS1d3dGpBTEt2ZExnckJCTjZ1aEdLQQ?oc=5",
+      "source": "ET Enterprise AI",
+      "publishedAt": "2026-12-26T06:36:28.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "China Plans Ultra-Large AI Clusters in 2027 - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3FKRUtpYjVOYVBoazNGUktKSVg2a284aGxSOXJ6cDJtYWJOWWgyN3dEV2J6endBclVEMm50NDM5RmhqVFhoOFducENfX203TnUyaEhKZnVmUnZtWFJWZnRkbFY4djdIVUFiQmtVMFhxVmI1aFZwUmRvQUlkcEd3NmRPblJrc2R2SUxpM3A0cw?oc=5",
+      "source": "CASRAI",
+      "publishedAt": "2026-12-26T06:32:19.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "Is Kimi AI Safe? Privacy, China and Your Data (2026) - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtQ0VrY2tDTlQtRVprYUIycXZiNGxOX1ZUdXNLUjE4YVVSZnBYTkhYUENvUjM4bTR0a2lDTk5yY1NwWUJrQ1ZYVg?oc=5",
+      "source": "Fello AI",
+      "publishedAt": "2026-12-26T06:07:40.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "Bridging Artificial Intelligence and Renewable Energy: The Research Contributions of Dr. Dinah Punnoose - TechBullion",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOUZPdjRPRnlpWlU5cTZPaGV6R0czV1BLLWZCSmxnY3NGaTNFMlZEN1FuN2ppZlg3b1hxTUgwT1lNV3NuRVJ6X2FqRkkyaWlSdU9meU9HYTBNbG5WUENULWw0LUdWN0NyT2ZhNXlUa1VOZnZzVWZJSDBOek5mLVhmVVcyTXVmOVlxVTY3TlFtU3doVkFhX01sMURJVXJ3dThXb0piUlpzMU1pNGJjUEtlWGsweUZuTUVmOVhwSWcyS1JnR1h2?oc=5",
+      "source": "TechBullion",
+      "publishedAt": "2026-12-26T05:49:36.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUGZfdkxDSnMzeWRPcU84TkdURDc1T2wwWDNQQkU5eWFIdXRlQTRNYndwOE9aWDJoWndfeGxsam0wWWllMnR0Ty1Ya0JabjJQMzRtWDRBcUQzOHhHLWgtRFo1MURfdGJOYkNjaTM2OW02RDlMa1hRTDRjTUg5UGRNOWZWSmRMUGFGS3F0WXk2aDlXQXdYRDlGWHBBcVFGbTRYQTZzN29rR3MxR2FYamdtaEFzSDl1bWVPWmNUOW0xclJ3NkNjVVVv0gHOAUFVX3lxTFBVM0xiX0VqeVlXdmJxNi14a29WaHBoamVhTUJQOERybjByUm5nanlROGxwbE1OQl9ocEVQaWp3ZTBmSnV3REpvbEhLZ3Z0dm5jdGU2M2Y2dHNoN1BSR09ib0xiVTlfQ2MxcGZBTjdtQ3ZZTk90V3VmSWdzQWRuRzJJbXpxVU1XMEhpcGUzQVBJTzBfM1IwMUpPN1g1QjZsMHpDTEtVMGdfRDNfc3o4UXI5cEJ4Q296a1JxTGxEelZzdWVMbjI0S2xIUUtJenFB?oc=5",
+      "source": "The Indian Express",
+      "publishedAt": "2026-12-26T05:46:17.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "AI labs lose at least 16 staff as workplace data shows gains and strain - Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEhCckdPeGpZWGtvSnNUN3RUaTduRDF5aWFTaEE0T0tuUDE2RjhYWjZZZjd1aGstSVN2X09JaHJFWmJVaExjS09UazQwZFRfZGZtYjFObkRicUh1dlV6N3NkVUpJMGJHa0s4Nk91LXRwMGJWcEp3OVhTQ3ZHQU9QZVFIZFpuMG04TEJkOU1sUTdsYnQwTEFEMktRNGkwbE5yWHhfVw?oc=5",
+      "source": "Cryptopolitan",
+      "publishedAt": "2026-12-26T05:34:35.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "South Korea’s president proposes paying citizens to learn AI as use of free national AI apps falls - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5YlZlSk9qMVc5UDJMTFEzUjZTeVRGRG4xQ19ndVFhQjloY1NkSUQ1aVFEakdMS2dlVWVEcWdZa1pvaS1jLVlwVEMySWhjckdRRUR0UUt5Yi1wQlFrSXpobkhNUXptVWZDdGRXNGFkb09mbFNx?oc=5",
+      "source": "CASRAI",
+      "publishedAt": "2026-12-26T05:32:02.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "Mexico’s drive to build a chip sector on back of AI boom - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFlndXk5aEVnbkVVaFRpWUdVbF83Z3ZRM25DTWNwdldlUk5vNW9tRFRkZU55eWFHZUVaeGlKZEk3Um5MVzkxWlk1akpoeWV5YTBFdUZRNW9SRmZuQVhFQ3h1MG1FcHlSLXBNYTlEUUFGNlRGZjhaQlFURWd6OENDZFI1TUs?oc=5",
+      "source": "Financial Times",
+      "publishedAt": "2026-12-26T05:02:06.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "China Plans Faster Data Rules to Support AI Training - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aMWpzR185b09EXzF1ZGdvck5wVm5SWmJvZFpwVjFQVk5IWHk1ODcyOGJfaGQzQnJoUzRJWm1HUU41ODh2OUxLVE8wQVdtWkVVSXFTbHVVWGVudGdVT0J4a1ZSMTBQYjZqV2VvZDE3bFdNMF85V1NMcjE1dUtabUk?oc=5",
+      "source": "Emergent",
+      "publishedAt": "2026-12-26T05:00:22.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "Elon Musk challenges rivals over their artificial intelligence capabilities - AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNNWh1YzI2dVRFMHVjVkpwNU8zR2o2NXFUZ0dnZzE0bEprdDZnNDVraVZxUkswSThoYWpNOXVUb2tpWVV4YTRFNzkwVzRIZU5XczVFbA?oc=5",
+      "source": "AzerNews",
+      "publishedAt": "2026-12-26T05:00:00.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "AI 'pace-quitting' hits OpenAI, Anthropic, DeepMind in 2026 - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcWVxWEhxLTdVUFFVRzlrM1Fqb0dnU3l3M3lJYTFwMy00TjIzXzlfZGN4NV9VaUZjUjBOcG53cWVabWU0REVQaUI0dG9xc0htcUpMZXowdnlONlFvdnZjc2JSR2ZzdFczdnZDNDd3VnU4b042NnY5MGp1bndKY2UwR1piWjE3a0llR3c?oc=5",
+      "source": "AI Weekly",
+      "publishedAt": "2026-12-26T04:59:59.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "TechCrunch Dubs 2026 the Year of 'AI Pace-Quitting' as 16+ Safety Researchers Exit OpenAI, Anthropic and DeepMind - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWS1ST1ZrNDRfeHVOX1JaNEdCd0RiUTIyakpIaUdBV0R5cjdOSVMwNTE3UnR6Y0J1WkEwX2NNR0MxMElsM3N1cEE2VjdUNmlvNVhfVEJRV1NZS2NrZ0ctcmdvY0wtcjlmV285U0JiNGowYTZ3dGFTanZsR29pSDZya1BqZDNaY21QV012MWRaeVNwSklNNVdTOUxqMlF3YlJDX1pKZE1aNVRBQQ?oc=5",
+      "source": "AI Weekly",
+      "publishedAt": "2026-12-26T04:59:59.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "AI girlfriends vs Sophie Rain: After earning $121m, OnlyFans creator blames artificial intelligence for losing revenue - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcFRKRGYzbUlST2NfbEY4YUZybHdYYkF4d0l6cmM5bEQxWEZfaGs3MENPRGNxemZseWg1c0plaEN4TGtYTFVUS0VkYmN3UGRfcW1SdHREamxlaEZWdXo4MG1OSl8xVlNvcmRpdWoxOWktbmtaOHBLUW1VaGVuTXJHa1g0ZjdTRTFWbjlYYmpVRlhoclhUTnJ1Mm9NeV9SZXJMVDRaVEczLW0wWjRDRkp6N2tJNlJERkRUZ25BSEdNdTlyNjVOYy1kQ0NUejdudkgxWE41ODJVMTVFNkFHQ1VmVkpQMGtyb0JqRi1XVE1hcGc0aXJjRWVaQkRn0gH_AUFVX3lxTE9nMUxfZlA5a1BUVnRWRzBwN2NfVGR5elVNZ0VGc2JUSjBpcmdvbW9TazVRUlM1WDJ0b25JYzRKUkxHa2UtX3pPTkc0RXhVc1JiR1BUQ3pBX051MHF5bkZUS2VqaHNHSlNnT1hZUFIxX0VINGk5cFZmQzBsY19faGtmRnRVVUdoVU1tNF9UN2U3TjU3RVVTSTBwWkJvdGJoaHR4dkp0Mkh6Mk5IbktLTFBsc29QcjMyNFR6d3BhaThaTndxNVJiaUd0eHo5ZUNhR3lqa3JPaVBRaG9Rdl9zMnh2bHA5QVJEd1BFSUFBeHZXTmRUZ01XT001VGFlR2dtUQ?oc=5",
+      "source": "Livemint",
+      "publishedAt": "2026-12-26T04:49:54.000Z",
+      "category": "ai",
+      "bias": null
+    },
+    {
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T02:30:00.000Z",
+      "category": "ai",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "German voice actors who fear being dubbed out of existence by AI - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hS3kxajNIT1VNSU9oQVlDOEsxVDJEZzFLdHU1V3UwRC1JY1lTUDVEOU0xNzlaclZGSjFJbTFHa1dXTTlzcWEyYlQ1VHI4Yk5tNTBjWmVRcEotcFU?oc=5",
+      "source": "BBC",
+      "publishedAt": "2026-12-26T00:15:05.000Z",
+      "category": "ai",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC"
+      }
+    },
+    {
+      "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0Z4R0x2VHhxYVFjdHJiQ1h3YlJ1RUN5cnZxeDFvVnN4RFdSSU1URjh0dnJOZng2Tzl1anpvblM2dlBGd1AzR2hveHNQeUs5cEVQc2hES25RNl92U1RtQ3JPOFFUOEhmUmt6Y2dyNW1MZURlaHA0NzA5Yk5wZkU3dXNjdXZTVDk4S0ZMS00yQTlfM1hndXpSeTFTRVFlb2RfZW9xamR4Nmt6ODk4NXNV?oc=5",
+      "source": "Fox News",
+      "publishedAt": "2026-12-25T21:24:48.000Z",
+      "category": "ai",
+      "bias": {
+        "score": 55,
+        "label": "Lean Right",
+        "source": "Fox News"
+      }
+    },
+    {
+      "title": "Pope Leo’s ‘Wake-up call’ needed on AI during Christmas message - CNN",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWxWdXM2MVpIUzJBWmhqNnkyVDI5MTdBNVNEeGFGeExkeWpIaDJacE14QjEyNExZckY2YndVelppMWVoSWFESlZTNXFEa1NkY3JscF9hWjZjanRFRjA0elJtdmdxS0lBNzEzZ1dGVElnaWZrd0xKdVJ0OXVrSVE3M1B0X3FYdUdHaS0yS1RhNDRnMlYxSHlWbEQ2dnlsVXNnamRYMXJn?oc=5",
+      "source": "CNN",
+      "publishedAt": "2026-12-25T15:04:00.000Z",
+      "category": "ai",
+      "bias": {
+        "score": -48,
+        "label": "Left",
+        "source": "CNN"
+      }
+    },
+    {
+      "title": "OpenAI resuming internal use of AI model that planned wedding - The Hill",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yaTF4OVEzQzk5b0k5WUZhT0dyajY0VHVJUVVCVDBLcmJoNFFvTHVuR1V2SEExb2xEWTI2X29vejlpb3JPaUZ6aXpnR3ZNNDAtMy1MY29RTjRHTTJLT0xVQkloajRKX3B5NXlBLW1aZW1VSVN2QnFSeXJDaFZUZ2fSAYQBQVVfeXFMTzJfeWk1ZDF4UTBhdE9UeFM0bnpwZVIwYmdwUFptVlpzTkNFU2lMUXh0STJfQTdOVl85TlFSTVV4LXJmNEFXdklOM2hMdW1obE1Vb3BYRUR0LXo5U2ZNZUZRZnV3WHE4UGxqandhdGE5NTY5Z2h1R0pCOHZmVGY1b05IZDNh?oc=5",
+      "source": "The Hill",
+      "publishedAt": "2026-12-24T23:08:00.000Z",
+      "category": "ai",
+      "bias": {
+        "score": 6,
+        "label": "Center",
+        "source": "The Hill"
+      }
+    },
+    {
+      "title": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern. - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTkgzMzRRVzlyWVI2LUZqZ2NoXy16QW94Rkl2SHkxZm9ib3Q5TFEzV2NBdjlsbDZNSnRfWEFZQ3laVjBOUHAzaDFPdXJKbUl2QVZneUlIWkNQVE1yYXBBbFZySEhJelJiOEcxUGt1NGhmMzhjZzIxbGhCSl82Uzl5R0cyTTJ4alN5ekR6ZlBjNTlSTzBVVFRqVzVzSENYTUZxZEtHVWtFcjJIRFotd2ZQQlRVTC1CUnMtMURNRWhjTGhWSEc4Y2s0?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-26T08:01:41.000Z",
+      "category": "political",
+      "bias": null
+    },
+    {
+      "title": "Cowboys deny college team found their game plan for Sunday’s clash with Jaguars",
+      "url": "https://www.theguardian.com/sport/2026/dec/26/dallas-cowboys-game-plan-new-mexico-frisco-bowl-jaguars",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T05:33:57.000Z",
+      "category": "political",
+      "summary": "College staff reportedly found plays at NFL facility Schottenheimer says documents were ‘scout team cards’ ‘It clearly should not happen,’ Cowboys coach says New Mexico defeated Liberty in the Frisco Bowl at Ford Center, the practice facility of the Dallas Cowboys. However, things took an interesting turn when the Sant",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T04:34:41.000Z",
+      "category": "political",
+      "summary": "Paul says he is in concussion protocol after defeat American suffered second straight knockout loss Longtime rival KSI challenges YouTuber in ring In pictures: Paul’s Christmas knockout nightmare It didn’t take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cédric Doumbé in thei",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "US Navy warship spotted off the coast of Cuba",
+      "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+      "source": "The Hill",
+      "publishedAt": "2026-12-26T04:09:33.000Z",
+      "category": "political",
+      "summary": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video verified by Reuters was captured by passengers on a cruise ship, showing the USS Hershel “Woody” William",
+      "bias": {
+        "score": 6,
+        "label": "Center",
+        "source": "The Hill"
+      }
+    },
+    {
+      "title": "US warship spotted off the coast of Cuba - CNN",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dem9Bd0lkemJMYVU4ZzlaZ2dUd0FqXzVSVVhSelBXRDFWbkltUndHcnd2d3BURVJQRk5uSjFscHlJNG9Cd18xMkpFS1UxUEhUeTEtYVRzU1VkZzZGTVpoNVpqSGpDQVVmQkZxSVp3NE02cDhTZkpn?oc=5",
+      "source": "CNN",
+      "publishedAt": "2026-12-26T04:01:41.000Z",
+      "category": "political",
+      "bias": {
+        "score": -48,
+        "label": "Left",
+        "source": "CNN"
+      }
+    },
+    {
+      "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
+      "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
+      "source": "Fox News",
+      "publishedAt": "2026-12-26T02:42:18.000Z",
+      "category": "political",
+      "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push &quot;performative political theatre.&quot;",
+      "bias": {
+        "score": 55,
+        "label": "Lean Right",
+        "source": "Fox News"
+      }
+    },
+    {
+      "title": "US gas prices hit a record high for Christmas Day pricing",
+      "url": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/",
+      "source": "Washington Examiner",
+      "publishedAt": "2026-12-26T02:41:12.000Z",
+      "category": "political",
+      "summary": "The national average price for regular gas this Christmas Day is $3.35 per gallon, according to AAA. This is approximately 24 cents per gallon less expensive than a month ago, when gas was $3.59 per gallon. But while Americans have enjoyed some financial relief at the pumps in recent weeks, today’s gas prices represent",
+      "bias": {
+        "score": 48,
+        "label": "Lean Right",
+        "source": "Washington Examiner"
+      }
+    },
+    {
+      "title": "Joe Concha touts Trump accounts as entrepreneur pledges $1 million match",
+      "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4844760/joe-concha-touts-trump-accounts-entrepreneur-pledges-match/",
+      "source": "Washington Examiner",
+      "publishedAt": "2026-12-26T02:18:36.000Z",
+      "category": "political",
+      "summary": "Washington Examiner columnist Joe Concha praised the effectiveness of Trump accounts as one entrepreneur pledged to match Christmas deposits made on behalf of children. “The most lasting legacy of President Trump will be Trump accounts,” Concha said on Fox News’s Fox & Friends First on Friday. Entrepreneur Brad Gerstne",
+      "bias": {
+        "score": 48,
+        "label": "Lean Right",
+        "source": "Washington Examiner"
+      }
+    },
+    {
+      "title": "‘Tonight, he won’: LeBron and Bronny James become first father and son to face off in NBA",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T01:58:23.000Z",
+      "category": "political",
+      "summary": "Jameses are first father and son to face off in NBA LeBron scores 24 as Sixers rout Lakers 126-104 ‘You don’t even dream about that type of stuff’ Nobody has ever done family time on Christmas quite like LeBron and Bronny James did on Friday. The father and son made another slice of NBA history when they played against",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+      "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+      "source": "The Hill",
+      "publishedAt": "2026-12-26T01:50:22.000Z",
+      "category": "political",
+      "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans as candidates weigh whether to keep President Trump close or create distance from some of his unpopular policies. Speaking with conservative podcast host Owen Shroyer, Greene predic",
+      "bias": {
+        "score": 6,
+        "label": "Center",
+        "source": "The Hill"
+      }
+    },
+    {
+      "title": "Fmr. Trump Deputy NSA Coates: Should Try to Get Internet to Cuban People",
+      "url": "https://www.breitbart.com/clips/2026/12/25/fmr-trump-deputy-nsa-coates-should-try-to-get-internet-to-cuban-people/",
+      "source": "Breitbart",
+      "publishedAt": "2026-12-26T01:32:47.000Z",
+      "category": "political",
+      "summary": "On Thursday’s broadcast of the Fox Business Network’s “Big Money in the Morning,” former Trump Deputy National Security Adviser Victoria Coates said that economic strangulation of Cuba’s regime is the right strategy and we should work to get “Internet to The post Fmr. Trump Deputy NSA Coates: Should Try to Get Internet",
+      "bias": {
+        "score": 78,
+        "label": "Right",
+        "source": "Breitbart"
+      }
+    },
+    {
+      "title": "Fmr. Trump State Dept. Official: Goal With Cuba Should Be Force Leaders to Relocate, Pressure Is Working",
+      "url": "https://www.breitbart.com/clips/2026/12/25/fmr-trump-state-dept-official-goal-with-cuba-should-be-force-leaders-to-relocate-pressure-is-working/",
+      "source": "Breitbart",
+      "publishedAt": "2026-12-26T01:32:45.000Z",
+      "category": "political",
+      "summary": "On Tuesday’s broadcast of the Fox Business Network’s “Evening Edit,” Amb. Nathan Sales, who served in the State Department during the first Trump administration, said that the pressure campaign on Cuba is working and the goal should be “force the The post Fmr. Trump State Dept. Official: Goal With Cuba Should Be Force ",
+      "bias": {
+        "score": 78,
+        "label": "Right",
+        "source": "Breitbart"
+      }
+    },
+    {
+      "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-25T21:34:43.000Z",
+      "category": "political",
+      "summary": "Bills end Broncos’ record run in one-score games Bears and Lions clinch playoff spots as Packers fall Seahawks tighten grip on final NFC wildcard berth Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining, sending the Buffalo Bills to a 24-20 Christmas Day victory over the Denver Broncos and ending",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "A Running List Of The Totally Real, Not At All Fake Awards Donald Trump Has Received",
+      "url": "https://www.huffpost.com/entry/running-list-of-fake-awards-donald-trump-has-received_n_6b295f0ee4b0abd3a8e83983",
+      "source": "HuffPost",
+      "publishedAt": "2026-12-25T14:40:17.000Z",
+      "category": "political",
+      "summary": "The president is the \"undisputed champion of beautiful clean coal,\" and he has the trophy to prove it.",
+      "bias": {
+        "score": -65,
+        "label": "Left",
+        "source": "HuffPost"
+      }
+    },
+    {
+      "title": "Exclusive | Jim Carrey Sells Oceanfront Hawaii Home for $30 Million - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS19EVHh3MlcxdWxiUVVBUlpMbS00N05kVzJHUTJsZzlZZE41TWhVeEprYmxmUk1NTFd1YmFJdml2UWlCVjJzTDBXY0dTMW43bFhlM2p6X1RsV29JejIxWmNVWXVwTWs0d3hSUUktR3Y5bE5JeWxuMEVSc29uRERvRFl3?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-25T23:31:15.000Z",
+      "category": "political",
+      "bias": null
+    },
+    {
+      "title": "U.S. companies quietly revisit DEI as political pressure eases - Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcEFHSm5jLUhiX2s3Z0M5dzJJSDRpSUFreThPWmxvUkVOR0NfRENJcTZJQ3NxLVlILS04UWhNSjg2UXZJTTU2dTg0N0NHaENTT3BNUUV1MFpOaWVVUmRfOVI5M3dEbC1ZMGJ5V2hrLXZJVTMxeXR1NF9nblk0bnlfZ2xWZktrMmRsLXJJT3I1SVU1ME9rT0FOcXRvb21YVzJid1BubHdwUTNJekYycmcxMQ?oc=5",
+      "source": "Los Angeles Times",
+      "publishedAt": "2026-12-25T19:53:27.000Z",
+      "category": "political",
+      "bias": null
+    },
+    {
+      "title": "Gold Settles Higher as Oil Prices, Dollar Slip - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjNPcDl1LW1BUl9vOXdyNHdvM0Q5V0ozVVFLSmpvem9YWWw0ZUpWbzlaMFZoaEVfdnlaOUk5RlU2Z0d1MkhFbzhubkQtWE5rbHpidVFrWk82NUZKaDlmTTNZNUxmXzhDUFRaZzdBZEhad1ZHRGgxbVhQNFhjT3o5Mkl5Z2M0M1pOWDF5UEpYamRuX1kzT2hqX3ZmT2hsUnZUY011Y2dtczJEUDNkQ0NXaDB3?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-24T18:37:00.000Z",
+      "category": "political",
+      "bias": null
+    },
+    {
+      "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
+      "source": "Seeking Alpha",
+      "publishedAt": "2026-12-26T05:17:29.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "Fed gets another warning as inflation reaches a 3-year high - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU1ERGdjWk91SWRTOVE2RVJwLTVvek91ZmN3VS1ZMUN4OEhEaHpPcjdtbElMNktYak1JRUVPbm5ncTRhR0VtWm82RHo3UGZ4NkpVYm5aWUhfSVhZSm81U2xqRUxneVBLSHdjdE51R3RGaGZZb2ZJYVNFbzYtcnRoaA?oc=5",
+      "source": "TheStreet",
+      "publishedAt": "2026-12-24T21:37:00.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "U.S. inflation sticky, Washington-Beijing truce extended - What’s moving markets - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFBEN0FNTDRKMmN3ZzF5TDhzaGZwckxwam1BRmt5amYzS3d3TDhSSFdxWTRnU2pyeGFLN29oZU5NRldwWm5aT3JzN3JsWTItVUdOMzlCa0ZqN3pvTFMwUDBWUHBaZHNib012TFZqYVZQd0M1QjR3TWhNeFBjZWxYaGNONWRtalBUM0d1RWxOdkJqNmlKMzZZU2t5S2NXM1d0VmtCSzVLVmdZamEyc3hwc3pPOE8xWTNJb2h6WlNsdU1kbnFQ?oc=5",
+      "source": "Investing.com",
+      "publishedAt": "2026-12-24T09:07:36.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "Two Rate Hikes, A New Fed Chair And An Inflation Shock: How The Fed Changed Course In 2026 - Stocktwits",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSHJmSWNFRFl0R2lTODJEcjNJb1cySTlJSno4aWRrUHYyRnlKYTlkRmJoYThWRi1ldXZTRmF1ZnF2U083TWNIbVJGQzAtRTVHWGJxOFNTWl9sWlVielBkVDRWc3RodmJTdWVGSGNfVVhsWHI4VGMxSUVDZUlMRTBDVGszVmpaQWRZMUg1UmZBd1NsVHVDS1E2ZHE4U25TVHFxcGtvODc3aEpaVVdKWHNybnFoajJvZ25Xc245M1Fn?oc=5",
+      "source": "Stocktwits",
+      "publishedAt": "2026-12-24T05:13:00.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target - AP News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZkYzIwSFRaUlFqMkhMS2VUeER0REpJVlZfSmswaVgzaEo3ZUJTZWZOMGY2bHBGTTdWbm84S1d1NnRVTjl4ODlZOV9uVnQ0WWszR3Jzc3p0Qmt5ZXNPQkg4VENzS0tLVVlCRkI5MFlEQ1czSHhJRG9saFJ2RVBkZmFLRndtWFFXSnlNd0dJaXdTX0dreHQwcExLdXlYV1Bpb1ZpdA?oc=5",
+      "source": "AP News",
+      "publishedAt": "2026-12-23T14:52:00.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "US inflation rises 3.8% in November, keeping Fed rate hikes in focus - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMThFci1XLWEwOF9sYU9waGxBTzluVmdaTWJBZnRJZEx2MFJmSXlZeUZGY1ZnTE5OMU9xZ0xCR3hOcjczc092LVJ6b0tOWkJUTERTbkQ3SHlONkxnUHU1NURTdDJIX2t3VDBFRnBueFk5NlJsVmFsU2pxZXdiSTRxelY3WjBpTF9ONWUzTGRxT1BpLUxBWHB1LW5rNmg1Q2FTMDlpRXFvTzVrWmYyMVlwNA?oc=5",
+      "source": "Invezz",
+      "publishedAt": "2026-12-23T14:32:47.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "US Fed's preferred inflation gauge near three year high - RTE.ie",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcU5LUExrclFvWlFWYV82STRzX0xJdzNFMGU4RDJiclgwLXhuTEVLUF9LMUdBQkJBbUhRRENpU053Ym1ZSEFvT2N4cFUxUVBzTERjbDVuZVgxaGhXaGxiR0o0ZmtFcnI2ZDg0d3dOcW5IUXhmM1A1eGhiSUxQZmNNcA?oc=5",
+      "source": "RTE.ie",
+      "publishedAt": "2026-12-23T14:25:14.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "High inflation, strong GDP reports bolster Fed outlook - American Banker",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkdmbEQ2aHYxa254aVo1TmEzdXlzVXZub05BUlc5X25CTXloY0d1aE51c1RfOGZOVDVheW1nZE1tMjJKdEEwTGZRV0lvRmVjdGd4czExeFBtOTY2d1ZrRlU1amExa2l3THFIdXVoTjRUNFlGRG9Ca1ZIVl9CczlIaUdhVUZteUswMXRKeUQ2UzBMamM?oc=5",
+      "source": "American Banker",
+      "publishedAt": "2026-12-23T14:14:31.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "Third-Quarter U.S. GDP Grew in Third Estimate - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVpHTUxJUlR4NUktLXhjRHE1cE5qa18wR3lXaXZrRlV0eDRmNU1pSXFfdVJad3FqdmE2N2JhdU4xZzZjSUNMNVJaaXQ5UWNvSVhKeUtXVFBxdEgzWHl3MmpGdWZPbUZxWm1rZkJVcjZjcmhWUG84OGpuOE5CQ3NKMG9lR2hGUTNrNjFNdl9paVdzWE1HOWp0cWpxM0ExbkNwQ2tIVTVDdw?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-23T14:00:00.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "Euro slips as US economic data keeps Fed rate hike expectations intact - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU2dPLXRNLTNhUjJqMEVaMXFPMVRXY0dIZ2RGZmI5S1ZZZm1iX1lmT1duZERHTWRqMG02WlVDVlZQWWtHZWprTmJQZjI2ODRzX1J1cUtjZDBZV19nelRZV2JJUlRoeDBGUVV0WDR6UG03aUQ4eGVPWmVkYTVuT21XX3FpRkhzMEUxYVZQaWpWc0lvMzlXU0d3MmV2TDJYWHJSb3NVWEg0bU9hRDFUc1pTTlpnVQ?oc=5",
+      "source": "FXStreet",
+      "publishedAt": "2026-12-23T13:59:45.000Z",
+      "category": "economic",
+      "bias": null
+    },
+    {
+      "title": "Are influencers changing the way we see car boot sales?",
+      "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T07:11:56.000Z",
+      "category": "financial",
+      "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC News"
+      }
+    },
+    {
+      "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-26T05:01:08.000Z",
+      "category": "financial",
+      "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+      "bias": {
+        "score": -32,
+        "label": "Lean Left",
+        "source": "The New York Times"
+      }
+    },
+    {
+      "title": "Key Malaysian Coalition Partner Backs Anwar for His Full Term",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-26T03:42:02.000Z",
+      "category": "financial",
+      "summary": "The ruling coalition of Malaysia’s biggest state reaffirmed its backing for Prime Minister Anwar Ibrahim until the end of his term, in a major boost for the premier days after another key partner left his government and reduced his parliamentary majority.",
+      "bias": {
+        "score": -12,
+        "label": "Lean Left",
+        "source": "Bloomberg"
+      }
+    },
+    {
+      "title": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWFptQWlJY0NwdW9HMjFPM3E3eEVYaWQxSklSc3h5RlZ1STMyMlAyRmc0cklnZUMzTGtJTHN4YlE2Wk01ZjRHdXRpUHNaRjZiMzdwYUc2R3NZcS16eGtsNll0WE16RURpcEJ3TE81b1ZQdXY4Qk5PWG9Vbk9rYm03WlNra3BQRm5FLWxYT0ZYaVdDdUFLRTNUaVNtZVF6dUk4U3QxNE9OQWdSU2VYZXVJNno5dG4xemZZSFNmbGg3ODhTeHR0N1hwNnlhTVpFeHlEV3MwSmVHWmxPUXpXSk55RXhfV3BSSEJZenk4cTF6RE04N3FSaGc?oc=5",
+      "source": "The Motley Fool",
+      "publishedAt": "2026-12-26T06:02:02.000Z",
+      "category": "financial",
+      "bias": null
+    },
+    {
+      "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
+      "source": "Bloomberg",
+      "publishedAt": "2026-12-26T01:32:40.000Z",
+      "category": "financial",
+      "summary": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
+      "bias": {
+        "score": -12,
+        "label": "Lean Left",
+        "source": "Bloomberg"
+      }
+    },
+    {
+      "title": "Sales, Earnings Gains Push Palo Alto Shares Higher – Up 170% YTD - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjV6Rnk0aWZCZmRkdzlQUDhtZGlQNDhuWTdYVFRtSnV1UXNrUkRFbEM4dTlDdHpVbG0yRlcyOV9vRHNxWUd4aGV0QWJGUklSc25hT2tkTDFPWGJUU3ZWX0ZWUHdPUjRjNDZ5eHhPXy02UXF6SHpyc0JFRE40ZFV3ZmRSMlRqTTJmSWpIeTB1eHFiWVkyc1Z3V2NWMA?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-25T17:57:38.000Z",
+      "category": "financial",
+      "bias": null
+    },
+    {
+      "title": "5 Stocks That Historically Rally After Christmas - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDZTbFhHNkNVRG5Ec1J3ZmZVNXZ5UmttemhUaW5Oai1GYjVHVEFmaHpzRURKYzNHdVBjSWRwZW5PX0FLcjFFcG90ZkpyeVpSVEExdk1hbFdOUjhZVlowT1AzeFdzWFJYMlBDckkzeHZnaW0xTWhiVkxwRmM1VzY2QS1qYkJ4VDNZQ1JDV2Qyejd2RENlWUY1MWYwYTA3dkU0bk1GQQ?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-25T16:32:57.000Z",
+      "category": "financial",
+      "bias": null
+    },
+    {
+      "title": "Why investors are suddenly obsessed with 2 century-old analog brands",
+      "url": "https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-24T20:31:47.000Z",
+      "category": "financial",
+      "summary": "Retail investors pile into Xerox and Eastman Kodak Company shares as cyberattack fears fuel bets on paper records and microfilm backups.",
+      "bias": {
+        "score": 50,
+        "label": "Lean Right",
+        "source": "Fox Business"
+      }
+    },
+    {
+      "title": "Entrepreneur pledges $1M match for first Trump Account deposits on Christmas Day",
+      "url": "https://www.foxbusiness.com/lifestyle/entrepreneur-pledges-1m-match-first-trump-account-deposits-christmas-day",
+      "source": "Fox Business",
+      "publishedAt": "2026-12-24T19:14:22.000Z",
+      "category": "financial",
+      "summary": "SpaceX stock gifts sparked a wave of Trump Account sign-ups, and Altimeter Capital CEO Brad Gerstner also pledged a $1 million Christmas Day match.",
+      "bias": {
+        "score": 50,
+        "label": "Lean Right",
+        "source": "Fox Business"
+      }
+    },
+    {
+      "title": "Wall Street Expects Fed to Raise Rates Twice Starting January - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkxBYkFEN1JzWmtjY2ZDajVFalpyTGNFaFNwd3dIWUJMRkRBeG4zbTVOR0NMVFVTdWpIcGZDdURrTnpNYVE5cFBFd2dGbTh2dGRhWlZyXzJDdWx5QldCQmN4RmlVUWV5YVYtZVowTDhUM1hlWFFYTVVHeTRjS1NvQk04ek9aS0ZLQ0UxOVZ3?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-25T04:15:45.000Z",
+      "category": "financial",
+      "bias": null
+    },
+    {
+      "title": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0NSM19ERmdhTm1zZE9VSnNKS0JkSGNmQWloSXN2SHpGT2VqYjFHS2tiZWxHczZEcnViNTdpYTlwUE1WNGx0OXFtamVFbk5wcmFQUUtZYjhFT01ESFR1SjRtR29VWUo0a3NoNXlDTlRrTDdBR21DeWNSQ1RkcmpPMlBNM1luZlJRM0xob2xGU25tbThXM2F2cFQ3ODJtcnNDdXZ5Qndn?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-25T04:15:00.000Z",
+      "category": "financial",
+      "bias": null
+    },
+    {
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORkxVazFsTmRJUDRCLTBZZlNkRDBQRDZRMlIwbEt3U3pISFFraWZBWUZlY2F4RFVWNmJRUDlBal9WLWU0Wl95cWhneVpBUjZFM0hmZjA1WHpwNVA0T3NxdkVXWUFsbXExc3lqUjlSNERnZVMxMFMyeGRJN3FsUWI1Q2RTcHM5cGJ0NURmTVdRV1VfYll6NWE0bjF4MGhnZlBLUjVUWG9VZw?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-25T01:05:00.000Z",
+      "category": "financial",
+      "bias": null
+    },
+    {
+      "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
+      "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T08:16:12.000Z",
+      "category": "geopolitical",
+      "summary": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer term Ten days before Christmas in Westminster, the UK’s rough sleeping capital, things are looking promising as Andy Burnham’s deadline for offering ",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+      "source": "The New York Times",
+      "publishedAt": "2026-12-26T08:11:54.000Z",
+      "category": "geopolitical",
+      "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+      "bias": {
+        "score": -32,
+        "label": "Lean Left",
+        "source": "The New York Times"
+      }
+    },
+    {
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T08:08:26.000Z",
+      "category": "geopolitical",
+      "summary": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Bangladesh’s ousted leader Hasina to return home as tensions rise in the country",
+      "url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-26T08:05:22.000Z",
+      "category": "geopolitical",
+      "summary": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on Monday via a land border despite facing a death sentence.",
+      "bias": {
+        "score": 52,
+        "label": "Lean Right",
+        "source": "New York Post"
+      }
+    },
+    {
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "url": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T08:00:17.000Z",
+      "category": "geopolitical",
+      "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean Donate to the charity appeal here Just yards from a gently lapping ocean, Shane Simms recalls the terrifying night Hurricane Melissa flung him and the roof of his home into the nearby mangrove swa",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T07:32:20.000Z",
+      "category": "geopolitical",
+      "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC News"
+      }
+    },
+    {
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T07:27:33.000Z",
+      "category": "geopolitical",
+      "summary": "El Niño-related weather disasters have caused havoc in Latin America At least 17 people were killed ⁠in landslides triggered by heavy rains in Ecuador, while the death toll from a mudslide linked to the El Niño in Peru has climbed to 73. The climate phenomenon – in which the eastern Pacific warms every few years – occu",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
+      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T07:15:27.000Z",
+      "category": "geopolitical",
+      "summary": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of jihad",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T07:05:51.000Z",
+      "category": "geopolitical",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC News"
+      }
+    },
+    {
+      "title": "Fewer shoppers expected on UK high streets for Boxing Day sales as households squeezed",
+      "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T07:00:14.000Z",
+      "category": "geopolitical",
+      "summary": "People forecast to spend £3.7bn in post-Christmas sales – 2% down on 2025 – amid shift to online spending Fewer people are expected to hit the shops for the UK Boxing Day sales, as a squeeze on household finances and the shift to spending online from the sofa continuing to hurt high streets. Shoppers are still forecast",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+      "url": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+      "source": "Washington Examiner",
+      "publishedAt": "2026-12-26T06:07:58.000Z",
+      "category": "geopolitical",
+      "summary": "Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morning. The strikes came shortly after the ceasefire ended at 9:01 p.m. local time. Kyiv Mayor Vitali Klitschko announced on social media that his city was under attack. “Explosions i",
+      "bias": {
+        "score": 48,
+        "label": "Lean Right",
+        "source": "Washington Examiner"
+      }
+    },
+    {
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T05:27:33.000Z",
+      "category": "geopolitical",
+      "summary": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire i",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T05:23:39.000Z",
+      "category": "geopolitical",
+      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC News"
+      }
+    },
+    {
+      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T05:10:34.000Z",
+      "category": "geopolitical",
+      "summary": "At least 11 people reported injured and water cut off in attacks after first of three planned holiday truces between Russia and Ukraine Russia struck the Ukrainian capital with ballistic missiles after a 48-hour Christmas ceasefire ended, authorities said on Saturday, with Moscow ignoring calls to extend a Christmas tr",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Japan's defence minister admits communication failures in soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "publishedAt": "2026-12-26T05:10:00.000Z",
+      "category": "geopolitical",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "bias": {
+        "score": -8,
+        "label": "Center",
+        "source": "BBC News"
+      }
+    },
+    {
+      "title": "It’s getting crowded for humans and wildlife. These communities are learning to be better neighbors - CNN",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYktYdDlVV1ROaHVPRXZPWTNMXzFmaU5yZlVMWUw1Wm01T1BYT3lCT1p1Q0JKTElwSkJyZXU5ZjVFZFpjRlhhNkNvRXR5WkVnbTBma3ExcGhLT3psYUVfM0lmMmJ0UGZnOENnd1laajRlTHozOW1VcVZPSVFZZGRPSF9scHBJakpQN1VOOVhzZw?oc=5",
+      "source": "CNN",
+      "publishedAt": "2026-12-26T05:01:22.000Z",
+      "category": "geopolitical",
+      "bias": {
+        "score": -48,
+        "label": "Left",
+        "source": "CNN"
+      }
+    },
+    {
+      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+      "source": "The Guardian",
+      "publishedAt": "2026-12-26T05:00:13.000Z",
+      "category": "geopolitical",
+      "summary": "Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election Labour backbenchers have raised concerns that the government will fail to fulfil its manifesto promise to ban trail hunting, as groups prepare to gather for the traditional Boxing Day hunt. Animal rights",
+      "bias": {
+        "score": -55,
+        "label": "Left",
+        "source": "The Guardian"
+      }
+    },
+    {
+      "title": "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
+      "url": "https://nypost.com/2026/12/25/us-news/russia-bombards-ukrainian-capital-with-ballistic-missiles-minutes-after-cease-fire-ends/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-26T04:28:53.000Z",
+      "category": "geopolitical",
+      "summary": "Kyiv was hit about 10 minutes after the first of three 48-hour cease-fires expired, leaving a residential building damaged and 11 people injured, the Kyiv Independent reported, citing city officials.",
+      "bias": {
+        "score": 52,
+        "label": "Lean Right",
+        "source": "New York Post"
+      }
+    },
+    {
+      "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+      "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+      "source": "Fox News",
+      "publishedAt": "2026-12-26T04:11:58.000Z",
+      "category": "geopolitical",
+      "summary": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a &quot;level of civilized life.&quot;",
+      "bias": {
+        "score": 55,
+        "label": "Lean Right",
+        "source": "Fox News"
+      }
+    },
+    {
+      "title": "US warship spotted off Cuba over Christmas amid potential military strike",
+      "url": "https://nypost.com/2026/12/25/world-news/us-warship-spotted-off-cuba-over-christmas-amid-potential-military-strike/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-26T03:33:40.000Z",
+      "category": "geopolitical",
+      "summary": "The US Navy warship Hershel \"Woody\" Williams was spotted 12 kilometers off the coast of Cuba amid growing fears of a US military strike.",
+      "bias": {
+        "score": 52,
+        "label": "Lean Right",
+        "source": "New York Post"
+      }
+    },
+    {
+      "title": "Science Fiction & Fantasy: ‘The Faith of Beasts’ by James S.A. Corey - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkVsR3NudkJ3dUx1LWNETkNCekprcG9RYU5na0k1ZTR2ZzNXZVdnem9aN05vSFlJMFZseHZkalVUcFAwM2F2SGVPQVlzZi1NM0NCV1FXajRoc2RnU0YwcE5LVk96RE02VUx5QUFTOGJpMzZuTUtXeVg1YjExOXRfT3hZeW1pWW1kQTBmTjRaajFWSWxwQzFyZ2VEa3JOdDZCOWN0WjBsQy1aQlVHaWtJ?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-26T06:21:16.000Z",
+      "category": "geopolitical",
+      "bias": null
+    },
+    {
+      "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+      "url": "https://www.foxnews.com/world/scotland-proposed-school-guidance-push-christmas-carols-assemblies-christian-group-warns",
+      "source": "Fox News",
+      "publishedAt": "2026-12-26T01:43:40.000Z",
+      "category": "geopolitical",
+      "summary": "Christian Concern warns &quot;Silent Night&quot; and &quot;O Come All Ye Faithful&quot; may vanish from Scottish school assemblies under new guidance on religious observance.",
+      "bias": {
+        "score": 55,
+        "label": "Lean Right",
+        "source": "Fox News"
+      }
+    },
+    {
+      "title": "The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRGRjcF9pQmNVaVA2TWVESTJBakVWSUpwRFk2allPSEtjRFltTDh6Wmw1Nm9NeG0tRTBLdnA2c0FVbDdBS0F4OWM5LVlvd2JMWUhYdzFZR2R3LWxkZDFJaWJqNkNWQzZfZ2dEQXVYNklmVXg1QzRnZDVRQzhaOEFiT0RSajlwSVVUai1qZkF1R2pUcUZOc2w0aDVpbklPZlpLeEZpalBzQ18zTXJsSHVCaDEtMTBfbkd3bFhVd0cwWQ?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-26T01:00:00.000Z",
+      "category": "geopolitical",
+      "bias": null
+    },
+    {
+      "title": "Trump Will Reluctantly Sign Chip-Export Bill - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUEJCeFNUVXBXcEwwSUxBVjNRMGdRUE5JTE9KaC1NU1k5OWZmZkQ3UzZ1cUtkV3pUYTVpNVZSNnB3MGFYSkxyS3VxdFNpenZRUGJocVREVXlRaEdnaERZbVpfV1dUTllPZGdrZDJPVmhENlJpR2dlNUlyamZZMVo5X3FQRlJpbG16?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-24T22:26:00.000Z",
+      "category": "geopolitical",
+      "bias": null
+    },
+    {
+      "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaTBCcjM3QTlQZ2FjWU1veFl5dlN5MGExdjQ2azdJU0I4di1sOTNJTG1JcF9aVDl6VUVXaER2cjVDRndMSTJ6UnRCdFVQOW01TTN2WVBYcno?oc=5",
+      "source": "Cryptonews.net",
+      "publishedAt": "2026-12-24T22:15:35.000Z",
+      "category": "geopolitical",
+      "bias": null
+    },
+    {
+      "title": "‘Werwulf’ Review: Robert Eggers’s Gothic Gorefest - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWi16a01DSnhuNzctVmNRNnVmNzRlSWF1akI3NzBNaEt5NTVKTVZqcTd1Y1hGeDZRMGJ3Qk5MdGQ4WU5KVTdsQk1PQXJSUUlPMll5WklXWlluWVlPb2dsWnJ6SlRnaTVEV0NDOFlleXlocmswQ2VyaVllUmVaa2VUOFpnRHZoNXhlQUNZTFp1RFNlQ3RGRmxJ?oc=5",
+      "source": "WSJ",
+      "publishedAt": "2026-12-24T22:01:58.000Z",
+      "category": "geopolitical",
+      "bias": null
+    },
+    {
+      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcFZMT3lDUzEteGZZRGdpVzVGay1NZTdZcHQya2dXZlRmbHg1bmg1RFBwcnhKZmtnM1dqRG16T1dKV0dBSDJtMVpCMDNFUW1UcVVJYVhOVHhjUEJKUTV2VXBJN3R6V3Vla0VYck5SV1FLVHZGZ1V3MVBVOTB0aVMzUzdJZDdCd25IY3lIN2pLMWltcHNmRHc?oc=5",
+      "source": "Yahoo Finance",
+      "publishedAt": "2026-12-24T17:40:05.000Z",
+      "category": "geopolitical",
+      "bias": null
     }
   ]
 }
