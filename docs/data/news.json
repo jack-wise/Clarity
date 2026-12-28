@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T00:59:52.209Z",
+  "generatedAt": "2026-12-28T08:01:16.087Z",
   "siteTitle": "Clarity",
   "tagline": "The day's most important stories, clearly.",
   "categories": [
@@ -27,6 +27,261 @@
   "articles": {
     "ai": [
       {
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "publishedAt": "2026-12-28T07:07:03.000Z",
+        "category": "ai",
+        "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+        "bias": {
+          "score": -8,
+          "label": "Center",
+          "source": "BBC News"
+        }
+      },
+      {
+        "title": "AI Traffic Signals & Cybersecurity: 2026 Survey Results - Commercial Carrier Journal",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVUJvdGNhX2NDWjNUS0Q5OF9zLTRiS0ZabmVGSzFQUERHdjB6N3FqYkdMVWVqXzZiYnFHTGFIb0hZLU9DaG5EVVVJdDdJRnZSQ2FkOThkQVdZWlFRTGd2T1FQMW9La050QlFMdzJ6VUZ6a3J2NUxPQzBWZWJjanVDSFpDbUpxWjk1ZjJMMERwY1lQNlZJVi1hak5sc3NYVklPRktfalM2UEVrUTNKeFlWODZDWVFjczBia0pSaHhBdDh1M3NTUkUzMU10TQ?oc=5",
+        "source": "Commercial Carrier Journal",
+        "publishedAt": "2026-12-28T07:59:55.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Google puts Gemini AI on a tighter leash over fears of encryption-breaking attacks - Malay Mail",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMnoxR3ZldXhONlIzemFHMjRPcmQxR2huUnBhZU9IMlZPN1lacG5XNUk0eGRMUzZHUGZna1BjV19mdi1uUnFzM1VQc2lkQkZoNHpUWnVQeGhueFFWSDhUX0lhd0Jxa1kzdUszUTBxaUVzSXQzN0VfSWJXX3A5U2NtemVTY3YtaDRCTDNIWFVHUEJJTENqVDZQVk5RV095VUxwSi1pNWRucHprbmpKWU1GZGNjUjBwY1VWTlhtRjI1dzhydE5YR1ZMSWFLU3RISHVBalNNM1VhU0lxTFFONzBrRW9RaHlvVll4Q3ctakd6TXFMcW5VN01abEg0anNKbHVVekx4Z1M1VmE1Z9IB4gFBVV95cUxPXzljaTRNVHEtYVRTY01VT3ptekdLY3NCYXFmQVBxX3owcUNsNjZWc2J3azFLZE5lTlQ4eFF5OWZVTzdoWGdVXzl2NlNBeXlvRkxoY3ZCRFlSMkdibk91VFZieUZfM1JvcE0wZXJnUXgwZkcxY0pUR2RqQVNpVjl5d1FEclp4VDhwdVB1bXJhYm9jWWR0dUZRSjRKcVZmMHp6Y3lpZUhCa2RXd1c1ZXRXNUZoanpFUy11b2xNMWR0YWRuRnZTSWpJd2lseG8wc1dlZnliNDNLeUJBV3ZsU095UnZB?oc=5",
+        "source": "Malay Mail",
+        "publishedAt": "2026-12-28T07:57:35.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Anthropic is the ‘riskiest’ superintelligence company: Former White House AI official - The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNS2dDUEgtc2lVUkhOQUMzSlpDalpmM1ZqeTBFRFBSNFg5ejNuMWZvLXhkOGlDdEZLSENXRDh5Q1BiLU45QVh5WGZmMjRmZTZHMHVBamVZR2hoNWRUaXlWVHlidHZXdi0xSkJ6Ql9HTzN4NHlfTU4xQTdMQXh6RlYxSWxneEMxTnRHNURDYVRGSHJjdWxENUk4UjVhVnIzX01ReWoyMnF3aWhULUtmdUhEVi1Qbmc1RjdSeHd6U0M1MWlYQTE1VU8yb1lvYldXYTdjWk9NYlFWVEZkbFZ5bWVTeHNIUmZLUWxmbXV5X3lldnlmOTB5VXQ3RNIB_gFBVV95cUxOeHY4RWVYenJONW9QSk5FOUM1blFUMjFJQXNrZGFUUE5GbDhlSGQ4Y3lsWGJ1OXNjdGxiNnFRN1QzbENvMUxHbGdoVTg5QTdqUUN5R01PMG5sUzRma3J2bXR4SXRsQjluM25QaGcxU1lOd0NQdTh4UGNCeVdabFgyYTVYbG1oWm1TV19sT19OdnVVQkVMcUl3dkhaSEstTFhyNDlWTUh1WXJwcEpBam5MLWF5MEwwZzBGWk40ZVl0dmViYW5kU21EZXByTFRMXzMzWDJINTY4M1N5UjNMR2gwTWRjWEZZXzI3elo5M0hjNGNzSVpLN2JzWmJkUW9EQQ?oc=5",
+        "source": "The Economic Times",
+        "publishedAt": "2026-12-28T07:44:50.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Google moves to stop Gemini AI models from breaking encryption: What are the new guardrails? - The Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOWdRRHp1UllnQktYOC1ZNkxUWTV1RkFsYUlMdURteUxzLWxLclJBMmktYzVLS0JvSm9idmdMSmFMMkh1R2JjRnVPY20yNmNKd0RaQkQ1M0xzSG1IeEdDcUNPOElvLWRhTVo1ZUg3ZHhIYnZzdUN5TzhIdXk5S2RIZlVubUwtRlV3VG9TTkhIS2lrTjJGV3lsaUtydDBBY0ZJM3FpUE5NeWZMZDRHdlVhaHJjbmptdlBreS1GMVJyTHVVZlh5dVZYTQ?oc=5",
+        "source": "The Indian Express",
+        "publishedAt": "2026-12-28T07:33:54.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "MacPaw spent $1 million on AI models in 2026. 98% of the company's code is already written by artificial intelligence - dev.ua",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOGFwWFpXbU9SRXd0Mk9IVm9TNF83eFgyV3hvSVRqTWV4Y24tS09OMXFKWXVOd3BhQTJWaWF2U0cyWElVMkNiMUdiakJuNXdIVmphME4tYUZ0TzR0T1UxbzZjNlZqTFkwWndRd0xtUlhlYkFlcUFBZDl2VFJjOFlFU3FybzAyWlhfQ194OEVkVjdzcUM2UGpmMGFuVjJRaXJhTlBZZnhpbXpVSjZiam5kZFk1Xy1EMFdNcUk0MjlHVkZPTHEyVkYxTGR5UWh4TjJvcnc?oc=5",
+        "source": "dev.ua",
+        "publishedAt": "2026-12-28T07:31:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Trump Refuses to Sign AI Chip Bill, Warns of War Over Taiwan - Law Commentary",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMGF5S0NJNm5BSUdaazNRV3lQSUdueFR6dlRlS2pTQ2psR1RxVG9jaWluVXRkdUFlX2FuM2tyNEg2UVVUbEdtTEJyNk5Ob0pLbEdydms4QUg3TF9TTE9zeTg0OVdsR2lvNzhGdVlyR19ySjRPR2doMDV5dnh0UG9ubjdXM3FvWnZyWXc?oc=5",
+        "source": "Law Commentary",
+        "publishedAt": "2026-12-28T07:26:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "10,000 Nvidia B300 GPUs in Chennai: L&T unveils LTN Compute with Nvidia as founding investor - Indian Startup News",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRktxc0NucmhKSnU0LTgzdWE5WEhUU3R5WmxOVi05MkVPdlpHTmpJZzJWNzc1OXdRZVpnZG1UUGllckJ6N19IYVdQV1M2YWwxRFZEMFY0ZGEzeVlEMW5VRGRLSWJWX0RlX0ttbGxLbU4zVjh1d2FqNEdUR0t1Wm5oekJwYzhPOTVQWjR0cWR4Tmoya3ZTWk1hUXh0T0FDMWFHdUhHYW5vMFFjcEdaQmx2UG54MnVZdWNzWWxXcDloaE9EODI3Z1NXTGJZVFpPQdIBzgFBVV95cUxPRktxc0NucmhKSnU0LTgzdWE5WEhUU3R5WmxOVi05MkVPdlpHTmpJZzJWNzc1OXdRZVpnZG1UUGllckJ6N19IYVdQV1M2YWwxRFZEMFY0ZGEzeVlEMW5VRGRLSWJWX0RlX0ttbGxLbU4zVjh1d2FqNEdUR0t1Wm5oekJwYzhPOTVQWjR0cWR4Tmoya3ZTWk1hUXh0T0FDMWFHdUhHYW5vMFFjcEdaQmx2UG54MnVZdWNzWWxXcDloaE9EODI3Z1NXTGJZVFpPQQ?oc=5",
+        "source": "Indian Startup News",
+        "publishedAt": "2026-12-28T07:25:28.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service - Yahoo",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVBuVWx3Qm1sTkY2ZXE0eUlnY2NiS29CNkl2d1VhZkRZclZaLWIyUzQzbDRpZlZiMjAyMHpJQnFCcGx1ajdPOHQ3MTBrQWxYYlJpYkVwdWpxSU0xU3ZlclY4NDVkdTZmWWllS1l1czRVcW9Ca3pUa1VCY0lSSEFUS1NDN3ZtVjhJ?oc=5",
+        "source": "Yahoo",
+        "publishedAt": "2026-12-28T07:16:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Three New AI Models Were Reportedly Released Every Day In Q4 — But Anthropic, OpenAI, Google And xAI Weren’t The Biggest Developers - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeEQ4NTJXS0htWkd4QWpjek9Tdkh1SGluU2xZOVBrOGVudUN1VmVXNzhZTGd0MlNkUEt5SURBeDY3eXBmNmU0WGVNVExLRXVtYTYxbnNzdmUtVW83TnVIQ3JwcHZkUFpQRVA3V2ZzUUZaS3FoaGdYazVLOU9ZMnVqdWpDRlRPZVM0WjRUZ1JpYy1HUzJfVHhZRjdSOA?oc=5",
+        "source": "Yahoo Finance",
+        "publishedAt": "2026-12-28T07:05:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Is AI affecting the job market? More evidence points to yes - The Business Times",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVVuclZ3MjljeVg2ZlJSYk5uX1dKb3pfeGQzUEQxak53VzJmYVlwenRGQ3NYNUxzVjNSMUpodUN3dkJGdC15Y2cxc0VvNVFMVE1xWmpWdWgyMlp2MnBuMHczbUJnMzZnbnE1dmpJanhFbDh6YXNLMkY4NHBLTFIyVjE0SFJSb0lQYzYwVEh3RDc4VVN2RFQxaTNVZENoRjBHbnFiVUZ6QkNHUFQtZEJreUxIcVktTEVR?oc=5",
+        "source": "The Business Times",
+        "publishedAt": "2026-12-28T07:04:00.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Opinion | AI, El Nino, China: 4 Risks That Could Rattle Indian Stocks In 2027 - NDTV",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaGxuOWFCRUc4R0wzenVWTXRSS09GdjFyS2k3ZjVWUzdfVnJDX1dBVGtudUZQRTlVRDh0SzRIdDJoQXlGMEpoc3B2VnJyQ19weHlTd09HalE0bUlBandmUkFsYWlvSGlaN0hmek4tUTJhVU50TmFZZHl0emlEamFuOWY4RklrekdmY2JsTjVlOW9RNVlpa0dON3hRWUlwSE5UQTNKTWdRWm0yUzlnVDAwSXU0bzlpeVJBSlNYTWVfb2PSAcgBQVVfeXFMTzVXdXNEcXZrSlNFMnJnZS11aFYwcDFNWGtQMnJwVUJ5bi1wc1V3dmpXWmFONDI4MkQ3TDN1eURzcVR2dkJsdkNkcHlwRlJUbThIM1FBWElYeDJKbzQxOFNXdzJ5N2FoUlUyc1ZWc2ZNbnZuNjJSdk1uTHlCeTlrUmQybHRqUVl3UlZiZ09RbGxuZ3BFR2kwbDNFT0lKM2lVRy1lRWtXQ3VMU09KN0ZPT244OWRjbzZsUjJlV1BqNndjeFFScXJoX0s?oc=5",
+        "source": "NDTV",
+        "publishedAt": "2026-12-28T07:02:34.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Why It’s So Hard to Imagine AI Ending Well for Humanity - Bloomberg.com",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbW1lU2JRYVgzcU4tQWRXMXR4bHQzUHRxMldVTG5TVUdYVndmWXhyNVl3b1BlZ0ppcW9KbkszbUJKdXQ2MGhSWE8xQld1MkJ2TmcwR3lkdkY4UGx3Z2VZd0VxU0poY2VacGFTUVU1UnV5dUpiX1lvQ0Rfb0xtamhHWEtVUW1hRGl4Nl94bFJJaGd5bnhQXy1kNzlJcDc4OVRJSEhj?oc=5",
+        "source": "Bloomberg.com",
+        "publishedAt": "2026-12-28T07:00:00.000Z",
+        "category": "ai",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg.com"
+        }
+      },
+      {
+        "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
+        "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-28T06:38:28.000Z",
+        "category": "ai",
+        "summary": "Megaspeed International faces two charges in Singapore after authorities allege it conspired to illegally transfer 576 Nvidia chip servers worth over $161M.",
+        "bias": {
+          "score": 50,
+          "label": "Lean Right",
+          "source": "Fox Business"
+        }
+      },
+      {
+        "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+        "source": "NPR",
+        "publishedAt": "2026-12-28T06:31:56.000Z",
+        "category": "ai",
+        "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+        "bias": {
+          "score": -25,
+          "label": "Lean Left",
+          "source": "NPR"
+        }
+      },
+      {
+        "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+        "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T06:10:17.000Z",
+        "category": "ai",
+        "summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips - CNN",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
+        "source": "CNN",
+        "publishedAt": "2026-12-28T05:59:28.000Z",
+        "category": "ai",
+        "bias": {
+          "score": -48,
+          "label": "Left",
+          "source": "CNN"
+        }
+      },
+      {
+        "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+        "source": "Reuters",
+        "publishedAt": "2026-12-28T05:59:22.000Z",
+        "category": "ai",
+        "bias": {
+          "score": 0,
+          "label": "Center",
+          "source": "Reuters"
+        }
+      },
+      {
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "publishedAt": "2026-12-28T03:37:58.000Z",
+        "category": "ai",
+        "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+        "bias": {
+          "score": -8,
+          "label": "Center",
+          "source": "BBC News"
+        }
+      },
+      {
+        "title": "Sanders calls for immediate AI regulation, stresses ‘urgency of the moment’",
+        "url": "https://thehill.com/homenews/senate/6303393-bernie-sanders-immediate-ai-regulation/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-28T02:43:24.000Z",
+        "category": "ai",
+        "summary": "Sen. Bernie Sanders (I-Vt.) renewed his calls for Congress to pass an immediate AI guardrail regulation, stressing that lawmakers needed to meet the “urgency of the moment.” “Now, what I got to tell you, the good news is, in the House and the Senate, all over this country, people are aware that we're facing a...",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "China submits draft AI bill to top legislature for first review, Xinhua reports - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+        "source": "Reuters",
+        "publishedAt": "2026-12-28T02:28:57.000Z",
+        "category": "ai",
+        "bias": {
+          "score": 0,
+          "label": "Center",
+          "source": "Reuters"
+        }
+      },
+      {
+        "title": "France's Mistral says security incident hit sandboxes - Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+        "source": "Reuters",
+        "publishedAt": "2026-12-28T02:10:14.000Z",
+        "category": "ai",
+        "bias": {
+          "score": 0,
+          "label": "Center",
+          "source": "Reuters"
+        }
+      },
+      {
+        "title": "Microsoft CEO Satya Nadella Warns AI Peers Against Chasing Breakthroughs While People Struggle: ‘Can’t Ou - Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVmp2SV9YQlNoMmUyV2ppUkFNTWFwa04zSUJiV3BCcXJuczgwLVRQLTYwdEo1Z3ktbGRYcDRvVF9sTm5DMXpTV3NHYy1iR1o1TlNwNHl0NGJRNTkwYU95RjNQUWlzeWJ4R2Z0T2FjWGRnUTY4dGxBekJ2NFp4SHpqYktpbnRJVVU?oc=5",
+        "source": "Benzinga",
+        "publishedAt": "2026-12-28T06:51:29.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chips - SBS",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa0VfMl9ZRVdWVWdSMExQZjY3eHBlUnNSa25GYzRxSTJyMFQzVlk2RVhuRUlhQmZGUVVrTk9LaGZIR1dPNDZfMU9ZRmROakRwWmxtQ0FyMmhJbU5fRzI0RDNUMmlEbFlXclJCOVN3UUpvN0dzTnUtWGNwdWZfYWdpc3VaUGRqajJ5dER5a0tfOEQzbjNOOWpZcnUyLXhiNmlzWXRpelU1Z1JMMkdzdlE5UEFMTkl1cXpwR1hpYnowRQ?oc=5",
+        "source": "SBS",
+        "publishedAt": "2026-12-28T06:48:03.000Z",
+        "category": "ai",
+        "bias": null
+      },
+      {
+        "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T01:30:00.000Z",
+        "category": "ai",
+        "summary": "One of the longest winning streaks in global equities needs a late rescue to survive, as Indian equities falter in their push to wipe out annual losses.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
         "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
         "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
         "source": "The Guardian",
@@ -41,7 +296,7 @@
       },
       {
         "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85RFBvMEhlNzlybzlEY216Y05rYjBJbmdJVGRYVEQ2SlVUNDN6aTVfRUFZNElocXVtamJuOFA1OG5iUjFZZFdiYmphS2dCcmFnMTA0YjByS2FJSTdOdUE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
         "source": "BBC",
         "publishedAt": "2026-12-28T00:20:31.000Z",
         "category": "ai",
@@ -52,83 +307,7 @@
         }
       },
       {
-        "title": "Amazon Could Open Door to Meta and OpenAI Shopping Agents - PYMNTS.com",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw?oc=5",
-        "source": "PYMNTS.com",
-        "publishedAt": "2026-12-28T00:39:40.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Saudi AI-First policy for public bodies issued - CASRAI",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LalAwMnEyWVV6WkJjYjBRSVVQSjdWUGRKcVRLSWN2UzFSancyeG1EMUhWc3Q3WjRhTUJiNVdwSVNwd0NuYWJSeWdpWG90Ri1nbl9XVGVJVWV1Q1RjSi1kS0tnSFB2enlpWUwzR1RIV0NjU0ZaVWZsY0Noaw?oc=5",
-        "source": "CASRAI",
-        "publishedAt": "2026-12-28T00:34:51.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Intel D270: 2M Chips, $20B Reported, 0 Firm Orders - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejhyOUlBcGZZekotczdLNU1PempFYkpYVk5XRzNsSFZWU3QwbVU2RjRpM2lhR2JScUozdnNZVl8tQVUyZ04tck1wcWZWbzVkUTFvWnM0M0ZMMDR2UnZrTnNrejI3YkpQc1VmNGNSX1VWOU1ERlRFWHhHUHFaWTFmUFI1Mm9vTFJMVXh2bE9jdjA2SlJvYnJMT3RianF1TVZ6MUIw?oc=5",
-        "source": "shattered.io",
-        "publishedAt": "2026-12-28T00:33:52.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "NVIDIA Enters the Arena of Cutting-Edge AI Models! Competing “Side-by-Side” with Its Largest Customer May Create New Opportunities for ASIC Manufacturers - Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjZtUU1OTHFRV3FmdWxhUVRXd092V3VYYk8tMFc4azBSOFI5VjFLOUdHQ0FpZWdoZnBlUUJha0gyRl9obW1sNTRkdVR6OVZEdFVPSTlLcmxaTGpGdWUxVUFTN0thT0h2SGh0VDR0SWxEZnk5S2ZtaldxMUJJakowdElHYlFqeVpNWnh3QXREYmVuMjJVdVpnYUZGRDQ2NTVQcUlHaFR3?oc=5",
-        "source": "Moomoo",
-        "publishedAt": "2026-12-28T00:33:46.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Is Nvidia (NVDA) $12.93 Billion AI Deal About To Redraw Open Source AI? - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZOUDFmeDV4M25xdjBxbjdUbkNpbkVXcDRjanFINzZJb3dBYzR5bG5nUkVFTTBGbWdDTE84R3VxbFg3Y1ZTVzNYSEszQ0M3NVlkWk1EYTNjTFg4SGQwNEU4ZTdOb2pkdkJEZlJkLWxBU2VNRUw0YURPN19JSVJ1ZDJIclNzQWpTaS1aa0hjMzVUeWM?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-28T00:17:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "My close encounter with a very chatty bot - The Times",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSFBoSVdXQVA0V09wX1RPR19tNUVlVEhIOU03eEhEMUZDQWZTM19oTFV4VDNwMEl1ZVl5dG1XMWxKSWpHRlMtQnR6VDRhTm1SOUtKWkI2MTY4dkxGTFYyVm5jZ3k5cHJJTXhha3RZRlhpY2lpOWpkc2lSZDhtSmd1WWRGVzNqRVNlTVBrSUZZWjlUa25qVGdwenB0bE1xcHRYUHhIWTY0cXNEczZlOUFOUWJNSUxZSG45SmZ2d1RfcU4xQQ?oc=5",
-        "source": "The Times",
-        "publishedAt": "2026-12-28T00:01:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Burnham must resist ‘the whims of a handful of AI billionaires’, warns union boss - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcHR5WlBIR29pdWNmRVI2dlk2VEVvS2lwemlSeWlrSGRhcm5HTWVyYUkxOE0wdzJoUkhOTDI1Qk9Xa3ctUDNkX2xjV29tUWFCZXFaNTUyMmgxS09sb0xvNVhxeEFhcndlbWJ0THRUZ3dWZ1l0cHZRZVJXOGtlbUE5RWwzMVpsNE9mZFA2U1lERmlHMWFWYmR5X3lVYk16QzVKdjl4UFhPa0dtaXEtV19tYWY4THdLQzB4RlNZSXBTNkJUMXlud0c3RnRSd2pjcnQ3bW5BN3JhMTlsM2s?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-28T00:01:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "American or Chinese AI? Why Southeast Asia may have to pay for both - South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNU19pZVVzWlZVeFQ4SVFMU1ZkTWdTanQzSGNCY1AxLWNPUnJfZ3pYNWZJLVo4NEFBRF9lNmZCNjY1T3I5TWRQNkI3VmZhSUYtVXF4QTVxa2ZvUS1tcm1GWXFZdnhQeUlyMlcxcG92ZXJlOVM3ZGtnWGgzOV9iNUdXUHhyNUhIUXo3Njc1WmRRYV9mb0h0Z2hGMVlKajhBckEwazNkUEI0cnFkR0xSTnlETm50Z0YtWm1NcWo5YnhR?oc=5",
-        "source": "South China Morning Post",
-        "publishedAt": "2026-12-28T00:00:11.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "France's Mistral says security incident hit sandboxes - Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
-        "source": "Reuters",
-        "publishedAt": "2026-12-27T23:59:44.000Z",
-        "category": "ai",
-        "bias": {
-          "score": 0,
-          "label": "Center",
-          "source": "Reuters"
-        }
-      },
-      {
-        "title": "Japan’s Factory Output Ekes Out Gains as AI Uncertainty Gathers",
+        "title": "Japan’s Factory Output Ekes Out Gains as AI Concerns Gather",
         "url": "https://www.bloomberg.com/news/articles/2026-12-27/japan-s-factory-output-picks-up-despite-ai-mideast-uncertainty",
         "source": "Bloomberg",
         "publishedAt": "2026-12-27T23:55:54.000Z",
@@ -153,19 +332,6 @@
         }
       },
       {
-        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-        "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-27T22:57:46.000Z",
-        "category": "ai",
-        "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
-        }
-      },
-      {
         "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties",
         "url": "https://www.foxbusiness.com/politics/trump-says-he-wont-sign-ai-chip-export-bill-cites-damage-farmers-china-ties",
         "source": "Fox Business",
@@ -176,18 +342,6 @@
           "score": 50,
           "label": "Lean Right",
           "source": "Fox Business"
-        }
-      },
-      {
-        "title": "A Wunderkind's Crash, a 1,000% Coup and 10 Other Wild Trades of 2026 - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd0ZfOUpucWt5ZmdmRTVIcXpxMXBBQVdwWXhnZ1BzcGdmM2R5UThHb3FfcWpmb1ozYWxWMUYxTkhFMVN0aktQYmRyb1B2ZDMzbk0zZW1VNjVsMkE5cVNPNEFtYlJYUUdvaW9PMGpTSzhuQ1pqWEdCR0FYQm95OVcwWVloT2dHVzRiNDBGRWRVc2oxaVVtRmQwYU1oZW1BUmR1SVhJSmU3VnEtb0dqbllGZlhQdXJudWR3NlpXbHVWV2stLW94?oc=5",
-        "source": "Bloomberg.com",
-        "publishedAt": "2026-12-27T21:00:27.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg.com"
         }
       },
       {
@@ -204,120 +358,25 @@
         }
       },
       {
-        "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was - ABC News & Headlines – Australian Broadcasting Corporation",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
-        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-        "publishedAt": "2026-12-27T19:00:19.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -18,
-          "label": "Lean Left",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        }
-      },
-      {
-        "title": "Dow Jones Futures Fall: Trump Won't Sign AI Chip Exports Bill; Amazon, SpaceX, Visa Near Buy Points - Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-        "source": "Investor's Business Daily",
-        "publishedAt": "2026-12-27T23:50:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Joel McHale: 'Animal Control' officers can't be replaced by AI - upi",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUjNkSXBUeXMwdU84OGd4amZFUnEtXzBQcFBTM0QyMmFZVjV2TWIzX1dOR3B0MkJuZXVMeUtwUnVsaFFzNFhsdHppNVVHS3hzcnNoTXFwTDg5RmxOb3RfMThudlRpMThhQmNtUnJuMVgxdkdVaVUwUG1LVWpkN2RPYUFWZ1ZIenl2SkFWeDVob1dXUmNKdnBJb2o4aHNKekVKNzFCSHJpMNIBrAFBVV95cUxNbFNNYmhwLVRJNmxwTk5nMXVCVHJ3VkF1dmhkZ3Z4RElJejBPTG1oVFFPUkhaM0Y4VVNpVm13djV1YThSdkpvbXh5MFYzZ2ZhMHdDZHdMcENxTFdhOXN4R1B1clVtZUduVkxfSUtoNHRPYkE0S2xQQmc0TlFKN1ZsYzdxU3VnVFNadGJpRmFUQU54MXVxV0VvR1YyaHBlWHNMUGI3ZWx6cDFLR1R1?oc=5",
-        "source": "upi",
-        "publishedAt": "2026-12-27T23:21:07.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Gleb Tsipursky | Richmond wants an off switch for dangerous AI. Your office needs one, too - Augusta Free Press",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc084YlQwdmdLOEpxOGVuTWJoZlVucG1UYS1jV3ZHaGN6NXkwVVdIeFluWXludVJ4M1Uwb2tPZHNlRC13OXE1YTNpdTNtXzdGa0lXLVlPSnRUcC10bWVNaXlzVExzSmcwbmswUHZWNW1YTzNNWXdaeXkxQ1Y5Wkc4VHJqc0FjbWdLaWZjRXREdENkdHJzUmpja1ltYzZVVWtlMXV3Ny10aWQ1b2hKZk11NkctdUVHYTFIVU14dTlR?oc=5",
-        "source": "Augusta Free Press",
-        "publishedAt": "2026-12-27T23:11:10.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "NVIDIA (NVDA.US) is set to enter the frontier AI model arena! Competing alongside its largest customer could bring new opportunities for ASIC manufacturers. - Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUGUyNW5NNzNaUnc2MVpaV3NBbnFhOFZlZU16NGd6aU9sZDRwM1Niek1ZM2pXMnpFN2xQc2xUTW12WGpIRkpRdkI3ZXJfb0xyckhrNTBwcGh1Qk1KSk84Wnd3dDNGMm9CV3Y2Q2huSlFWaXA0eU04dGNzeWVmc1hsVTRkV0xidWhDOV9qdHo1OHdBU21pQ1pDRmRjZw?oc=5",
-        "source": "Moomoo",
-        "publishedAt": "2026-12-27T23:07:33.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Trump will not sign bill curbing China's access to AI chips, will still allow it to pass - The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IUmZ4eVZuVHppV1BtdWZ0U21kRENPSnlUb2xtUFRzNUNMeHNCZVdQMFNnTmw4a0lyVER4VGxZX3N6cms3Y2E3UDVIOEVQcFpsZ3dUUWpWLUZxZjhWTGY4U05yTkQ?oc=5",
-        "source": "The Jerusalem Post",
-        "publishedAt": "2026-12-27T23:06:29.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet - TechRadar",
-        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdTA2b0ExQzE4a0hNaG5yUXMweXgxSVUzNHNicHp2TThKT1laSDJ4N0Ywc3Zrc2lmZmNPN0lyOFRXOTBHM2FPT1c3Q1dPeklIRkJ6WDB3MzZTU2RnMzU5QnJBTC1JZ2tOcWNmY25MNFJQNVViOFhXbTVLMENmU0FLR2VrOTBvdGRtbWI1T1NqZm5VS1BYSUxUeE5HOEtndXRVXzZTWmg0VTFvZlBCb3p3NnBzMXNqYWJCc0NtUW90cmJSdHJOLWtWSFNObHVtc3luc3lnQWtSdkwzTFlUdXdVNzlEOTJTVXRrdkNnWjhNeXAtbkg2UUpEZ2xINGVNZ25YQXZieWNIMUFxQXI2MDhR?oc=5",
-        "source": "TechRadar",
-        "publishedAt": "2026-12-27T23:05:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "More than 50 Chinese payment firms targeted by hackers using AI tools - SiliconANGLE",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2dEcFZHbXdtREp6bVZfQmhNRWxsZDZTUnVMODFVb1JYRE1QeWJIU2E5cV9UTFBYbGpiTXBYOGo5ODd5c1IxX3BwVFBSYnNsemF0MnFuOXVxdTZCS2RuZkVmS2lGckFlb3hTTWlVeVM4S2VuT0w3ekdQcE1LRTBLQjkyZ3dXWGUtMERLLXdtQUEzT1EwaHBlZmFzMHA1UFgwS2lUWE9wTnRudw?oc=5",
-        "source": "SiliconANGLE",
-        "publishedAt": "2026-12-27T23:02:00.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Google rolls out Gemini safeguards to curb cryptography risks - SRN News",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYjB2N1o1aTFLOUR5MTE3MTMteXUwNlRqU1lOVVljUmd1RmdiNGE0REFPUFhKZzRWek1KZV9hU01kRUJ5RThmejJLd21QazNMajNuMUhpNHZtalduX19uYm9TUkRYRGdaOVRHd05XYWNrVG9LSTdtMVVZRXlKN19yOUxSd0ZuTVZyeHc?oc=5",
-        "source": "SRN News",
-        "publishedAt": "2026-12-27T22:45:09.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time - TIKR.com",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdm56WTRaVFVoTjlHdVlQTm93bGtJZnB1Q0laQmNMNTNRUUhGY056NzhlQ3dSODAzMUVRQUdWWHZhY3RDeVJnM2hqSTZZanB0WkhaMjNoUkF4b2F0SkZMSTJSZjFMMEx6OU9MaEZjNEZQQ0xwbGczTjF1WHdIUHI1MFo2VWJfYzYxNlJKXzNGMjJ6d2drOXAweG8xRmlxeWliZmdkOGV3M29IdHpkREFrM1JLLWdnemlvUXVIZElKbVlUdUhkNG1FeXFuOV9iUjA?oc=5",
-        "source": "TIKR.com",
-        "publishedAt": "2026-12-27T22:23:11.000Z",
-        "category": "ai",
-        "bias": null
-      },
-      {
-        "title": "Outgoing U.S. Sen. Dick Durbin warns of dangers of AI, need for regulation - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTTdQQWFVREdYMl9TWDN1MXdxazRFcVBWeWkxNWxSTGpZT2hTRTZUbWdFUFlLNkVXMV9IV1dlMFBQbWxDbmRFcGhreElpZDhacU9CTmlYUERLY0NWQ1BPQ0VmRndmN01vbElSS2xqTVdXOC1uTl9jT2tnRTVnRjBkMkdSaw?oc=5",
-        "source": "CBS News",
-        "publishedAt": "2026-12-27T18:44:29.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -18,
-          "label": "Lean Left",
-          "source": "CBS News"
-        }
-      },
-      {
-        "title": "University of Chicago researchers use AI to decipher ancient astronomical data - CBS News",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZk5SWEFnOWlKREk1ZWd6T3NpcElWRmc5R0hWVTh3czA1OXUxRC12T0tRb3FaMExiOFpjNl8yWlVhR3M2TC10aDdnM3FNM0JVWFFVbi1idm5NM010cmxaaDBYS0diVFBZYWo0b2VsT0dMcVJSTkdxLWVnbUVNTkthVGI5VDJLc2N4ZFlSSDV5QU1RejJyWDJNZUo5Y2JTVk1hbWc?oc=5",
-        "source": "CBS News",
-        "publishedAt": "2026-12-27T17:51:50.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -18,
-          "label": "Lean Left",
-          "source": "CBS News"
-        }
-      },
-      {
         "title": "Sanders: We've Got to 'Pause Advanced AI and Ban Superintelligence'",
         "url": "https://www.breitbart.com/clips/2026/12/27/sanders-weve-got-to-pause-advanced-ai-and-ban-superintelligence/",
         "source": "Breitbart",
         "publishedAt": "2026-12-27T17:09:31.000Z",
         "category": "ai",
         "summary": "Sunday on ABC’s “This Week,” Sen. Bernie Sanders (I-VT) said the upcoming Democratic-controlled Congress has to “pause advanced AI and ban superintelligence.” Host George Stephanopoulos said, “You’ve said clearly for the last several months that you believe this is a The post Sanders: We’ve Got to ‘Pause Advanced AI an",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "Research: Workers Who Embrace AI Spend Double the Time on Email and Messaging",
+        "url": "https://www.breitbart.com/tech/2026/12/27/research-workers-who-embrace-ai-spend-double-the-time-on-email-and-messaging/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-27T16:57:33.000Z",
+        "category": "ai",
+        "summary": "Workers who adopt AI tools on the job are ending up busier, not more relaxed, according to new research that challenges predictions of an AI-driven shorter workweek. The post Research: Workers Who Embrace AI Spend Double the Time on Email and Messaging appeared first on Breitbart .",
         "bias": {
           "score": 78,
           "label": "Right",
@@ -340,7 +399,7 @@
         "title": "Britain’s safeguards against AI attacks are too weak | Letters - The Guardian",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUlVKUTZkSzJRclk2Si0tdGs1RFJvbGVMcEVYWXZoTTFaNEF0dnRfLWh5RHdialZjWGN5cElDcTNWaURia21IOEdON1BSZ2JKOVR2OWx3Zk5nWjUtUXFPZ2NKdWVMOUZ4OUhEczRwLXNuVHJJaVQ4emp5SVVycHhDaktXRkVqZWU0OXU3UWptdzRvQWt4WU5KTmNGR2xtcGZrOWhCWQ?oc=5",
         "source": "The Guardian",
-        "publishedAt": "2026-12-27T16:06:00.000Z",
+        "publishedAt": "2026-12-27T16:03:00.000Z",
         "category": "ai",
         "bias": {
           "score": -55,
@@ -349,15 +408,28 @@
         }
       },
       {
-        "title": "AI-generated images and words still require human oversight - The Guardian",
+        "title": "AI-generated words and images require human oversight | Letters - The Guardian",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWlPTHV4ZEpwMl9EMzV2QjVpcTdmaC0xMjdzUEtBRDZrMUxuQUdvVFlUMFd3V3k5TE50N280bnY3aGRLNWdhWV9JbEp5Y2gtTjdOeFg4aFluOEhDc3pXbm9jblhyMFg5eW1jTWI2eUZmVVNHV3cyUGJUUXB3RUVWOW1vZE9VREM4WlB2eHN1bms0eHVxZnk1bUV3MXQ4WnRLeTZ1bnFlTTBMTGVzdDJZ?oc=5",
         "source": "The Guardian",
-        "publishedAt": "2026-12-27T16:05:00.000Z",
+        "publishedAt": "2026-12-27T16:02:00.000Z",
         "category": "ai",
         "bias": {
           "score": -55,
           "label": "Left",
           "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Author James Patterson, YouTuber Mr. Beast Accused of Using AI in Latest Book",
+        "url": "https://www.breitbart.com/entertainment/2026/12/27/author-james-patterson-youtuber-mr-beast-accused-of-using-ai-in-latest-book/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-27T15:50:02.000Z",
+        "category": "ai",
+        "summary": "Best-selling author James Patterson and popular YouTuber Mr. Beast have been accused of using AI technology to write their latest book. The post Author James Patterson, YouTuber Mr. Beast Accused of Using AI in Latest Book appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
         }
       },
       {
@@ -386,54 +458,6 @@
         }
       },
       {
-        "title": "Humans may soon be able to talk to wild animals, with help from AI. But should we? - NBC News",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZHMtN0J1VlphZWlpOUZVOU9FeFc0azByOGo1X0Y5UklnVWlRaERUVUFFTkxtTm9yWU5PeU51YllzQnladEwyMFJ2Z3ktT2pKcENzRVNsZ2pJSjZ6U2hpMEQ0SkswNl8zVExnd3k4SFJ1Wi1XMm4yTTk3M2hrYTN3MmI0dnRQRXZxTnhBMmptZ0l5Z2J5MHo4Z2JrbE9KM3B1cWRSQjFBelB4QQ?oc=5",
-        "source": "NBC News",
-        "publishedAt": "2026-12-27T11:00:40.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -20,
-          "label": "Lean Left",
-          "source": "NBC News"
-        }
-      },
-      {
-        "title": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t adequately controlled - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTmM1SFZrYXlhNHBwRG8yQkpFZU1vUkp2X3AzVUY4bkRkekJLV29FbkVlazQ2a1VCQVlZQlRxOHcyd3lKd3VFZ2w3OFNFUVVmRFZEN2FLcDU5ZUpwaV9IU0tHWnBKWjE1VUxEdHpXcWl6UFdrUzdFMlZsVGZTT1UtX29RdjBBaEtnTzJSa0lHUHRVOTd0LWNuQWFn0gGfAUFVX3lxTE5QREVtWTJqSHlmYjBpQi1VZ0VhU2FPZTRocTFIbVp4Q3FYcFBoWkROeEFPUzJzai1jV3B0ZXRHMmNGTzJGd0NfUGJ2UHZsc2FqbjZtV21WazJQeEcxWnNaR3BRY0Q0aHhVd19mQVFjaWRicUxqYUQ2X3RMaGZvSVk3NXhJcTIyNXZaeVFVYndYd1VVYkNZQllseWk5NXFodw?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "publishedAt": "2026-12-27T10:09:38.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -18,
-          "label": "Lean Left",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        }
-      },
-      {
-        "title": "Cybersecurity expert gives practical tips on how to protect yourself - ABC News - Breaking News, Latest News and Videos",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3l2Q0FaTHpWTGZCUERobVNQOWo2WG95V2NqeTJnLVFmckVqZjdQb3NxQWl2TUNHek5HdEJjcktEeU5WSmY1b0NweldHWnFSUXY3MjRoak52cDRjMnRLZ0FBd3pYaVZ1WkpwT1FIbVV2YWJwQllFVENhLU8wR0VsRmRzdklmUTFBTHNTQnRUSmVzVHRyQXfSAZsBQVVfeXFMTnE4UmVtSUtrT3hVb1J0eHZ1bFYzemp4LTB1eDRwckQyRTQ3R2FLV1hCejRjZ2c3VWltcVRlX2pxZTRHSE90Y2pKS2NWcVVCbG9ZZFU4cERBeGxnRENkc3dJYkFMb0UyQnpBeFhIVncyNU1IcGl1ZHVMZ2F3TGxieUVuaEtyUjMzTmJDMFNoX2hYYnBDSkd0amFZYUU?oc=5",
-        "source": "ABC News - Breaking News, Latest News and Videos",
-        "publishedAt": "2026-12-27T10:07:36.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -18,
-          "label": "Lean Left",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        }
-      },
-      {
-        "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried? - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVFF3OUdrZG5CV3VIdmMzWjZKVmtkNDB2NjBwb2ZrQl9Cc3M4Y1hMUC1HeVQwdkNKSXQwY0dqT2lWcXcwQmNZNHpPOVRlMFlublRqMkZxVHFYT3RIZWtJZ3UxeXZOLWVTSWFGUUU5SVdzQW9mMy1uNjVDeXRvLXZkME4yNGljd20yYlMwT1pNMzBEaVNST3c?oc=5",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T10:01:46.000Z",
-        "category": "ai",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
         "title": "Gordon Chang to Newsmax: Trump Should Fire Lutnick Over Nvidia - Newsmax",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHQwTUFXRDdZNG96d3p2V1dJanN2TWdTNzVzUDM0WE9FdEhZblhmWEd3UHpDNUkyc0stVG5VckxZNG5HNk9DODBIbDA0elVSV0RWRGtheDRRNkJpeHRaV3VfVTNjUU5TS1d0RjJEd0ZQaDB4TC1jaDZ2cThmNEtPZTZmVks4VFNLRm1vZ2ozb0JKWGI0TXBv?oc=5",
         "source": "Newsmax",
@@ -446,6 +470,19 @@
         }
       },
       {
+        "title": "AI-Powered Traffic Lights Produce Massive Gridlock During Christmas Rush",
+        "url": "https://www.breitbart.com/tech/2026/12/26/ai-powered-traffic-lights-produce-massive-gridlock-during-christmas-rush/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-26T17:08:31.000Z",
+        "category": "ai",
+        "summary": "The testing of new AI-powered traffic lights turned the retail district of a Canadian city into a traffic hellscape for holiday shoppers scrambling for gifts in the week before Christmas. The post AI-Powered Traffic Lights Produce Massive Gridlock During Christmas Rush appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
         "title": "AI Bill 'Explosion' Has Congress Scrambling to Hire Lawyers - Newsmax",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbHJVZ2FMRjhlakgwYVA5bHBSbVBRdHZjZDh2bmtNNkRiQ0FGdWZZeUIxX2RDeVZTQTlYb0FsRXl0SXBUNnNxa1lJY0JNdFpwQWZDeG5xMXh0TDBYOWh3UGh3UVhkZlVldGJkZEVjNHc4V0xCeE41WTBoTzhDemhJTDZNQQ?oc=5",
         "source": "Newsmax",
@@ -455,18 +492,6 @@
           "score": 68,
           "label": "Right",
           "source": "Newsmax"
-        }
-      },
-      {
-        "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent - Fox News",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0Z4R0x2VHhxYVFjdHJiQ1h3YlJ1RUN5cnZxeDFvVnN4RFdSSU1URjh0dnJOZng2Tzl1anpvblM2dlBGd1AzR2hveHNQeUs5cEVQc2hES25RNl92U1RtQ3JPOFFUOEhmUmt6Y2dyNW1MZURlaHA0NzA5Yk5wZkU3dXNjdXZTVDk4S0ZMS00yQTlfM1hndXpSeTFTRVFlb2RfZW9xamR4Nmt6ODk4NXNV?oc=5",
-        "source": "Fox News",
-        "publishedAt": "2026-12-25T21:24:48.000Z",
-        "category": "ai",
-        "bias": {
-          "score": 55,
-          "label": "Lean Right",
-          "source": "Fox News"
         }
       },
       {
@@ -550,6 +575,285 @@
     ],
     "political": [
       {
+        "title": "Trump says US launched ‘precision strike’ against Cuba – live updates",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T07:53:37.000Z",
+        "category": "political",
+        "summary": "US president says military facility and naval shipyard in Port of Havana have been ‘destroyed’ An Agence France-Presse reporter in Cuba said they heard six explosions this morning . This comes after Trump said that a military facility and naval shipyard in the Port of Havana have been destroyed. Secretary of defense Pe",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "US launches ‘precision strike’ against Cuba, Trump says",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T07:45:11.000Z",
+        "category": "political",
+        "summary": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – follow live President ⁠Donald Trump said on ⁠Monday that the ⁠US ​military had launched a ⁠precision strike against Cuba. “Our strike on Cuba was completely successful, and all offensive ",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Trump Says US Launched ‘Precision Strike’ on Sites in Cuba",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T07:25:04.000Z",
+        "category": "political",
+        "summary": "President Donald Trump said the US launched an airstrike on military sites in Cuba to neutralize a perceived threat to national security, a move that follows months of escalating tensions.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "US launches strike on Cuba, Trump says - CNN",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Za2FGLUxJOXdreTdXZy0xRlA4SUpybjdDMmNtSGFSaHgxX1J4dHBuYjBsTGZkZE44dFJjNUFld01ST2pvMXN5TVE0S21KMHZBYUxRdDJRa25xeXp5eEJzbjJFWGlTT1hPYXozNlJDeHRWZw?oc=5",
+        "source": "CNN",
+        "publishedAt": "2026-12-28T07:15:38.000Z",
+        "category": "political",
+        "bias": {
+          "score": -48,
+          "label": "Left",
+          "source": "CNN"
+        }
+      },
+      {
+        "title": "King Says Anwar Government to Remain, Ministers to Resume Duties",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/malaysia-king-sultan-ibrahim-iskandar-anwar-ibrahim-government-ministers-umno",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T06:09:23.000Z",
+        "category": "political",
+        "summary": "Malaysia’s King Sultan Ibrahim Iskandar said Prime Minister Anwar Ibrahim’s government would remain in place and ministers could resume their duties, following a meeting between the two men on Monday.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Bangladesh Blocks Ousted Leader Hasina’s Return From India",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/bangladesh-pm-sheikh-hasina-petrapole-benapole-border-awami-league",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T05:33:08.000Z",
+        "category": "political",
+        "summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina’s bid to return home was thwarted on Monday, with authorities blocking her entry after she arrived at a border crossing in India, according to her Awami League party.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+        "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "publishedAt": "2026-12-28T04:29:56.000Z",
+        "category": "political",
+        "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+        "bias": {
+          "score": -8,
+          "label": "Center",
+          "source": "BBC News"
+        }
+      },
+      {
+        "title": "Schumer and AOC join Democrats warning against Cuba action",
+        "url": "https://www.washingtonexaminer.com/news/world/4845187/schumer-aoc-join-democrats-warning-cuba-action/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-28T04:10:21.000Z",
+        "category": "political",
+        "summary": "Rep. Alexandria Ocasio-Cortez (D-NY) and Sen. Chuck Schumer (D-NY) joined a bipartisan group of lawmakers advising against military action in Cuba on Sunday. “Donald Trump has proven himself the president of war and chaos over and over again,” Schumer said Sunday night, one day after a chorus of lawmakers began warning",
+        "bias": {
+          "score": 48,
+          "label": "Lean Right",
+          "source": "Washington Examiner"
+        }
+      },
+      {
+        "title": "Leavitt says Trump is ‘very mindful’ Americans don’t want prolonged military campaign",
+        "url": "https://thehill.com/homenews/administration/6303400-karoline-leavitt-trump-americans-military-campaign/",
+        "source": "The Hill",
+        "publishedAt": "2026-12-28T03:56:40.000Z",
+        "category": "political",
+        "summary": "Former White House press secretary Karoline Leavitt stated she believed President Trump is aware of the fact that Americans don't want to see a prolonged military campaign amid growing concern the U.S. military is preparing an attack against Cuba’s communist government. “I guess I will just have to wait and see, like t",
+        "bias": {
+          "score": 6,
+          "label": "Center",
+          "source": "The Hill"
+        }
+      },
+      {
+        "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+        "url": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "publishedAt": "2026-12-28T03:49:15.000Z",
+        "category": "political",
+        "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+        "bias": {
+          "score": -8,
+          "label": "Center",
+          "source": "BBC News"
+        }
+      },
+      {
+        "title": "California’s maddening law spree for 2027: Booster seats for teens, more taxes and work ‘thought police’",
+        "url": "https://nypost.com/2026/12/27/us-news/california-laws-taking-effect-in-2027-under-gavin-newsom/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-28T03:30:00.000Z",
+        "category": "political",
+        "summary": "Gavin Newsom signed more than 1,000 bills into law in his final year as governor, leaving Californians with a plethora of new rules to live by in 2027 — some more baffling than others.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
+        "url": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T03:20:17.000Z",
+        "category": "political",
+        "summary": "Ombudsman received 295 complaints but found ‘attention given to One Nation reflected significance and newsworthiness of its result’ Get our breaking news email , free app or daily news podcast The ABC’s Victorian election night coverage was not biased against the Greens or the Labor party, but the national broadcaster’",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "publishedAt": "2026-12-28T03:10:33.000Z",
+        "category": "political",
+        "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "bias": {
+          "score": -8,
+          "label": "Center",
+          "source": "BBC News"
+        }
+      },
+      {
+        "title": "Whitmer: Navigating Trump 2.0 requires different ‘mindset and skills’",
+        "url": "https://www.washingtonexaminer.com/news/white-house/4845182/whitmer-trump-2-requires-different-mindset-skills-reflects-relationship/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-28T02:45:02.000Z",
+        "category": "political",
+        "summary": "Gov. Gretchen Whitmer (D-MI) reflected on her relationship with President Donald Trump on Sunday, saying his first administration required a different kind of politics than the second. “He’s complicated,” Whitmer said when asked by CNN’s Dana Bash to offer her opinion on the president. “And like any woman in any workpl",
+        "bias": {
+          "score": 48,
+          "label": "Lean Right",
+          "source": "Washington Examiner"
+        }
+      },
+      {
+        "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T02:44:08.000Z",
+        "category": "political",
+        "summary": "Mexico’s leftist leader and her influential predecessor urged US President Donald Trump to avoid a military confrontation with Cuba as the US standoff with the communist-run island threatens to roil North American trade talks.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Greg Olsen Bewildered by Mike McCarthy’s Steelers’ Playcalling",
+        "url": "https://www.breitbart.com/sports/2026/12/27/greg-olsen-bewildered-by-mike-mccarthys-steelers-playcalling/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-28T02:38:06.000Z",
+        "category": "political",
+        "summary": "It's not just the Steelers players who have been left clueless by head coach Mike McCarthy's playcalling. The post Greg Olsen Bewildered by Mike McCarthy’s Steelers’ Playcalling appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "Gold Falls Amid Expectations for More Rate Hikes - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhRQnlsLUQ0ZTQxZmZxVlRWQUJja0lKalJjVFBRdUhZbGl1eUVIOEJrODBBeEVRTDRuaHNqa3pKQVc2dlJBd3pjeS1PQ2M4YUl2dVlnVmhCVmFISnExXzRKbVdmRHNuNFBBSjh1cHQ0NS1Gak1jaFNrX1hlc3FGWXRlaWF1eE5YSktfR0hDOUEtZkRaWUtuZk9MdjRqQ2RNUGZuYWZ1QnU?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T02:52:00.000Z",
+        "category": "political",
+        "bias": null
+      },
+      {
+        "title": "Tatyana Tarasova, Russian coach of Olympic figure skating champions, dies at 79 - CNN",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb1lPYzlFTUw5bG14OW1JNEREckZDU2MyeHM4R1VVbms2UDZSM1VvQUZQS1pDYWFVN3FsWEUtbDV6YXdzdkR1N0VUN09mUTh5U0Fnd25iamRuSHNPdnRhbEZuTHhjVEhsN0N2a0J1Z1kxYVROZlhBSk9VY0JNblVtN21reENteGZibEdLWHJ3d1dkQQ?oc=5",
+        "source": "CNN",
+        "publishedAt": "2026-12-28T01:48:00.000Z",
+        "category": "political",
+        "bias": {
+          "score": -48,
+          "label": "Left",
+          "source": "CNN"
+        }
+      },
+      {
+        "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
+        "url": "https://www.foxnews.com/politics/after-christmas-wish-list-democrats-weigh-most-consequential-senate-move",
+        "source": "Fox News",
+        "publishedAt": "2026-12-28T01:45:05.000Z",
+        "category": "political",
+        "summary": "Democrats eye the Senate filibuster as Hakeem Jeffries and Chuck Schumer prepare to take charge of Congress, with Medicare for all a progressive priority.",
+        "bias": {
+          "score": 55,
+          "label": "Lean Right",
+          "source": "Fox News"
+        }
+      },
+      {
+        "title": "Lawmakers Warn Trump Against Military Action in Cuba",
+        "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T01:13:15.000Z",
+        "category": "political",
+        "summary": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Mamdani delivers mayhem — Amazon delivers jobs",
+        "url": "https://www.washingtonexaminer.com/op-eds/4843957/nyc-delivery-protection-act-amazon/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-28T01:00:00.000Z",
+        "category": "political",
+        "summary": "What’s the difference between Amazon and New York City Mayor Zohran Mamdani? Amazon delivers jobs while Mamdani does backroom deals with unions that actually kill jobs. New York City mayor and avowed hater of capitalism Mamdani recently pushed through the City Council a law to force Amazon to change the way it delivers",
+        "bias": {
+          "score": 48,
+          "label": "Lean Right",
+          "source": "Washington Examiner"
+        }
+      },
+      {
+        "title": "The Trump balance sheet",
+        "url": "https://www.washingtonexaminer.com/daily-memo/4845151/the-trump-balance-sheet/",
+        "source": "Washington Examiner",
+        "publishedAt": "2026-12-28T01:00:00.000Z",
+        "category": "political",
+        "summary": "THE TRUMP BALANCE SHEET. In a few weeks, President Donald Trump will reach the midpoint of his second and final term in office. It’s safe to say there has not been a presidency like Trump’s in anyone’s lifetime, and it can be hard to cut through all the drama and anger and “trollery” of the […]",
+        "bias": {
+          "score": 48,
+          "label": "Lean Right",
+          "source": "Washington Examiner"
+        }
+      },
+      {
         "title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
         "url": "https://www.washingtonexaminer.com/policy/technology/4845164/trump-chips-export-restrictions-bill-allow-to-become-law/",
         "source": "Washington Examiner",
@@ -566,7 +870,7 @@
         "title": "Trump Says He Will Not Sign A.I. Chip Bill",
         "url": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
         "source": "The New York Times",
-        "publishedAt": "2026-12-28T00:49:45.000Z",
+        "publishedAt": "2026-12-28T00:49:46.000Z",
         "category": "political",
         "summary": "The legislation, which was approved by an overwhelming bipartisan majority, is expected to become law without the president’s signature.",
         "bias": {
@@ -576,12 +880,25 @@
         }
       },
       {
-        "title": "NFL roundup: Chiefs spoil Purdy’s party and beat 49ers; Jets thrash Patriots after Smith’s injury",
+        "title": "'Yellowstone' Creator Taylor Sheridan Slams Hollywood for Infusing Its Social Agenda in Entertainment: 'Dumb Business Model'",
+        "url": "https://www.breitbart.com/entertainment/2026/12/27/yellowstone-creator-taylor-sheridan-slams-hollywood-for-infusing-its-social-agenda-in-entertainment-dumb-business-model/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-28T00:40:29.000Z",
+        "category": "political",
+        "summary": "Paramount’s Yellowstone creator Taylor Sheridan blasted Hollywood for trying to “infuse” social views into entertainment, arguing that the industry has an obligation only to present ideas through characters — not force audiences to agree — and that alienating half the country with an The post ‘Yellowstone’ Creator Tayl",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "NFL roundup: Chiefs spoil Purdy’s party and beat 49ers; Jaguars survive Cowboys",
         "url": "https://www.theguardian.com/sport/2026/dec/27/nfl-roundup-sunday-football-scores",
         "source": "The Guardian",
         "publishedAt": "2026-12-28T00:37:40.000Z",
         "category": "political",
-        "summary": "San Francisco QB struggles on his 27th birthday Backup Klubnik steps up to beat New England Ravens snap winless streak with OT field goal Miami lose to Chargers in battle of NFL’s worst Patrick Mahomes threw for 196 yards and two touchdowns, the Chiefs shut down the highest-scoring offense in the NFL, and Kansas City c",
+        "summary": "San Francisco QB struggles on his 27th birthday Jets backup Klubnik steps up to beat New England Ravens snap winless streak with OT field goal Miami lose to Chargers in battle of NFL’s worst Patrick Mahomes threw for 196 yards and two touchdowns, the Chiefs shut down the highest-scoring offense in the NFL, and Kansas C",
         "bias": {
           "score": -55,
           "label": "Left",
@@ -602,16 +919,29 @@
         }
       },
       {
-        "title": "Cuban President Diaz-Canel says a US attack would be 'unjustifiable'",
+        "title": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
         "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
         "source": "The Hill",
         "publishedAt": "2026-12-28T00:26:05.000Z",
         "category": "political",
-        "summary": "Cuban President Miguel Díaz-Canel stated on Sunday that he believed a possible attack from the U.S. military against his island nation would be “unjustifiable.” “A U.S. military attack on Cuba would be unjustifiable and would lack legitimacy and legality. Cuba is not a threat to the U.S. and never will be, just as it h",
+        "summary": "Cuban President Miguel Díaz-Canel stated on Sunday that he believes a possible attack from the U.S. military against his island nation would be “unjustifiable.” “A U.S. military attack on Cuba would be unjustifiable and would lack legitimacy and legality. Cuba is not a threat to the U.S. and never will be, just as it h",
         "bias": {
           "score": 6,
           "label": "Center",
           "source": "The Hill"
+        }
+      },
+      {
+        "title": "Congress Threatens Netflix World Cup Streaming Deal: 'Paywall Would Hit American Soccer Fans In The Pocket'",
+        "url": "https://www.breitbart.com/entertainment/2026/12/27/congress-threatens-netflix-world-cup-streaming-deal-paywall-would-hit-american-soccer-fans-in-the-pocket/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-28T00:17:00.000Z",
+        "category": "political",
+        "summary": "Democrats and Republicans in Congress have thrown a red card on the deal streaming giant Netflix made to exclusively stream the World Cup in 2030 and 2034. The post Congress Threatens Netflix World Cup Streaming Deal: ‘Paywall Would Hit American Soccer Fans In The Pocket’ appeared first on Breitbart .",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
         }
       },
       {
@@ -625,6 +955,19 @@
           "score": 6,
           "label": "Center",
           "source": "The Hill"
+        }
+      },
+      {
+        "title": "Affordability: Democrat Don Beyer Introduces 1,000 Percent Tax on 'Large Capacity' Magazines",
+        "url": "https://www.breitbart.com/2nd-amendment/2026/12/27/affordability-democrat-don-beyer-introduces-1000-percent-tax-on-large-capacity-magazines/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-27T23:18:25.000Z",
+        "category": "political",
+        "summary": "Less than two months after Democrats ran and won on affordability in the midterm elections, Rep. Don Beyer (D-VA) is pushing legislation to institute a 1,000 percent tax on \"large capacity\" magazines. The post Affordability: Democrat Don Beyer Introduces 1,000 Percent Tax on ‘Large Capacity’ Magazines appeared first on",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
         }
       },
       {
@@ -672,7 +1015,7 @@
         "source": "The Guardian",
         "publishedAt": "2026-12-27T22:33:48.000Z",
         "category": "political",
-        "summary": "Early results give student-backed chemistry professor 80% of vote in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. T",
+        "summary": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-rul",
         "bias": {
           "score": -55,
           "label": "Left",
@@ -680,166 +1023,12 @@
         }
       },
       {
-        "title": "Trump says he will ban remittances to Somalia from U.S.-based migrants - The Washington Post",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVE0tN2x6MTFDYmE3Qk4wQmlOMkJLNFJabFBfamRudFQzUnhwV3hQb0tvR0pSOHhJRzF2Mm5pZW1CeFExWE42RGlrbEtZX3ZPNlJWc1dydHBja3d1SzQzWXFzLTh4QjBNYkprQWtUTXZkbEdvbUtONlpTTDBDVWpHZzdiTDFidmwyalNlbW1aZktXdmVKTW9PU0VXU3lQSnBRS3h3MHVzY1hHblYzc0E1bE5B?oc=5",
-        "source": "The Washington Post",
-        "publishedAt": "2026-12-27T22:20:00.000Z",
-        "category": "political",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The Washington Post"
-        }
-      },
-      {
-        "title": "What are the Trump administration's goals with Cuba?",
-        "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
-        "source": "NPR",
-        "publishedAt": "2026-12-27T22:01:22.000Z",
-        "category": "political",
-        "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
-        "bias": {
-          "score": -25,
-          "label": "Lean Left",
-          "source": "NPR"
-        }
-      },
-      {
-        "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
-        "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T22:00:19.000Z",
-        "category": "political",
-        "summary": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Democrats lay groundwork for investigating Trump from every angle",
-        "url": "https://thehill.com/homenews/house/6301480-democrats-investigate-trump-second-term/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-27T22:00:00.000Z",
-        "category": "political",
-        "summary": "Democrats are gearing up for a series of investigations into President Trump’s second term in office, probing everything from his business dealings to his plans for monuments — including those to himself — and pledging to forge ahead on the Epstein files. In the minority, Democrats have fired off request after request ",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "This week on The Hill: Democrats plot investigations as they take power",
-        "url": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-27T22:00:00.000Z",
-        "category": "political",
-        "summary": "Democrats are ready to hit the ground running next year when they take control of Congress, but first, they’ll have to get through the Speaker’s vote. The vote itself, which will occur on Jan. 3, is expected to go pretty smoothly. House Minority Leader Hakeem Jeffries (D-N.Y.) is poised to make history as the first...",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "Ocasio-Cortez warns military intervention in Cuba would result in 'more suffering’",
-        "url": "https://thehill.com/homenews/house/6303207-alexandria-ocasio-cortez-military-intervention-cuba-suffering/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-27T21:59:15.000Z",
-        "category": "political",
-        "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) issued a warning opposing U.S. military intervention against Cuba’s communist government, arguing that a conflict with the island nation would achieve “nothing but more suffering.” “I am alarmed by President Trump's escalating military threats against Cuba. War with Cuba—like the ",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-        "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-27T21:47:29.000Z",
-        "category": "political",
-        "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a ch",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "NFL week 16 live: Ravens edge Browns, Panthers beat Steelers, Jets thrash Patriots – as it happened",
-        "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-27T21:43:44.000Z",
-        "category": "political",
-        "summary": "The Patriots were thrashed 34-0 by the Jets as they missed a chance to jump into the AFC playoff places after the Browns were beaten by the Ravens in Baltimore FUMBLE! Panthers 0-0 Steelers 11:47, 1st quarter Worse to much better for the Steelers. On the very next play TJ Watt punches the ball from Hubbard’s grasp as h",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Trump says he won’t sign chip export bill, but will allow it to take effect - CNN",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DR3czR25odHhxcWpNRXZqVktHZ25kWmZtaWlQZzRsc3JOVGl1aDlXSGZPLXVoN2ZuX2JJRTNfR1Rjek9CemhqS3pyS1VCT0s2LVhDalNNRmh3cS13elgxTDRLdnhyRHlEZ1E?oc=5",
-        "source": "CNN",
-        "publishedAt": "2026-12-27T21:39:02.000Z",
-        "category": "political",
-        "bias": {
-          "score": -48,
-          "label": "Left",
-          "source": "CNN"
-        }
-      },
-      {
-        "title": "Lauren Boebert announces new career after Congress — and she’s already tried it out on Matt Gaetz",
-        "url": "https://nypost.com/2026/12/27/us-news/lauren-boebert-announces-new-career-after-congress-and-shes-already-tried-it-out-on-matt-gaetz/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-27T21:31:08.000Z",
-        "category": "political",
-        "summary": "“This is something that just brings me to life whenever I start talking about it at home, and when people say: ‘If you didn’t have to worry about money or anything else, what would you do?’ And it’s just a no-brainer.\"",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "Trump gave himself 2 weeks to decide Cuba’s fate — and Republicans are split on whether to strike and ‘finish the job’",
-        "url": "https://nypost.com/2026/12/27/us-news/republicans-split-on-cuba-strikes-to-finish-the-job/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-27T21:29:54.000Z",
-        "category": "political",
-        "summary": "Republicans are fracturing over whether President Trump should attempt to topple Cuba’s communist regime by force, after he gave himself a “couple of weeks” to decide.",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "Lawmakers Warn Trump Against Military Action in Cuba",
-        "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T21:29:11.000Z",
-        "category": "political",
-        "summary": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "WATCH: Man Steals, Smashes Baby Jesus from Historic NYC Church's Nativity on Christmas Day",
-        "url": "https://www.breitbart.com/crime/2026/12/27/watch-nyc-man-accused-of-stealing-baby-jesus-from-historic-churchs-nativity-on-christmas-day/",
+        "title": "Democrats and College Coaches Rising Up Against Pro-America Cap on Foreign Athletes",
+        "url": "https://www.breitbart.com/sports/2026/12/27/democrats-and-college-coaches-rising-up-against-pro-america-cap-on-foreign-athletes/",
         "source": "Breitbart",
-        "publishedAt": "2026-12-27T21:27:08.000Z",
+        "publishedAt": "2026-12-27T22:10:39.000Z",
         "category": "political",
-        "summary": "A man is accused of vandalizing a Nativity scene outside a historic church in New York City, and surveillance video recorded the incident that happened on Christmas Day around 2:00 a.m. The post WATCH: Man Steals, Smashes Baby Jesus from Historic NYC Church’s Nativity on Christmas Day appeared first on Breitbart .",
+        "summary": "A growing number of coaches are opposing caps on migrant athletes in the Protect College Sports Act, which is reforming college sports, and a Democrat senator is promising to gut the law. The post Democrats and College Coaches Rising Up Against Pro-America Cap on Foreign Athletes appeared first on Breitbart .",
         "bias": {
           "score": 78,
           "label": "Right",
@@ -847,140 +1036,31 @@
         }
       },
       {
-        "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-        "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-        "source": "NPR",
-        "publishedAt": "2026-12-27T21:12:10.000Z",
+        "title": "Trump Says He Won’t Sign Chips Export Control Bill But It Can Become Law Without Him",
+        "url": "https://www.huffpost.com/entry/trump-export-controls_n_6b318b09e4b08783e277a187",
+        "source": "HuffPost",
+        "publishedAt": "2026-12-27T22:03:41.000Z",
         "category": "political",
-        "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+        "summary": "New export controls for advanced computer chips leaving the U.S. will become law.",
         "bias": {
-          "score": -25,
-          "label": "Lean Left",
-          "source": "NPR"
-        }
-      },
-      {
-        "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
-        "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-27T21:11:21.000Z",
-        "category": "political",
-        "summary": "President Trump on Sunday announced a plan to bar transfers of money from the United States to Somalia, citing alleged welfare fraud by the Somali community in the U.S. “[Former President] Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country who have looted BILLIONS in Welfare Doll",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-27T21:08:48.000Z",
-        "category": "political",
-        "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
-        }
-      },
-      {
-        "title": "Quest Diagnostics: Data Breach Exposed 2.45 Million Patients' Information",
-        "url": "https://www.breitbart.com/tech/2026/12/27/quest-diagnostics-data-breach-exposed-2-45-million-patients-information/",
-        "source": "Breitbart",
-        "publishedAt": "2026-12-27T21:08:27.000Z",
-        "category": "political",
-        "summary": "Sensitive information belonging to 2.45 million people was exposed during a data breach of a Quest Diagnostics management system. The post Quest Diagnostics: Data Breach Exposed 2.45 Million Patients’ Information appeared first on Breitbart .",
-        "bias": {
-          "score": 78,
-          "label": "Right",
-          "source": "Breitbart"
-        }
-      },
-      {
-        "title": "What to Know about Rising Tensions between the US and Cuba - Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHJrdTAxMHNad0puOWRvOFFqR2VoVVVlSkFUWDNZUzNEYWhvV080YWdSUXRaTHRVUDB0WjA4cVp3NU5MTUZVbE50SzNaT25CZHNMUW8xQi1ITFc4Vk1JeXNOT0FhcDRra1ZETkRyVkQ1b1VxNXlNWHVGZGdRSi0tcThRUk5senR5aG5jYTc3cW95OFMyVXRtWWRMSUxqamVuSkZOSA?oc=5",
-        "source": "Newsmax",
-        "publishedAt": "2026-12-27T21:00:59.000Z",
-        "category": "political",
-        "bias": {
-          "score": 68,
-          "label": "Right",
-          "source": "Newsmax"
-        }
-      },
-      {
-        "title": "Oregon school shooting: Survivor’s family sues gunman’s mother - CNN",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2QUh6X0ppbk1BLWpxTW0zRHdoZWJwXzN1bW8xNExXaGNzVVVmcU9WV2hTdnp3RnhMWFdPc2FTM1AtMWtqR3lMc0pnbzNPdnNRcVdycEFDbWQ5UE90M2FZaHZxTGljVDQ5WHFreEFpclh1LXJ3LXRLdg?oc=5",
-        "source": "CNN",
-        "publishedAt": "2026-12-27T21:00:20.000Z",
-        "category": "political",
-        "bias": {
-          "score": -48,
+          "score": -65,
           "label": "Left",
-          "source": "CNN"
+          "source": "HuffPost"
         }
       },
       {
-        "title": "Dominican Republic seizes more than 70,000 gallons of diesel bound for Cuba amid rising US pressure - CNN",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV0JwUXdaNkppQzNwQlpsUWxiSUJhRXlzWjBzWVpRNml0MXdvUldDa0tES0J0bzl1RFJEdXdfbDR1ZklpejlzY0pYSXd6Sng4Sk5Ddlh1NkR3SEpnWWJCMFlSVDNTNlVlWU5KOF9RYXVvWEU1d3Z5OGdTUVRfemJWUnUxRFA0c3JjbGhuY1ROekZJdw?oc=5",
-        "source": "CNN",
-        "publishedAt": "2026-12-27T20:58:26.000Z",
-        "category": "political",
-        "bias": {
-          "score": -48,
-          "label": "Left",
-          "source": "CNN"
-        }
-      },
-      {
-        "title": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-        "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-27T20:55:45.000Z",
-        "category": "political",
-        "summary": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Mike Bloomberg Triple-Matching All Gun Control Donations Through End of Year",
-        "url": "https://www.breitbart.com/2nd-amendment/2026/12/27/mike-bloomberg-triple-matching-all-gun-control-donations-through-end-of-year/",
-        "source": "Breitbart",
-        "publishedAt": "2026-12-27T20:54:08.000Z",
-        "category": "political",
-        "summary": "Billionaire Mike Bloomberg is pledging to triple-match every donation to Everytown for Gun Safety during the 2026 holiday season. The post Mike Bloomberg Triple-Matching All Gun Control Donations Through End of Year appeared first on Breitbart .",
-        "bias": {
-          "score": 78,
-          "label": "Right",
-          "source": "Breitbart"
-        }
-      },
-      {
-        "title": "Quiz: How much do you know about US politics in 2026? - The Journal",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rOEJBTGlvSmhYUFc1Y3lSaTFaTDNhRFZUaVBqVXNneG9MUTFCNk8wV1l4VWpCeDFXMWdkdGhITXlJOWFVc1E5d3RqZnhjekdLeG9xQkxOdjIwMTVXdnphQ1hueGY4Y084QjRKblUxYmdKUQ?oc=5",
-        "source": "The Journal",
-        "publishedAt": "2026-12-27T22:01:00.000Z",
+        "title": "It’s All Finally Coming Together for the NFL’s Most Tortured Team - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWlsazlyME5qSUdFXzd3S1BwbW41QUVDSUx5NzJtZ0E1TThFeUY4ZTlVaFY2cjZGVDBKVW1uMVBQVWRubEFGQnVkcTZpWVE1UjBDM3lEUlJXYi1CSW81VlllSEl3SUMydEFUZFVlS1ZKM21wZmZiWVF5X2dsYUphajRVMmdILTYwVFpORw?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T20:32:00.000Z",
         "category": "political",
         "bias": null
       },
       {
-        "title": "Lawmakers from both parties warn Trump against attacking Cuba as U.S. military aircraft mass in Florida - Yahoo",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYTdFQWJicTA4c0F1aXBMZm5qWE9sX2ZlcTVYbnE1X18tOHdSQ1FnbW5veDlXQXdJdmhvZHo4QWRjdzdvZUR6RGpSUndqbEI5anZiOEUzdW1iazFMWkNfTjFQcnBPUzJ3XzF2Zks4VXFhYjY4QjdFbU1kX3NLekdReFF3LUd4OXZpZG10aFFUWjR6WnJHa2xidTdHT1ROVWFGSGIxUGEyMjR2ZlFmdHV5TjRoY3Y3eEFYdjlCd1ZQLXpLN1c0VkJfOVBmVjJDS0pYejNEbUZsVEpReFIzSWl2cl8zdDRrUGxDLVJieFpHbEpaZw?oc=5",
-        "source": "Yahoo",
-        "publishedAt": "2026-12-27T21:54:45.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Trump rages against Somali ‘SCAMMERS’ and stays silent on Cuba - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVUg5OEx6OFVZZnFUYUlOQjdPajU2VWduaUs4OFdWblZ6VkZ3MFlKb3d3eGVWeE9mTmpCcGJLUlZpeVdUazFkLVUzMGc3QlVWcHlXVTZxRXZlRTNWcl9jaFFSbkdPeF96cjl0b20taHZSVXNod3N2cWdoLUFLeHU2Z1VfZThQYlZPM2tyUlRNcmd1VHBiWjFnRDdXb005eWpfYkJCLXBfajQ2OUhGMmFqY00weGg?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-27T19:43:00.000Z",
+        "title": "A Guide to Picking a Continuing-Care Retirement Community - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDFaOXBMU0t2a1FiVnZvTmZaVzRTMDlRLVc3U1RoaVVPNjNUdVFRU20tLXpvN3FPcDBpNVB1bDFISGJBUno4V1dZYVdnSXE4ajlab3FnY0dWVjJrOE9xZnZERE5Na0ZBbjF6MFFFQlFhMUI0SExwZVViYmM0MEdOOVJuWTdrOXV3WlhJZjh0MGh0Y1ZKSXdxYnhfbnhBWXdHaEFTaEVKNUg0Wml2dF83VnJ5NWI?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T20:00:00.000Z",
         "category": "political",
         "bias": null
       },
@@ -993,26 +1073,10 @@
         "bias": null
       },
       {
-        "title": "Trump’s endorsement magic has run dry, Don Jr admits - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVRYaFpramh2NVQ1QlI1U0dzdFJpYnh0TFBzUlNHdGdaRmNOTmJiamJVeFp5SHpYZUNvY1VMaE5RQXhrU1YtcHBndHJEOUtKV0xpNVUzelJFY1pkSXliWHB4b29JVXhXcjVib1NPNW12VWtYeWJjMXFkOWt4U2VRZW1QTzFISDF0VmxhTy1XeGJBd29KNzNqMVFfWEpfQkVLTW9jQ1oyckw4bGIwWWl6Q0V4Y0R6TjhFZC04S0txLU5XTUVHZlJhTzFn?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-27T17:47:00.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
         "title": "Washington Is Anything but Quiet Ahead of Christmas - WSJ",
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXpkNFE2bzNKYXd2QmhZTkRGS2hzS200LWEtVmpLUi1xZ05TU0JUdjFlRjJxMWh3WHRtNHJ3d0VTTUpJMVlybTFmb1dzRHk2UDBhZExrTnVFV2FRa2N5M2lwN3ZFdWF5d0VWYldRVWg3QktES3ZVLVRPcE96TXY4dEpWQmJJUWdtbW45NV8tWGJxeUk?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-27T17:09:35.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Steve Bannon tells buddy Trump Cuba attack would be mega MAGA mistake - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmlqbUNDZ21sSmNCRERxQlFYc2J3QS13a0xNaTd4SHRadll2cTdYdWFsRjBFa2k2dlZpS3BDNXVIYy1aZFAxSnZLODNWanNfTjQ5QVdMTEpCTEtfcDFwdHFCcy10d0Z6OXBtUHdEX2tRN0staGRjUWIzeno4Z1NGZUVLQkdDQlc1STBKY0tMY2hLSTdfcnU3WHNaMm5uQmtTbFpKVjZkTDQ3YTBpMGNhU1pQTlc?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-27T17:00:00.000Z",
         "category": "political",
         "bias": null
       },
@@ -1025,10 +1089,10 @@
         "bias": null
       },
       {
-        "title": "US lawmakers protest threats of military action against Cuba after warship sighted off coast - The Jerusalem Post",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93Z2FrZG93NGhoaEwzdzZXY3lTOEp6TlE3TFA5NTNuVTEtRFFaYWx0LTl2RC1VOE51Nzc4akZNaHk3Q1R5ZTZCRlhLWEhzcFpUR2F1UnFZTHNtem5Jb3NkekJYRi0?oc=5",
-        "source": "The Jerusalem Post",
-        "publishedAt": "2026-12-27T15:18:29.000Z",
+        "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2ljU2NickZBZjhxNmNGdGxidGxMRXh5VEtjc09QT0d4VENQdkQ3ZHV1SWhWT0hWSmJrdFR2ZjEyT3NCV2NwSGRoODRic24xRDFFd0MtVWU4UmlNZldrZ3FDNnQ4UFFGVXJZelViOXlidEJHYjB3TmQtUkxRSEFRUUV0MGFfNnhpZm9DVXdzcFZwZWFSeUNvMnAwbTNLQVZZNkRESE8wYmhWUQ?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T13:31:26.000Z",
         "category": "political",
         "bias": null
       },
@@ -1049,30 +1113,6 @@
         "bias": null
       },
       {
-        "title": "Wealthy Buyers Are Finding Their ‘Spiritual Home’ in the Scottish Highlands - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1Jfak1KTnRNZ3kxVHdQWnkwaUsydEhIVEFqWkN1bGw1TFBVdGtWMjFyYjdtemxvdlhCQ2I1cWxGdVdZMGVmNmkwWExVR3hMaG5SeGtuQVRaRlpFZV9LT09PVDNqRnNPRUd4M21GbDFpSnp6Tmh3R1ZNMDB6VmdqbFJtSy0tbGRDTlM0Rg?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-27T12:00:00.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Lloyd Doggett made lemonade from Texas’ map fights — until the last one - Austin American-Statesman",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUlaN0ZpU3Q2dGhfS2R6LXJ1emU2UXBiOExQUmI3WjhmN0xnZzlrNGxWSzlncHl4Z2pKeWtJVTVtZFNuYllRYmFUQW1YTlhaTEQycWcyaGUzcTVGbVl2NDk0RVY4VlQ4MnFhWHFiLWRBQVRsakhncm5hZzFZaktHUzlfYlZMMzhPWWRZdjgwd1dfbm1hTk5UUVFyM0pCa0RP?oc=5",
-        "source": "Austin American-Statesman",
-        "publishedAt": "2026-12-27T11:08:08.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
-        "title": "Justice Department accuses DC of ‘judge-shopping’ in fight over Trump’s capital projects - WTOP News",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVjdQLWYtWjZQVWpyc1JYeHJ2eV9lR3BBVGdaMXV3UHdCZkphMUF5d1dKenRfWjk4dlc4Rm5RN1NiMEdnVGl1NW9NR1dPOUh6YVN5Q3RfdnNDczItRnpXUnpHR3lySnowOW1mQ1Bacm9uc0QzN1FRbGRaRERjWFR4eUlSX3ZOQjFtamVZOGRMWGpxRTdqVzBua0RKbWhSYXJ4Mm00c3VNYnMyT1R5R3BtekZ3eGpwc01PcWU3Si1rNFo?oc=5",
-        "source": "WTOP News",
-        "publishedAt": "2026-12-27T10:57:32.000Z",
-        "category": "political",
-        "bias": null
-      },
-      {
         "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors - WSJ",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOV2RVS2ZxbnhuY2Zwbk9SR3lsaFA0OXJnem1WTTFWUE9KbkZlVE1GaHI4cGttTlcxM1lScEx6YW5RVkptU0hXWXlDRU9CcjNzcWR1VzFaOUdZZzlXbDNoYmNZSzdNNkJPbFYzV002OGNCMTlONE5OQ3BnN2JldGFVN3ZQNVJ5V0VxdURPZXR6WlJ2bnh6bV9KNXJtS2tFbWJKTG8ySg?oc=5",
         "source": "WSJ",
@@ -1081,30 +1121,60 @@
         "bias": null
       },
       {
-        "title": "Regional Unity Can Thwart US Plots: Iranian President - Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWtKUE9TZmwtdVRIbmlnNlVQWXpRVWNRekdTX2ZEcGx2QkJsNWt5LURmOVk2aE92bkZtUDJYc1VnWWxQbXRFVXZkWWctZ1Nla3lWdXVhcGRHYzdCUE5MMVZDVGNPUERFUkJhTWdOSEdaYzhxX1ByNkYwVEZhUkRKTUl6T2I5R2dzdUNsUHBSQllybF9WRWhSUENzcXZZd2hnSktTeTFUZnfSAa4BQVVfeXFMTzBNajNXUEVHaXd6TFZSVktzUTRhaTMwcUc5VDFZai1pUjFfNTl5MUw2Zi1LRl9yd3R5OFMxZmZubXJrdThhTVFJTlFoU0FTblYxTW1qQ0xkWmpxN25zUW16VS1YUjRUU3BkaGM1TzRjSDVpRXVvMkZVRkRFZHJJdGVwVGxYcVYtYk9fOV9xRWp0SFJ3WHh5ZDZTSUNKdkw1SGpEd0J6MkxQbVRTa29R?oc=5",
-        "source": "Tasnim",
-        "publishedAt": "2026-12-27T07:59:08.000Z",
+        "title": "Arts Calendar: Happenings for the Week of December 27 - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdUlIaGN1aE1DNnNlWnlpaXF0ZzFiV3N2RlEtX2I5bDdPNnFzSzdUUXlhSlBrUl83OGEtWFMzRDJDOFV4X1FmbHBsM2lSZ3l4MmtMTV9WNDBwLXZEdU1GX3RGWC1UdF81OTZ2ZG14R2ZGNmQ4V1JTZnhjSEI5WlN4cFNTSDhBbkVvVExtUTBMcUI5Y09NaEpwbzNCT0sxM1Z5U0dKNTRqS0RPSXNRWVNr?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T10:00:00.000Z",
+        "category": "political",
+        "bias": null
+      },
+      {
+        "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd3N0bDJEQ0tLbXRmR2hvUDM1aW9GaXozaVRtRlk3bVFMM2lueE5sYUw5V01HWk55Q2FrV1hTcmdCQ3JrMTVZQ2tIRHRKRkY2ZkRMN2czcDRNaTVCclRVbjRmb3BrQ0hzZWNVY3BJMXdYY3VSYzVnb0FWOEhxMUVEX3psNzVvSklNRVZja1lpQmEwSWVOOEtJV2VBRTBOOFdweUtUQV90OVc4c3RYTTRJ?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T03:00:00.000Z",
         "category": "political",
         "bias": null
       }
     ],
     "economic": [
       {
-        "title": "Trump Calls Federal Reserve America’s ‘Most Dangerous Enemy’ - Newsweek",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTGlDQkFwZllQblVIMHJIUU80dllhSE9fTGxKVndYaG4tNDFvOTY2S2M0X3p0ZWxKRWFpSlFWUDBudnVNZmxvM3VJb3NrMkxOOHJhSTdzczNEcDItMGJxNVViaVVJbG1CbTR5cGVYRlA3ZllIdU01dFdIMWl3ZnRQOUFmNnVJcE1DUi0zZW56a1didDNWZElJ?oc=5",
-        "source": "Newsweek",
-        "publishedAt": "2026-12-28T00:01:00.000Z",
+        "title": "The U.S. takeover of Cuba’s economy has been underway for months.",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/the-us-takeover-of-cubas-economy-has-been-underway-for-months",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T07:37:41.000Z",
         "category": "economic",
-        "bias": null
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
       },
       {
-        "title": "Canada GDP Tracking Weaker After Return to Growth in October - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTXJIWkEycFpjUVZmSXFjMjR4N3ktWlM1d2QtUmFMSUVweS1QWVdXRzdUYS1JTldKOTZxWnRoeEZDaHhFYWlSczJXX1llbGhhaWgzZy13ZW9BSmtQU21fUGt2bERLUkttbkVmTGhhMTQwNk43ZWFYbEhuZFlrOGZLMnItRW94ZTYtc3paaV9hcG9POV84REtwVzhqN1FSQQ?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-27T21:28:26.000Z",
+        "title": "BOJ Is Said to Urge Regional Banks to Ramp Up Cyber Responses",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/bank-japan-kazuo-ueda-regional-banks-cybersecurity-data-ai",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T06:45:11.000Z",
         "category": "economic",
-        "bias": null
+        "summary": "Bank of Japan Governor Kazuo Ueda asked regional bank heads across the country to ramp up their responses to rising cybersecurity risks, according to people familiar with the matter.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T02:16:08.000Z",
+        "category": "economic",
+        "summary": "The Bank of Japan’s brief record of its latest policy meeting indicated several board members saw the weak yen as a risk factor for rising prices, signaling it was one reason the central bank raised rates.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
       },
       {
         "title": "Whitmer: Trump's 'Chaotic Tariffs' Making Republicans Unelectable",
@@ -1146,55 +1216,10 @@
         }
       },
       {
-        "title": "BOK Drops Reference to Rate Direction in Annual Statement",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/bok-drops-reference-to-rate-direction-in-annual-statement",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-27T03:00:00.000Z",
-        "category": "economic",
-        "summary": "South Korea’s central bank said it will determine the rate path for next year based on inflation, economic growth and financial stability, while dropping a reference to possible further hikes.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "Sticky US inflation and trade truce extension shape market outlook - Kuwait Times",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTjlUa1JVSWVBWkkzbE16Y21iZlduOXl1c0V4QTRrVS0xczdDcmp6VW1xRElqOU5fdkNNNjRva3YwTEQ0dVE0NzVhazVBVGEybkRuZGRWbFQ0OS1VQmVYV01DUzlRbXpZRDZfQm15Sm4tdkJrRld1akZDRi1GdXhQbGZBUzhiSDBVa3V3cEN2SENaNEpOZjJfSlhsN3dXY29mbUYxT0p2eEpabW5tdlJHZlFUMnfSAbgBQVVfeXFMT2RKeHBJSmdEbk90dVNyT3BKWUZ6eGVLNjFOTUFqTjVldWtPWlhJSW1BbFhaU2thZHJEN1hTbGZueFhiTWlPZ3RfaVVZbTkzMzYwTS1EQUxXbm9YOEM2U1VEeksza0dFUHNqanp4anlhNUZvQWFYTXRZQnVsYXlNcXRqNW5aVktUd1ZOcmtyVGVaanc4TXpJX2ZPVTlWQXR0NEdHYmU5bEx1S05hQXdhZ05ReWxZWEVOSw?oc=5",
-        "source": "Kuwait Times",
-        "publishedAt": "2026-12-27T16:52:11.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "The Fed just revealed how many companies are passing their $130 billion tariff refunds back to you: just 16% - Fortune",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOTNmYkMzdGoxY0U2Q2l0WVBnMXNiNVlzbmV4U3ozZFBsQmY0V2dlOW4zUi1rZXlFWUFzM09BeTFtZVpBZEpNUzFxZ2hfREs1TmNiTmV5bWFWazRRRnkzWUMyS1c0cmkxNWQta0NKUlVaUHpWWXhNLVpLVUswRTZyY3cxZVZNN0o3Z05tdnVCSDRoY2s?oc=5",
-        "source": "Fortune",
-        "publishedAt": "2026-12-27T16:08:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Will a Fed Pivot Spike Long-Term Yields? - Forex Factory",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaHlFbTNhcVp1Q2hZTDBtZ0w0Q2ZaaURySFlEV0J1QjVFRnJSOFVQUThvYkRpQ003dVAzZldWbGw5Rk00Qko5MVMyRElhTWEyNEpMOEl4T1JuVTF0RUVvaUZMN0EwZ1NLZXdVdUxkNENYUFM2bjRxNlJIOF8zWngxLXcyaW9fd3ha0gGOAUFVX3lxTFBJUHJIS2M4cWVQalUzUHFIck5JTXRtek9WVGtnQXN5V2RheHRqV1M0cW91bHRGY012V3F3cVgtUF9rbzB6dnpqTjhxcFlyeEFGOHVTVnR3MDFuSlVFMURjWW0wR01md3J1RlU3dm9JR0tGLW1uQ0Zmc0VPQWk0WHlWVnhuZGhhU3FNN1ZXTUE?oc=5",
-        "source": "Forex Factory",
-        "publishedAt": "2026-12-27T15:10:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Federal Reserve takes its fight against inflation into 2027 - Hürriyet Daily News",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQzMxemI4b2k1MGRibG55OTFvMUdHVmwzQVF6WUFIMFhmYUFULXNZWGNyYTE4VXZDQ3FrNnJ5cF9wUWo1TktqOTZubWR0RXozSFhuVTlURVlTbWN5UFhpd0hrdmY0RnpWdy1vbU1PVWYzOTdPcG1lZzc1emtXbGNpWmRuSGwwdTk4QVNLbXVfXzNZR2t4MVFRaUw3YkJlRGZwd0E?oc=5",
-        "source": "Hürriyet Daily News",
-        "publishedAt": "2026-12-27T07:39:53.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "2026 Economic Review and 2027 Market Outlook: Cautious Optimism as Energy Concerns Persist - Forex Factory",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOREJybG1nbnhkdW9OaC1QUUlGQlBibkF5RWQyYkphWUtlWmNES1ZxNXU2N3RHQjJmT2k2SkhlM1ZIUVJQdm84aVhLUmVQZ1pxeXRJRGgyejNoZFFkNm9LZlVsd2szekpPYU1JcUxRbGVWajNZNWJuNE9MdVJqYzFuT3hGYm5PSUtEU1ZOVEFHMmdndFd6cFYtWkpnb9IBoAFBVV95cUxOVF9JNVB6Xy0wRHE3YkptLUJrTWlaOGg4OUtHWGJvTnNwSXdib1NGN1pkM3VBUEJjLWpjdHR4NE1OY3I2UHdRZlE0RDZ6M0FVUHEybzJ5NmtZSTlQZVdKS3ZTNndhSXZHQm5GYkdCTU95blAybkhJT0dPTFRzNkxjYlhPMGFtVFotWDNUdkpvajZHSVBvNXBZRnNqNXNta1NM?oc=5",
-        "source": "Forex Factory",
-        "publishedAt": "2026-12-27T07:09:39.000Z",
+        "title": "Canada GDP Tracking Weaker After Return to Growth in October - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTXJIWkEycFpjUVZmSXFjMjR4N3ktWlM1d2QtUmFMSUVweS1QWVdXRzdUYS1JTldKOTZxWnRoeEZDaHhFYWlSczJXX1llbGhhaWgzZy13ZW9BSmtQU21fUGt2bERLUkttbkVmTGhhMTQwNk43ZWFYbEhuZFlrOGZLMnItRW94ZTYtc3paaV9hcG9POV84REtwVzhqN1FSQQ?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T21:28:26.000Z",
         "category": "economic",
         "bias": null
       },
@@ -1238,130 +1263,10 @@
         }
       },
       {
-        "title": "Bank of America’s year-end data exposes big U.S. economy surprise - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdVc0ajBBQWlNNzZrNjF3UkVaV05EaUlycTdmRFhLNHRkNDR5V0hVYVc2MFR6T1c4X29GY1FnWHBNR0hVYzFwUl85dWd5NGJSejhzY2F6ZGZlUFp4em0zOG5hMDJZaW9CM3pEc3puMlRlYi1KN0xRUjd5bXJpYzhXNE9VRDI4b2FiRDV0YUdNVFg?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-26T22:03:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Don't Expect Cheaper Credit Soon: Fed Projects Higher Rates Through 2027 Pushing Relief to 2028 - Latin Times",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51QzhPUUQ4cW1xcTBOb1doLWFOQkZkbVRtSmppM0pBNkV2SXFRdzJGSXVLdFd5WEgtczdHdG9sejJLZThSa0VLVUFHRUVTeWplSS1nZ3JvWDlwQ29JLWVWaVkwd0tEQ2Y1OW8yRnR6aEx2SFI2Z0IzLXk0WQ?oc=5",
-        "source": "Latin Times",
-        "publishedAt": "2026-12-26T21:21:18.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Fed minutes dominate holiday-shortened week, providing insight into inflation fight in U.S. - Japan Today",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTXZfaWZsbEp5LUpBQmdoS0NfUEZkQ0dxdFJtejMxN0FEQ1NwLWZ5VV9OVzUybFdHT2NoMnNFSlMzZU5UOEJiWUFzYTFXWVJEUk45a05Ka0gzTUFkbG0yek9DVmhLbmxZbmlGOHNnOFJhcDVTQmNPNU91T1p4eFFZZHNkSlZqNUpNTGF5UzBTbUZiUHBUalpoaFAtQ2sza0Q4M2FLRkVrSmN5U01CRmV3TUwxeE55cGZ5LXRlQnNBR3h3NVNsUmNweUx0clo1andyaHpF?oc=5",
-        "source": "Japan Today",
-        "publishedAt": "2026-12-26T20:25:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Fed’s Inflation Dilemma: Economics Vs. Politics - Forex Factory",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3pTd3JQUHozSW91UTd1NndwU0FFVDlqeDlrNnhfZ3duUF9ERGZsT2xyOE44MDZ1NDBZY0Rib3BVbGdibnhGVTk4VWlaYm1JQ0lXS3JYMTFmbHd3Tk1XdFU5MVpySlg0OXVENzZXMnNJTWdhWDJRU1NaUzM3SFU2OC04XzhxZTk3S3UxVGxBNNIBlAFBVV95cUxQWWNrRlRVb0UwU29nRGw0RVJMVnBoRldxZm9OZlMxM3lCOUFMaEFCMzg3MGJZeFJ2Q1VZSGZoWmhBVldRRlpXbmFlRVMzSnI1YXZkb3BKSVdEckVQQVBGVFhxRVZWWTVQUjlnc2ozaF96MTJ3cjBfd2NWY3h5bVdrczJSNndxSTF3eFkta1VYWE5zS2Nk?oc=5",
-        "source": "Forex Factory",
-        "publishedAt": "2026-12-26T16:56:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach. - 24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5",
-        "source": "24/7 Wall St.",
-        "publishedAt": "2026-12-26T15:33:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
         "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed - WSJ",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm9sSVV5N2pYcVY3ZFNqWUc5STFNamRzQzhmU1Bfdl9Db0RmYXRTb01NZ1V6UmZIcUMxeUczQlMwV1B5ZVJFUlpqNUIyekl6dWNyYU5YcHU4cXZFU1RIX2NsOUNLTndNZDg1YjM3aG1aRFA5V2xHN3JPRXd3Zy1VamxBaENmRl9CZTRQbFhKX3BaN3hud1RiQmgxNTdiampLcVQyU2NVcld6UFRiNl9N?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-26T12:02:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "America’s inflation alphabet soup is coming to the boil - The Times",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1pwOUphRnFlZFljUmhhb1FiVnF2YllKX21Hb0gyUDJfYzFsSlVBTkVibU45QkdPUHBLRVhWOFhxZmozQ3dtS1VLOGtwZjNicDhTamlSLUZvTTVMX3pxT1lScEFnQjNOejdQWU1PckVMVDk5aWdBWjlWVGhYR1plbmFhWHpYN1Z1UENOTUlqWE9HZnJPUHdXQ2RKWWE2N0p0WGtYUVk4Zw?oc=5",
-        "source": "The Times",
-        "publishedAt": "2026-12-26T12:00:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUZoWHdMV2JrSWZRYVZJSGpjZ1VrMFFYeG1wWVF6QlpIMzZUYXh6dlBpREp2bm55TXdYLWRFclZabmk0bDdrTFBqVmg4ZDZINXAyOVp1cDZmRzZnTEh4am1ZdG9fZS1SeEtEeVd3MlZOaWhkUGcwdEs1SGVhMDZUWUZVT1pER0hvRXlYRkJha1BFd3A0QW5oazhxeVRZelhzWWc?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-26T09:48:02.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Persistent inflation keeps Fed on track for further rate hikes in 2027 - Anadolu Ajansı",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
-        "source": "Anadolu Ajansı",
-        "publishedAt": "2026-12-26T09:26:01.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Economy And Stock Market Outlook For 2027 (Upgrade) - Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjlKTWVUSHVNNlhBRVNkXzR3Y2hVanpsMXdJa2tkN2R2NlNuX0xobjRRbXlheU5KMWVIVVZJN3VsMXMzTGJmbFJ3S1VudEl6czFLcmMyeE1JZUxUN1VPd1pSN08tcElWSk80dEl6bGJIT09hYnh6NkVUYTJsMmcxbFpzaTdqcFdCd2c?oc=5",
-        "source": "Seeking Alpha",
-        "publishedAt": "2026-12-26T05:17:29.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "U.S. Economy Posts Strong Third-Quarter Growth As Arizona Faces Economic Headwinds - Arizona Daily Independent",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZEdYckQtM212UHZwVWc3d3VxbUdfZ010MFJzWmoxRUNsN3ozbDJNVWZ5VXMxZmt0Q1BBN1FJdjZDaG1YZFBwQ0Z3SEdHZkY1Qnc1YjB6b29ENXBxaU5JNE9aamx4YWFYSUtER1hIZGdiUnZSSGtZN1pCVTRQSlpTaG9seFBlUEN5Y2E3UUxHdDB5aHZINC1udVZmaTY?oc=5",
-        "source": "Arizona Daily Independent",
-        "publishedAt": "2026-12-26T02:13:18.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Corporate America Keeps Raising Prices—and Customers Are Paying - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWxFaUgzNEJKcEItNWJEdTBxQUZuOTBfb0FUUEctc0RPTlZLTC1qbXlQUk12eFhwblVuSjZXb1hsQ2ItZ2swQUh6MThwRjRlSG5hM1B1ZG9wUXpTWWtPSjd0eXVDYzRsTnFlTnd2OFA3cHFFOWhfZlZNZWRBWldiQlE3VlpsV0tWLW1MemJXTGFmZEtkdEVqYTNoZ2UxQTF6elE?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-26T02:00:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Democrats, Republicans battle for narrative, solutions about economy and cost of living - The National Desk",
-        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQOWxmUjQ4Y3gzNzMzd0xvNUFubFV1Z1lHNWliVVJIM0VUTjhjVVhPSjROUm5FQmZaRWItUkVDZHVXMUpIRXBKaXNrSzk0aVN3YS1SR3I0VzBXR25MZm9aQjFiWDBUS29wVUlRNGRNRGtiODVIX1VudDJabHNpQVI3VWFNc1BoUTZxbjlVMHlZNjI1MXJOSVhSLVIwR0w5ckFpVTF0TTV6M0lNX3QxWmZxa2E2TFdWaWNUakdUd3ZGa0Z1TzdxRldPZC0temlhQVFjdXZvajR2UExtLXkxNGRMd0o2dGVYUmlzQm9uZzJBRUpITWZvbnRFRE1JZ2FVakUwcnNucGRweEVfUkd3QS1wc1lBaTRfeGNmZGdoYkkyNm9qRjV3Tmp4c1ZLbnowa19NZ21YRVpDUFMxN0lRLXdWYXZXVVZNTWpCYWJhUzFn?oc=5",
-        "source": "The National Desk",
-        "publishedAt": "2026-12-25T14:00:01.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome? - The Dark Side Of The Boom",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
-        "source": "The Dark Side Of The Boom",
-        "publishedAt": "2026-12-25T12:01:58.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-25T09:26:02.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Is the Fed Fighting Inflation in the Wrong Economy? Bank of America’s Credit Charts Raise an Uncomfortable Question - The Dark Side Of The Boom",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDhaSDk4VnQxMzRQUEpPUV90eVhJSHJ0UWlQUGJ3cEFjdDFDQmxUQXdNOE1Ha2xQWDJOcW1UaF9JZEh2T0dzM1lNOEtudGN5X2EyQWVGOXJVdndKekJWcXVaN2owWEJzM1NHWlJ2Uk5ZaTBqaTBXcGhPekV5Yk9WdFVn?oc=5",
-        "source": "The Dark Side Of The Boom",
-        "publishedAt": "2026-12-25T06:01:43.000Z",
         "category": "economic",
         "bias": null
       },
@@ -1392,44 +1297,6 @@
         }
       },
       {
-        "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-        "source": "Bloomberg.com",
-        "publishedAt": "2026-12-23T21:40:57.000Z",
-        "category": "economic",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg.com"
-        }
-      },
-      {
-        "title": "US economy grew at a 4.3% pace in third quarter",
-        "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-23T13:41:20.000Z",
-        "category": "economic",
-        "summary": "The Commerce Department released its final reading of third-quarter GDP, finding that the economy grew at a rate of 4.3% in the three-month period covering July, August and September.",
-        "bias": {
-          "score": 50,
-          "label": "Lean Right",
-          "source": "Fox Business"
-        }
-      },
-      {
-        "title": "Fed's favored inflation gauge remained elevated in November",
-        "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report",
-        "source": "Fox Business",
-        "publishedAt": "2026-12-23T13:34:51.000Z",
-        "category": "economic",
-        "summary": "The Commerce Department reported that the personal consumption expenditures (PCE) index remained elevated in November as high inflation prompts a rate hike debate.",
-        "bias": {
-          "score": 50,
-          "label": "Lean Right",
-          "source": "Fox Business"
-        }
-      },
-      {
         "title": "Trump argues Congress-approved bill to crack down on chip smuggling could hurt economy - CNN",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWTVhMSFRnU2RIN0N3czhJY2l4SjFzU1ZQNDFFUEYwN182SWF5VWNMWGdPRXFaa1VyaktSM0RPU0p3NnZmNkt5Y1d4Z0tPMGZndVRTdjl0WW9vWVFQV1lHQkRwYXlrRmdZWUdZek15QQ?oc=5",
         "source": "CNN",
@@ -1455,54 +1322,6 @@
         }
       },
       {
-        "title": "Fed gets another warning as inflation reaches a 3-year high - TheStreet",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU1ERGdjWk91SWRTOVE2RVJwLTVvek91ZmN3VS1ZMUN4OEhEaHpPcjdtbElMNktYak1JRUVPbm5ncTRhR0VtWm82RHo3UGZ4NkpVYm5aWUhfSVhZSm81U2xqRUxneVBLSHdjdE51R3RGaGZZb2ZJYVNFbzYtcnRoaA?oc=5",
-        "source": "TheStreet",
-        "publishedAt": "2026-12-24T21:37:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week - Kitco",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
-        "source": "Kitco",
-        "publishedAt": "2026-12-24T20:09:25.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-        "source": "CNBC",
-        "publishedAt": "2026-12-24T04:29:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "US economic growth gains momentum. What will the Fed do in 2027? - MarketPulse",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdFZhU09pRjRXOVBCU2Z2ZEtVV1RYZHdTVGpSX2hhMl9qMlJMNmYwVnhwVUxvTVhna1Vac1IyQjd3N3dCeGtzdFkxcXFJYms3d05adzdnaTYzUkpwaXlvTTdqbFd1VUJxSy1qamwtM1labTRsaFV2RFh0b3M3QjFGQ3VsVFJYUTkzRTBaY05CZXhFNFVy?oc=5",
-        "source": "MarketPulse",
-        "publishedAt": "2026-12-23T21:12:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Key Inflation Measure Hits Three-Year High - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZmJzYkxwa19MUWhQMTJYbWtYZEs2Zk5LTFUzZmZ3VFQta3F0TGxsbFpZMWN3ZFFJZ1lTRFkxaklIUVhzU0RyUjllQWp5RWk5alhqQTdmSUJXdWFOUlRGQ05ZdXRUcnFCempWSDl4T3JvUjBUSjZtcEN3OXRNNllYYWNtQWt5NGNDeGJQOHJTcEdrTVIxWFE?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-23T15:58:00.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
-        "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above the central bank's target - PBS",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY3BOWjVRdkdWa2RReHFIQklVcnNINzlKY1c4S3Y0ZzFZeF85S2NmRUZSazZtcG9rY3FiMldVT2kweWt4UV93aGdYS3gybEN1T3VyajlZUTNhM3pNMzVWVjdvdjBSSE1ueGUtWENVNXZtQ056cE1UelFKcng5c2tyek5jb0pXR2F3NjFRNXVkbjREVzEtN01XbTNEdnVCMGtLVGo1ckpQYnphRUlpYkd6NTRZc2ZtcTdxQlVRQ1hhdmhKZ1BlaGhfclJoZWpWbXM?oc=5",
-        "source": "PBS",
-        "publishedAt": "2026-12-23T15:38:28.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
         "title": "Dollar Rises After U.S. Inflation Data - WSJ",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ2NGRkpIY012bzBsWHN2R2NkVlZmZU1DcGlwbGtmdnpxenAzQXJJR2taOVdpcEdhM2RlSlVwSXJnQ1Y4UzA3X2I1cDJpUElGRmlsRXl6UXNjMFljdWl4OGt3TXhCVTRPcDRNRDRoLXB3QUtzSWszcWtxUmRRZDJkdGpZWW5mVVVxVVdkbW1sbUYtRHNYaUphNEZRdnJ1dVpMbkE?oc=5",
         "source": "WSJ",
@@ -1519,31 +1338,88 @@
         "bias": null
       },
       {
-        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5",
-        "source": "CNBC",
-        "publishedAt": "2026-12-23T13:33:39.000Z",
-        "category": "economic",
-        "bias": null
-      },
-      {
         "title": "Great Investing Expectations Are Boosting America’s Economy - WSJ",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMkp6U3RtZTFOWlozeWhkOGdlOFdhRTdsRmpNdUxFTEliVmltclBnMEdxeGprdVBlaHVNUFpFTjVLRHZHOU5ESXVwU19kVXVvNFNMVGNteFVucTJ4aEUwWmlUdmN1dDB2ZHZtMzJualdMZjZ3RWtCTWx6N2RkcmtZNUpZZnJVQi1hQ2hMdURDWkc2VEtSeEJ2WXl0Q3haVl9xUTc2Xw?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-23T11:31:00.000Z",
         "category": "economic",
         "bias": null
-      },
-      {
-        "title": "How Is the Economy Doing Right Now? - NerdWallet",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nRU1VZTZjeXA1TTdRU1g5d1Zha0RvU1phVU1LaGIwVmN6Wk5wTk5WRG5fTHMxZUZCZkdrb0oyVk1DU1VhM05Felp2WXNmbHktdzEwSTNYOTlTWmNtMmYyMjV6RkFTYUYwSVEtRWZn?oc=5",
-        "source": "NerdWallet",
-        "publishedAt": "2026-12-23T08:00:00.000Z",
-        "category": "economic",
-        "bias": null
       }
     ],
     "financial": [
+      {
+        "title": "Yen Slides Toward 163 Per Dollar In Thin Trading, Cuba Strike",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T07:02:37.000Z",
+        "category": "financial",
+        "summary": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency, as thin year-end liquidity exacerbated moves in the foreign-exchange market and investors stayed on alert for official intervention.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/asia-refiners-oil-supply-deals-2027-wti-brent-crude",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T05:36:29.000Z",
+        "category": "financial",
+        "summary": "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Megaspeed Has Until February on Criminal Charges",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-has-until-february-on-criminal-charges-video",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T04:16:21.000Z",
+        "category": "financial",
+        "summary": "Singapore brought criminal charges against Megaspeed and granted the company’s request for an eight-week extension before the next court hearing. Avril Hong reports. (Source: Bloomberg)",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Costco credit card holders have days left to claim rewards before deadline",
+        "url": "https://www.foxbusiness.com/lifestyle/costco-credit-card-holders-days-left-claim-rewards-deadline",
+        "source": "Fox Business",
+        "publishedAt": "2026-12-28T03:50:21.000Z",
+        "category": "financial",
+        "summary": "Costco Anywhere Visa cardholders have until Dec. 31 to redeem their 2026 reward certificates at a U.S. warehouse before the money expires.",
+        "bias": {
+          "score": 50,
+          "label": "Lean Right",
+          "source": "Fox Business"
+        }
+      },
+      {
+        "title": "India Nifty Seeks to Defy History for 11th Straight Year of Gains",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T02:43:06.000Z",
+        "category": "financial",
+        "summary": "The gauge has shed more than 3% in December, undoing some of the gains from its stellar November rally.",
+        "bias": {
+          "score": -12,
+          "label": "Lean Left",
+          "source": "Bloomberg"
+        }
+      },
+      {
+        "title": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T05:12:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
       {
         "title": "You don't need a receipt - your rights to return Christmas presents",
         "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
@@ -1558,12 +1434,12 @@
         }
       },
       {
-        "title": "Japan’s Education Minister Quits in Fresh Blow to Takaichi",
+        "title": "Japan’s Education Minister Quits Over Fundraising Scandal",
         "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-education-minister-quits-in-fresh-blow-to-takaichi",
         "source": "Bloomberg",
         "publishedAt": "2026-12-28T00:41:46.000Z",
         "category": "financial",
-        "summary": "Japan’s scandal-hit education minister submitted his resignation to Prime Minister Sanae Takaichi, he told reporters, becoming the second minister to step down in her year-old administration.",
+        "summary": "Japan’s education minister resigned as Prime Minister Sanae Takaichi sought to deflect further fallout from a scandal over his fundraising parties, which had delayed her legislative agenda.",
         "bias": {
           "score": -12,
           "label": "Lean Left",
@@ -1571,28 +1447,16 @@
         }
       },
       {
-        "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
+        "title": "Gold Declines With Equities as Chip Concerns Dampen Sentiment",
         "url": "https://www.bloomberg.com/news/articles/2026-12-28/gold-edges-lower-as-investors-assess-rising-mideast-tensions",
         "source": "Bloomberg",
         "publishedAt": "2026-12-28T00:06:55.000Z",
         "category": "financial",
-        "summary": "Gold edged lower at the start of a holiday-shortened week as investors tracked renewed clashes in the Middle East.",
+        "summary": "Gold fell at the start of a holiday-shortened week, tracking a retreat in equities prompted by concerns over a potential new round of trade hostilities between the US and China.",
         "bias": {
           "score": -12,
           "label": "Lean Left",
           "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-        "source": "Bloomberg.com",
-        "publishedAt": "2026-12-27T23:28:53.000Z",
-        "category": "financial",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg.com"
         }
       },
       {
@@ -1614,7 +1478,7 @@
         "source": "Bloomberg",
         "publishedAt": "2026-12-27T23:05:58.000Z",
         "category": "financial",
-        "summary": "Oil fell as the US-Iran war entered its 11th month, with President Donald Trump saying he was focused on the economic impact of the conflict against the Islamic Republic even as tanker attacks continued.",
+        "summary": "Oil steadied, erasing an early drop, as tanker attacks continued in the Persian Gulf region and tensions rose across the wider Middle East.",
         "bias": {
           "score": -12,
           "label": "Lean Left",
@@ -1648,24 +1512,25 @@
         }
       },
       {
-        "title": "College students trade full-time studying for ‘vibeschooling’ - CNN",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT3NCYUNfWG5uNllaTGR4UHgxNmQ4ajJ3OGh1SlVxNlk1TkROTDJYM1Qzai1aMTFqWDhfa2sxTUJCR2ZpRWxBcm8yMjlsOFFyNEJIRndHUHV2cXZwUHI2MTZfdlBCTDJMcWkzTkRlZG5RUFZCcmlTYW1MLTd0bVFicEN1dmkwQ0N4bnJJNmdmd3ltX2xKWGJQbWptQld3RV9GeGlDdXZMYmlSMFdHSDRfbw?oc=5",
-        "source": "CNN",
-        "publishedAt": "2026-12-27T22:32:00.000Z",
+        "title": "Mitch McConnell's Wife Shares Festive Christmas Photo With 1 Crucial Thing Missing",
+        "url": "https://www.huffpost.com/entry/mitch-mcconnell-wife-christmas-photo_n_6b313f18e4b08ac84095b8c4",
+        "source": "HuffPost",
+        "publishedAt": "2026-12-27T22:45:21.000Z",
         "category": "financial",
+        "summary": "The senator’s health has been the subject of scrutiny since a June hospitalization resulted in his extended hiatus from Congress.",
         "bias": {
-          "score": -48,
+          "score": -65,
           "label": "Left",
-          "source": "CNN"
+          "source": "HuffPost"
         }
       },
       {
-        "title": "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+        "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
         "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
         "source": "Bloomberg",
         "publishedAt": "2026-12-27T22:04:48.000Z",
         "category": "financial",
-        "summary": "Asian shares slipped alongside US equity-index futures as concerns over chip-export restrictions damped sentiment at the start of the year’s final trading week. Crude oil also declined.",
+        "summary": "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at the start of the year’s last trading week.",
         "bias": {
           "score": -12,
           "label": "Lean Left",
@@ -1696,19 +1561,6 @@
           "score": 52,
           "label": "Lean Right",
           "source": "New York Post"
-        }
-      },
-      {
-        "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-27T20:00:00.000Z",
-        "category": "financial",
-        "summary": "The US Treasury market’s focus in the final days of the year will turn toward the minutes of the Federal Reserve’s latest policy meeting, as trading winds down in a holiday-shortened week.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
         }
       },
       {
@@ -1762,78 +1614,6 @@
           "label": "Lean Left",
           "source": "The New York Times"
         }
-      },
-      {
-        "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable. - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFZJNkE1cS1qVWN3MFV3dGFXQWI0cDVwbVZqMEdQaEFvWDF2N2h2ckpLR1hvbGNhd3FBcGZFWHBRTV91ZUVGRDJ5RUV3c25WRnp5TXpKN0ZkTGZoaUVoNEY2T1kwOUJFRFlmUnJtbHhtcnB3RWVrT0xLTUZUcUhCbFJ3cEZJaFFKQmgtbTZEd1FNUkg4R25XVjYzdmhUYXJsWXRmakgycnpvTXl4WUczcUlDYTAwTUV4MVE?oc=5",
-        "source": "Nasdaq",
-        "publishedAt": "2026-12-27T23:35:00.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "Stock Market Today: All You Need To Know Going Into Trade On Dec 28 - NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdlNUekQ0Nzl4czFuQkJnM3dSb2dNVHBYbjN3VGdydklyWXhkeVFfeHJ5bDctV1VDcWpPMWJOdHBULVN3WmwwTGZhYW5GRVczQy1mTUhnV1NTd3h6NGFGRklZc2s0MUtvY1pfZkl0RUU0UTk2NGx2SURPMnR5Y2ZqSkxlSXI3bi1vaDdpME5EaW80d2ozeXl1VU5ZaVhmWDl3dF9WZ3RoUlBLY3dzd0ZB0gG3AUFVX3lxTE9KM1htbm9OTEh1Xzd4Mk1zTmlUbGVfend3dDFwWElfZ1ZmbTZSeXZNTGxJMWxhZFMtZndsUWNpaXhva2dhbTRKXzRXdVZleVJ6VnE0dUZRU1dtbWM4QmFaWGNmeEhNbGNPNDZMUHpzQlBxcWNkTnQwVnRYZFVXRnJacXJINmYyMFZGWWVJWTR2TUp4M004UzY0VjlHWWItbm83UXlvSWFkRmRpVHBYcXd1QTZEMlI4RQ?oc=5",
-        "source": "NDTV Profit",
-        "publishedAt": "2026-12-27T23:30:01.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "The Trade, Then the Stock: Five Times the Revenue on a Market Its Own Shop Calls Dead - Quantisnow",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc0NnalNMWmpzRUgwN2Zzb1pDMHdKeTM1dUlWT1duUzZ5NkxzOXFhYU9lR0NmejRnZ0tMbTliS0J5dVlnSmktV1N2alkzbTNMQVA5S0V3bF9nc28xVHNUODc1NVRGVF93V2c2Sm1DdHk5eVc4bTl5MkxVZlplRktCcTV3NUl5Q01CcVE0NkQ2U3FlLUN5dG9Uamw5eU1aT0ZOTTBvejNuNGhVc1o2SWIzZQ?oc=5",
-        "source": "Quantisnow",
-        "publishedAt": "2026-12-27T23:07:33.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "Stock futures were little changed ahead of final trading week of 2026: Live updates - CNBC",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5",
-        "source": "CNBC",
-        "publishedAt": "2026-12-27T23:06:00.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027 - Nasdaq",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlJIdlNrV21iRDBNZEVXVmpWZlRwMVBtWGlfNXBRdm5lTFc5a3FHaXpJN2VsUElHSUo5SHM3OE51ekVQV1VhNVVUdjYtaTdHZmlUUGZpUmZnRE9zWGdOLUQ2RXQ2bHlSdlJqZ1NfU3J5ZGxiMUNxZ0o2dklHZ2Q0bmlTRnYyTVROOVlzRjlvUF9GMmFsaEdpb2NGVC1rOE13N2w5cmFpek5zY21wdlR5SHJDTUx2UWhJaEJyaXhR?oc=5",
-        "source": "Nasdaq",
-        "publishedAt": "2026-12-27T22:07:00.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "Severn Trent (LSE:SVT) Stock Looks Above Fair Value Today - Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSjFtZ2tNTWJNbWJaeGZ0bHN4QzNmNDdnYlZQZk41ejExb0lybEVqek93TkhaTk12dE5Lc3VkY1pmOGJXWG9WLUNWYXFXSzdfLTM4aFBPZ25JRFhzQm14NVdTcHpFWG9HSjlmeGlaOUozZ3o3SXJwZEVHWUlBSjR3ZlhZTWhQZXE1T2dRQWd6UnB5cDVIbHc?oc=5",
-        "source": "Yahoo Finance",
-        "publishedAt": "2026-12-27T22:06:30.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "If You'd Invested $10,000 in Each of These 5 Space Stocks at the Start of 2026, Here's How Much You'd Have Today - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWGpNSk84a1ZfLTE2WkY1OU85TGhlZnFDTnAwb01ZNEpXcmE2N0RnSzBtU1RHbHpvZ0RLYkJOMFJfUENwa1VGeEJLVTVLRkphejJXRzBTR284Z1lYN0h6Y3BodlE3WmJXanJCWThLN1J3TXdXQmVQMGZXSFlUbkhEWGZKRWxybW5DWFNaT3JJaHpBNDlWN2ROa014Y1dhX1I4NXpaMGZzVllaQ1hoVnZjNUxGelZIVUl0WWNlRGdkX0lLR25BS1pvbUNBYjktbUY0cEh2S1BKeVA5R0gxdW5QS2tQSQ?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-27T20:45:01.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "457 Reasons to Buy CrowdStrike Stock in 2027 - Barchart.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlhiYzczU1hVRjRQbUI3X0NPTFpiTkJwS3BpU2s3ZHYyaEdqMFpMQ2IzbEdQa0VyYVNtT3J3bTVVbC12TU9qUE94bnZFMk5kUGZlN29nNTl4UlZzOVEyc3VhaTc2cGZvRTdwQ255cmp1c2prZ1dwNmN5TDI3dWNBSHJyWlpiaVNQZFhxLUpacV93QQ?oc=5",
-        "source": "Barchart.com",
-        "publishedAt": "2026-12-27T20:05:24.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "The Stock Market Is Doing Something for the First Time in Decades. Here's What History Says Comes Next. - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYnNBcHJmTV9mU1pfTksxZmo2eUo2Tk4wRng4RDV3NjNTNUxXeDMwbW5QWWVwZ1REX2hWWnhEbFNFR25CMTA3NzNDVFp1aWl5dUp2aUxpLWZiVk1TNnJxemRmanhDb1ZzQlV5emQyYldsUlJRWGgzRjdINTk1cHA4dW03QkdVanRhMFVuMjNaajJUWTZwQmZMRU1JU0VJNjMzeUhobWVQRm9pekF2TC1xcWJNcjdnTWRNUXQ0SUxxbFVIMWlHS3BQYU51MkE3Vm9meDNKM2Z0cVRLN1U?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-27T20:00:02.000Z",
-        "category": "financial",
-        "bias": null
       },
       {
         "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
@@ -1901,6 +1681,30 @@
         }
       },
       {
+        "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FUk9Ub2JDNk15bkdtaklhY3ozZXdpQ2VZMGJlN0p3UUxIUGFhb2ladmNQR2VwYVhMV0JwQzZBbEZ5bC11dE9VdGx1RWUwZXhuNy1sYmE0Z2g5VEpXTC11SW5wSUFQWmRvTGlQXzdzUVp3ZTBFdWc?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T01:45:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "457 Reasons to Buy CrowdStrike Stock in 2027 - Barchart.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRlhiYzczU1hVRjRQbUI3X0NPTFpiTkJwS3BpU2s3ZHYyaEdqMFpMQ2IzbEdQa0VyYVNtT3J3bTVVbC12TU9qUE94bnZFMk5kUGZlN29nNTl4UlZzOVEyc3VhaTc2cGZvRTdwQ255cmp1c2prZ1dwNmN5TDI3dWNBSHJyWlpiaVNQZFhxLUpacV93QQ?oc=5",
+        "source": "Barchart.com",
+        "publishedAt": "2026-12-27T20:05:24.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Wealthy Buyers Are Finding Their ‘Spiritual Home’ in the Scottish Highlands - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1Jfak1KTnRNZ3kxVHdQWnkwaUsydEhIVEFqWkN1bGw1TFBVdGtWMjFyYjdtemxvdlhCQ2I1cWxGdVdZMGVmNmkwWExVR3hMaG5SeGtuQVRaRlpFZV9LT09PVDNqRnNPRUd4M21GbDFpSnp6Tmh3R1ZNMDB6VmdqbFJtSy0tbGRDTlM0Rg?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T12:00:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
         "title": "One-of-a-kind Clint Eastwood represented American greatness",
         "url": "https://nypost.com/2026/12/26/business/clint-eastwood-represented-american-greatness/",
         "source": "New York Post",
@@ -1912,38 +1716,6 @@
           "label": "Lean Right",
           "source": "New York Post"
         }
-      },
-      {
-        "title": "US Stock Market: Fed minutes in focus as Wall Street bets on another rate hike in January; what should investors expect? - Livemint",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVFNmUFlWWWk2WWl2S1pSQmJJZ0h5UmtmWFFlUWxJbXotQncxTVA5NzlYa1djMWlzaWJTc2trTDVRcmRrLW0yNjZwaFI5cDA2eUlMdmZ0cTUyZmRJWWlsTTQzdUZMeXpYMTNYampVMjY3MVVQRXQ3SWc4WmR5QTJRU1Q1cmQtNzJwUm9hdHJaT2VxdDNBUXZZdEtHZ1NfbnMyMUJKYThkNF83QzlXMzA1SjhUamxNd1pUVnlhY2FPRGFxNU1LNTQ4SUpVSmZEUUVFQmF6VW1RVmd1MFRFTHF1UktFdnU0dFlJTlFkWEVfTlhrY1FkenFGQk9MYWJQUUNNVnhQVWJvclIyT0lxb1AxWTRySlFMZ9IBmwJBVV95cUxNemZrenRLV3ZDVXcyX3ZTNmJybmsyaklzd0p6SzVBSzZrUDZQLUdDRmtBTlRvWGlVaXZXaWREQk1Wc0wtekxFT1E3bnZQRzUtSnJlY3NMR0RNenJvaE1TRDB0LVNDWWhobXpqR3BYc1RJdFlFYkVGQWJwb1ExLXRITVlpUkdUY2hybndVbF82TVM5d3QteGFVdGx5Zkxwc0VpVGRjeGVsSUphV2stUkVOeXI0YkJTM0I5cTZYXzBXUGJRU0R1bDJiQ1pEaVhGb2VOZ096VHAyd0xNM0lpVUNLczhxek93ZXZhS19jM2VVQlNqRC0xNE1TLUFMYnpxenlMZTQ2bDA4OHJ1a1NuSEhVOHVNM3hLdEVfemxB?oc=5",
-        "source": "Livemint",
-        "publishedAt": "2026-12-27T15:26:17.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "Oil Futures Retreat on Trump Comments, U.S. Stock Build - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlJwT0hMTkhvd01wb1A5NTJMWVg4X2pvbGpJZnFlSjYzOWo1dk1BeGdyR0J4dVNnelUzQ0lSWnh4ZHp6TENTcUpkel9MTWdtM0JOajdjRjctalpWWFl2Y3prb0o0bjFpVmlLdmVZamQ2TWhNa2VvNDByeWFUOGZOMVhzVkRqcmVZMl82NzRYcF84Nl9PQmNCWkt4TkZuN002MDJwYklZOUlzMW1ub2VTQ1BnUzBKSE9yS2c?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-27T10:47:46.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "SpaceX Stock: $10,000 Invested Today Could Be Worth This Much in 10 Years, According to a Wall Street Billionaire - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMHVaR09nNmZYWC1SRklqQXdsYkNMeWlVdDlIcXNBMXJpNF93SnJrQzJ3c29DblBGVEtLcTJwQ2hCbllKQVZsdnJBSnVrUUZJVVdiLTExMzVNbFhvS0VKSUNjODhkbWFMWjk5dnJsSlJjNkJqejVYYTh1Tk1qMlR6bVZtSWoya3BFSTd5WEcwb2hhZ2l1T3cyUXljWXJkX183SXRuNVhzejdjdFU?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-27T09:53:01.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "US Fed minutes in focus as Wall Street weighs another rate hike in January 2027 - The Business Times",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaWN6QkF0NmNtV0xGMVRPbUtVczlCYXQxLXppNWx3dkl6TTlHVTI5QnIxN0N3UWlsR3VNajNLdDVyMElLQTF4bkphcGdKXzZKQWZPRWppdFJ6cTgyTlR6RmlyU3RVME5Fekg3MEN4Q291ZnlwTzFWdWlpRV9iVW42MDNGakJ5R1hyd05YSk9YVjJKRzJxMWFEZl9tQkZ2WVJsbmZVTDd5ZFdkbjkybnc2Vk5PVGNUNWhGcWtpemY5YXppdDlBTi1xUFJPRm5Nd2x1dGFNX24zVUdyWEN1cnVKcWF3?oc=5",
-        "source": "The Business Times",
-        "publishedAt": "2026-12-27T08:58:00.000Z",
-        "category": "financial",
-        "bias": null
       },
       {
         "title": "Iconic California Mexican restaurant shuts down on Christmas Day after parent company stops paying rent",
@@ -2063,38 +1835,338 @@
         }
       },
       {
-        "title": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep. - The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS3JKU2xEOURMWHlqNy1JZl9BelE1Z3FVWEprRDBJaE5RMmZYLU5GNE1VajF2d1RUVzhXQkg2SlNHZUxkcC1sS1hOdjBMWENmSFRBZG1iQjFFc0VVeF9jSzFERDdBN2tudlFxYmpzSDl4bWpBTmJGNEdoNnRtQWV5NGNUSm45ZGo3dTdZZEstY01LNnppbXNIckRuZTBmYTl5dFI4clE1b3dlSkg3T1ozZnMtV1d6VW5Tb3kyUjZOWE4zNkxGM2NYNE9IRjZ1S1NzMmZQX0VFM1dkcU9Mc1BQbk9B?oc=5",
-        "source": "The Motley Fool",
-        "publishedAt": "2026-12-26T22:47:02.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
-        "title": "Major U.S. Stock Indexes Gain; Trump Puts Fate of Chip-Trade Bill in Question - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNUVOZTlBMGwzRHczaTkyTktxMHBaT09nR3pSMi1tUHI0STRRRXFpS3R0UHl6RzJROUtRSUptcDJrb05xSXpHTzFncDZycjFRWEx4NDhqcTJzR1pJWnIySFY0NWJqTk1Rd0htV2Y0a1psZUczVFQ3SERWUHJELVBLVWYxX1o4OUFucUhfREdTVEo2cFBEUG9oX1JQWTBVU1lpbGc?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-26T13:00:06.000Z",
-        "category": "financial",
-        "bias": null
-      },
-      {
         "title": "News Quiz for Dec. 26, 2026 - WSJ",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoTjhZN1hFWkgyam5yZUVFVmdxU3o0dXhIdVg3V2R6VmF1VEpfcjNQTTl2T2pOV3JGVHU4cHZfWlJvRzM0dWNjaUFMUk9EcDVIM3FlamRsUVU1VUNLWUxZRDFxOFIyYlpNM0hBSTFWWWQ?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-26T11:00:00.000Z",
         "category": "financial",
         "bias": null
+      },
+      {
+        "title": "Corporate America Keeps Raising Prices—and Customers Are Paying - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRWxFaUgzNEJKcEItNWJEdTBxQUZuOTBfb0FUUEctc0RPTlZLTC1qbXlQUk12eFhwblVuSjZXb1hsQ2ItZ2swQUh6MThwRjRlSG5hM1B1ZG9wUXpTWWtPSjd0eXVDYzRsTnFlTnd2OFA3cHFFOWhfZlZNZWRBWldiQlE3VlpsV0tWLW1MemJXTGFmZEtkdEVqYTNoZ2UxQTF6elE?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-26T02:00:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFVpeDRJTU5wTEtuQnJHYTVxdlFTRndyOFNqTERUbHpzQ1VzUzJDR2FmME03RU1GZDRPaGZlVFFkOHNhOEhodnlHaTJ4UmdmbUkySExUV3M5cmxhWHpPSkQxVGljcGxiY0ZMTC1ZbmNsOWZzbWNOdUJqZXpQRjZZZzdvZm1hYXVlN193OEtPR1Iyb0FQdEtWOHZER0hZU2dONkRnckdoWnhiM2dHd3l3Rw?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-25T15:19:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS0NSM19ERmdhTm1zZE9VSnNKS0JkSGNmQWloSXN2SHpGT2VqYjFHS2tiZWxHczZEcnViNTdpYTlwUE1WNGx0OXFtamVFbk5wcmFQUUtZYjhFT01ESFR1SjRtR29VWUo0a3NoNXlDTlRrTDdBR21DeWNSQ1RkcmpPMlBNM1luZlJRM0xob2xGU25tbThXM2F2cFQ3ODJtcnNDdXZ5Qndn?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-25T04:15:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Japan’s Record Budget Could Deepen Fiscal Concerns - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck9UMHhsZUhUZU1WMVdBTXI0Q2djMDR4WUlzTFkzVmVFQ2x6XzN0cDZiTnZ2bmhYRXlZS1Qza3Nwdk1JNExrTWNJMDIxX3MwNkRDRTR1a0NSZ0pTOEQweXRtN1BMdU1vaWZoNUNrMEpKN1NyNHB1Vlk2RXVQQk5aMVpMUFJsX3o2aVpudnh4NDI?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-25T00:38:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Basic Materials Roundup: Market Talk - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SWjBBOURtZHgxNjJRN09DTFdVdGRsTE1fVEF4aTVEYjNFcGJLbzg5dXZwRU9iTDNFOG1WUGlrTjYyZk84YURoX1NsUk9ROVEtZ3J5MTB2bWZ2a2tTNHAxaGR4cGxsYnBybnJxV2lLM2VIaGVDN0UxZ1g1aExUdw?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-24T22:32:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Energy & Utilities Roundup: Market Talk - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XeUZRcU40RGJoc1ZhZ3k0bGxrR1lBMVlKeURXbkRVN0VGNl9zeWhGS2VBcWtZYlR5TElES1oyM1hDMXo5VjhEa1ZvTTQ4dDhsRzBIZFh3Qk5lQ0Rsa0s4R3lNdDhEcDhlS19zSjRqWWVPMGtmWXdFTWtrR2dsc2M?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-24T22:31:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Oil Futures End Mixed Ahead of Holiday Weekend - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-24T19:21:00.000Z",
+        "category": "financial",
+        "bias": null
+      },
+      {
+        "title": "Oil Ends Week a Little Higher Amid Simmering Middle-East Risks - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUIzTkQ4a2k2Vk9TN1BlMTFsY0hrd3Y0blBzXzhRS2IzQmdMYW9oaXdmVTlRbHdzOWxBQzBnSGVmVkY0bGowSmZYd2V3WUQ5dFNZREpxVkpkZGxIWXd2dS1sejc0YjNyVzlGLVFBcUpXbl84NVo5Rlg2SjVycnBZMDFFcHJJWWtNSm5QVFpwMzZ1LUZIcTgyVmFfVEFBanQwX0Z5SVpJU25KSjFUeHc?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-24T19:17:00.000Z",
+        "category": "financial",
+        "bias": null
       }
     ],
     "geopolitical": [
       {
-        "title": "Sudan Recalls Its Ambassador to Ethiopia After Border Airstrike",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-28/sudan-recalls-its-ambassador-to-ethiopia-after-border-airstrike",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-28T00:30:38.000Z",
+        "title": "Trump officials have been pressuring Cuba’s leaders to go into exile.",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/trump-officials-have-been-pressuring-cubas-leaders-to-go-into-exile",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T07:54:17.000Z",
         "category": "geopolitical",
-        "summary": "Sudan recalled its ambassador to Ethiopia for consultations following an assault on its eastern border, which the North African nation claimed originated from Ethiopian territories.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Here’s the latest.",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T07:32:07.000Z",
+        "category": "geopolitical",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "US launches military strike against Cuba to eliminate ‘significant’ drone and missile program, Trump says",
+        "url": "https://nypost.com/2026/12/28/world-news/us-forces-launch-military-strike-against-cuba/",
+        "source": "New York Post",
+        "publishedAt": "2026-12-28T07:28:36.000Z",
+        "category": "geopolitical",
+        "summary": "The US has launched a military attack on Cuba after members of the Trump administration warned that the regime's days were numbered.",
+        "bias": {
+          "score": 52,
+          "label": "Lean Right",
+          "source": "New York Post"
+        }
+      },
+      {
+        "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
+        "url": "https://www.foxnews.com/world/us-launches-military-operation-cuba-after-months-trump-pressure-communist-regime",
+        "source": "Fox News",
+        "publishedAt": "2026-12-28T07:17:38.000Z",
+        "category": "geopolitical",
+        "summary": "President Donald Trump ordered a U.S. military operation against Cuba as opposition figures described a population desperate for change amid blackouts.",
+        "bias": {
+          "score": 55,
+          "label": "Lean Right",
+          "source": "Fox News"
+        }
+      },
+      {
+        "title": "Essay | My Son Is Applying to College. Time to Abandon My Dignity. - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVFo5SHVpLUMwZXU3eTJDYkJjbGZaS0d3Q0RWQ1FlejdfWXUtMl9SN3pCTi1aZHVxQ040aGVicGRfLVAxSWRNZFV2NHFhZ25zVG5VTUlSbXJKeUw3SHg5SmpCZl92TWd3RXFvVU1SVnF3OXkwYW1ERHFmdnkxS1JRVXpPUURjVlhCeFhoLTAzY1lPZENIelpIVHFnUW9wV283alBHZEt3?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T07:05:20.000Z",
+        "category": "geopolitical",
+        "bias": null
+      },
+      {
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T07:00:14.000Z",
+        "category": "geopolitical",
+        "summary": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK – with more than a ",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Japan executes 2 death row inmates including 2016 care home killer - CNN",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ2c4Vkl2Q2duUnBNZEFhYVhSbVNEN1FrbmRma3FnTjFJWFZkWURkN2tFUlpIQzlybURza2VERGZDUjZGMGJWdGxiRUdIT0JyVnhnbDdPekZFOERQVEZ0c1hQeW8wSkNJb2k0RkQ1Z05hNXNwWkZwaEhfMzVFMnFIWlVmMA?oc=5",
+        "source": "CNN",
+        "publishedAt": "2026-12-28T06:40:40.000Z",
+        "category": "geopolitical",
+        "bias": {
+          "score": -48,
+          "label": "Left",
+          "source": "CNN"
+        }
+      },
+      {
+        "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+        "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T06:40:12.000Z",
+        "category": "geopolitical",
+        "summary": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or ",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+        "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T06:39:55.000Z",
+        "category": "geopolitical",
+        "summary": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, arrived at a border town on Monday. She faces the death penalty in her homeland.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+        "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T06:27:01.000Z",
+        "category": "geopolitical",
+        "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exil",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T06:14:26.000Z",
+        "category": "geopolitical",
+        "summary": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense ",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
+        "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T06:00:13.000Z",
+        "category": "geopolitical",
+        "summary": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fau",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "A Quest to Undo Extinction",
+        "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T05:48:55.000Z",
+        "category": "geopolitical",
+        "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T05:03:56.000Z",
+        "category": "geopolitical",
+        "summary": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hin",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Russia Frees Beach Soccer Star to Return to Brazil",
+        "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T05:01:09.000Z",
+        "category": "geopolitical",
+        "summary": "In exchange, Moscow secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
+        "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T05:01:08.000Z",
+        "category": "geopolitical",
+        "summary": "One of France’s most popular radio anchors, Nicolas Demorand, became a mental health champion after revealing he had bipolar disorder.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
+        "url": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T05:00:13.000Z",
+        "category": "geopolitical",
+        "summary": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself England’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by ministers after the death of an “inspirational” parent-carer. Matilda Davis, 36, k",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+        "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T05:00:10.000Z",
+        "category": "geopolitical",
+        "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving veh",
+        "bias": {
+          "score": -55,
+          "label": "Left",
+          "source": "The Guardian"
+        }
+      },
+      {
+        "title": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks ‘Within Days’ to Avoid Escalation",
+        "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-28T04:41:42.000Z",
+        "category": "geopolitical",
+        "summary": "Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a confidential letter this month urging direct negotiations “within days” to avert further military escalation, although Tehran has yet to respond to the American overture. The post Vance, Bessent Sent Iran Secret Letter Urging Direct Talks ‘Within ",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
+        }
+      },
+      {
+        "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
+        "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T03:34:55.000Z",
+        "category": "geopolitical",
+        "summary": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+        "bias": {
+          "score": -32,
+          "label": "Lean Left",
+          "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
+        "source": "Bloomberg",
+        "publishedAt": "2026-12-28T02:45:57.000Z",
+        "category": "geopolitical",
+        "summary": "Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, as it’s ‘hostile and insulting’ to China. Bloomberg’s Avril Hong reports. (Source: Bloomberg)",
         "bias": {
           "score": -12,
           "label": "Lean Left",
@@ -2102,16 +2174,49 @@
         }
       },
       {
-        "title": "Vance and Bessent Sent Letter to Iran’s Leaders Seeking Direct Talks",
-        "url": "https://www.nytimes.com/2026/12/27/us/politics/vance-bessent-iran-letter.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-28T00:26:20.000Z",
+        "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-28T03:00:00.000Z",
         "category": "geopolitical",
-        "summary": "The joint letter from early December sought to cut out intermediaries and move beyond the “status quo of neither peace nor war,” U.S. officials said.",
+        "bias": null
+      },
+      {
+        "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+        "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+        "source": "The New York Times",
+        "publishedAt": "2026-12-28T01:58:20.000Z",
+        "category": "geopolitical",
+        "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
         "bias": {
           "score": -32,
           "label": "Lean Left",
           "source": "The New York Times"
+        }
+      },
+      {
+        "title": "Ossoff Draws Wealthy Donors' Interest for 2028 - Newsmax",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzVJZXg1b2o0V2xfVzhVWVZWZ0pCVlNfR1JabnhFMWdSMEltaklPU0RmZ01SSHBtd3d4T0E2elVyV0t3NVZyMDN3VHppQWF4bnpic3F4LXNBVS1idmptX2oyeVktN3NTOTh4ZDFVN0RtYmM1LW1aYzN4eWhaWjhrdlpfWHUyakNqaU9lVjctck1pUnhJb0NWZUxuVF8?oc=5",
+        "source": "Newsmax",
+        "publishedAt": "2026-12-28T01:57:10.000Z",
+        "category": "geopolitical",
+        "bias": {
+          "score": 68,
+          "label": "Right",
+          "source": "Newsmax"
+        }
+      },
+      {
+        "title": "Trump: Iran Is Treading on ‘Very Dangerous Territory’ — Tehran Vows to Continue Nuclear Activity",
+        "url": "https://www.breitbart.com/politics/2026/12/27/trump-iran-is-treading-on-very-dangerous-territory-tehran-vows-to-continue-nuclear-activity/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-28T00:25:22.000Z",
+        "category": "geopolitical",
+        "summary": "President Donald Trump issued a stark warning to Iran on Sunday after the Islamic Republic’s nuclear chief declared that Tehran would press ahead with its nuclear program “stronger than before,” cautioning that the regime was treading on “very dangerous territory.” The post Trump: Iran Is Treading on ‘Very Dangerous Te",
+        "bias": {
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
         }
       },
       {
@@ -2128,59 +2233,17 @@
         }
       },
       {
-        "title": "TUC: government cannot solve cost of living crisis ‘by giving workers real-terms pay cuts’",
-        "url": "https://www.theguardian.com/politics/2026/dec/28/tuc-government-cannot-solve-cost-of-living-crisis-by-giving-workers-real-terms-pay-cuts",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-28T00:01:05.000Z",
+        "title": "Report: Iran Sources Claim Fatalities from Iraq Drone Strike Were IRGC Officers",
+        "url": "https://www.breitbart.com/middle-east/2026/12/27/report-iran-sources-claim-fatalities-from-iraq-drone-strike-were-irgc-officers/",
+        "source": "Breitbart",
+        "publishedAt": "2026-12-27T23:54:40.000Z",
         "category": "geopolitical",
-        "summary": "Andy Burnham must end wage stagnation and ensure workers benefit from economic growth in 2027, union’s general secretary warns Andy Burnham must ensure Britain’s workers benefit from economic growth in 2027, after two lost decades for living standards, the Trades Union Congress (TUC) has warned. TUC research shows that",
+        "summary": "Iranian officials confirmed Tuesday that three Iranian nationals were killed in a drone strike on a vehicle in Iraq on Monday, and all were members of the Islamic Revolutionary Guard Corps (IRGC), a designated terrorist organization. The post Report: Iran Sources Claim Fatalities from Iraq Drone Strike Were IRGC Office",
         "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
+          "score": 78,
+          "label": "Right",
+          "source": "Breitbart"
         }
-      },
-      {
-        "title": "Tony Blair believed Sinn Féin knew about 2004 Northern Bank robbery, Irish archives reveal",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/28/tony-blair-sinn-fein-northern-bank-robbery-irish-archives-reveal",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-28T00:01:04.000Z",
-        "category": "geopolitical",
-        "summary": "Files include note on then UK PM’s meeting with Gerry Adams and Martin McGuinness about £26.5m Belfast raid Tony Blair said Sinn Féin’s Gerry Adams and Martin McGuinness knew about the 2004 Northern Bank robbery during a meeting weeks after the heist, files released to the National Archives of Ireland have revealed. Ab",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
-        "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-28T00:01:04.000Z",
-        "category": "geopolitical",
-        "summary": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with cigarettes, the UK’s top children’s doctor has said. The damage being ",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTE1UZmJvUkhRSExNZjR0V1JHSDZsdXQ3eExUeEhxQnpwdF9scDc3aGFtNjdvNHR4c1YyYVd3SlBaUi1adG1hTEszanhzS3JOUW9MZXdzWGc4dzM2VzBsZnZ3MTI1YXlmcTBpa2VKQm80S2FKNGdCN3lMQ29BMVNRa0FXVG1VcF9ub1dlaWc3c3FUSTA0S1JVZldBM25WXzljZk80QVpmQXZHTWFCSEpCN0g0QkpqT0VmZDRJYVBiWGlSTHVyX3g3OQ?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-28T00:27:38.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXF4UXdzTUxPYndVLTBmcnhoY0dPd2VZVm0xQzlLTnBEOVgyR1RISmVpTUw2aW5IZ0M1UjR3WGdOZ3FaVjlzb2JmYUc5RHl4bUF0VXZacGIyM2NFbENjX1JuYlhLLTFzNkFycV9iY3ZieDdjV09VaWw2YU9VX1hsTmctZG53czBSWC0yMlZuWnJQaDZqbzR4ZlI3RG1TZnh4MGVUdGVTLUJRZTV0RkJPa2xkdUppZ0ZVc2lHU0hybW0?oc=5",
-        "source": "WSJ",
-        "publishedAt": "2026-12-28T00:24:52.000Z",
-        "category": "geopolitical",
-        "bias": null
       },
       {
         "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
@@ -2193,32 +2256,6 @@
           "score": 55,
           "label": "Lean Right",
           "source": "Fox News"
-        }
-      },
-      {
-        "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-        "source": "The Guardian",
-        "publishedAt": "2026-12-27T23:39:54.000Z",
-        "category": "geopolitical",
-        "summary": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday A tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Queensland coast on Monday, the Bureau of Meteorology says, but could still bring fl",
-        "bias": {
-          "score": -55,
-          "label": "Left",
-          "source": "The Guardian"
-        }
-      },
-      {
-        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-27T22:37:54.000Z",
-        "category": "geopolitical",
-        "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
         }
       },
       {
@@ -2248,32 +2285,6 @@
         }
       },
       {
-        "title": "Indian nun who accused a bishop of rape launches a clothing brand",
-        "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
-        "source": "NPR",
-        "publishedAt": "2026-12-27T22:01:16.000Z",
-        "category": "geopolitical",
-        "summary": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
-        "bias": {
-          "score": -25,
-          "label": "Lean Left",
-          "source": "NPR"
-        }
-      },
-      {
-        "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-        "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "publishedAt": "2026-12-27T21:55:31.000Z",
-        "category": "geopolitical",
-        "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-        "bias": {
-          "score": -8,
-          "label": "Center",
-          "source": "BBC News"
-        }
-      },
-      {
         "title": "Trump Reverses Course, Says He Won't Sign Chip Export Bill - Newsmax",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcFIxMGJkTGE0NC13ZUVjT1F4eHh0V0pzaVRZS2VoZVJ0Ui1rWV96YXRtajFkbHotT3RzOU9HNGxVMUFZWXRHVW15LXY0eGt4QlNmM2RFMFVWajBHUTlsVzdoZWQ3S29YcU9SemdRcFUxdVNrNGFsRzhKWG1UTWVRbmdIcF9NeFprMWZ5aU5R?oc=5",
         "source": "Newsmax",
@@ -2283,19 +2294,6 @@
           "score": 68,
           "label": "Right",
           "source": "Newsmax"
-        }
-      },
-      {
-        "title": "Trump Signals He’ll Allow China Chip Curbs to Become Law",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-27T21:40:54.000Z",
-        "category": "geopolitical",
-        "summary": "President Donald Trump signaled he’ll allow legislation that restricts China’s ability to access artificial intelligence chips to become law but won’t sign it, saying it’s “hostile and insulting” to China.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
         }
       },
       {
@@ -2312,19 +2310,6 @@
         }
       },
       {
-        "title": "Will Serbia’s New Government Take On Russia?",
-        "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T21:30:21.000Z",
-        "category": "geopolitical",
-        "summary": "A Sunday election completed a tumultuous political transition, ushering in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
         "title": "Schmitt says US likely to stick with economic sanctions on Cuba",
         "url": "https://thehill.com/homenews/senate/6303159-eric-schmitt-us-economic-sanctions-cuba/",
         "source": "The Hill",
@@ -2335,31 +2320,6 @@
           "score": 6,
           "label": "Center",
           "source": "The Hill"
-        }
-      },
-      {
-        "title": "At Least 21 Killed in Crush Before French Rapper’s Concert in Cameroon",
-        "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T21:06:46.000Z",
-        "category": "geopolitical",
-        "summary": "Fans were lining up to see the rapper Tiakola at a stadium in the capital, Yaoundé, when chaos broke out.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Report: WH Warns Chip Bill Could Lead to World War III - Newsmax",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnJ3YjJoVnY2MUcwcXRCckctWXFmRXJXUUpuMWphSU5rUHdTRWltY0s1RHpIZFNNOXFpbk1leU5pZ3NmUmdNQl9ZS1lJdlFBSEh0TGVWd1VDVDQ5Mk1JdFg2VS1kNEZiX3dwRW5QZEhueE1MemtYUW55eUpKNXpzNGRmY2Z1QXFUeFN3b2pQbVl3RjZpRzNuWGNB?oc=5",
-        "source": "Newsmax",
-        "publishedAt": "2026-12-27T21:06:10.000Z",
-        "category": "geopolitical",
-        "bias": {
-          "score": 68,
-          "label": "Right",
-          "source": "Newsmax"
         }
       },
       {
@@ -2376,29 +2336,15 @@
         }
       },
       {
-        "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
-        "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T20:48:54.000Z",
+        "title": "What to Know about Rising Tensions between the US and Cuba - Newsmax",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVHJrdTAxMHNad0puOWRvOFFqR2VoVVVlSkFUWDNZUzNEYWhvV080YWdSUXRaTHRVUDB0WjA4cVp3NU5MTUZVbE50SzNaT25CZHNMUW8xQi1ITFc4Vk1JeXNOT0FhcDRra1ZETkRyVkQ1b1VxNXlNWHVGZGdRSi0tcThRUk5senR5aG5jYTc3cW95OFMyVXRtWWRMSUxqamVuSkZOSA?oc=5",
+        "source": "Newsmax",
+        "publishedAt": "2026-12-27T21:00:59.000Z",
         "category": "geopolitical",
-        "summary": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
         "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "A Quest to Undo Extinction",
-        "url": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T20:31:08.000Z",
-        "category": "geopolitical",
-        "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
+          "score": 68,
+          "label": "Right",
+          "source": "Newsmax"
         }
       },
       {
@@ -2441,57 +2387,10 @@
         }
       },
       {
-        "title": "Guyana to Decide Whether to Downgrade Cuba Ties After Summit",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-27/guyana-to-decide-whether-to-downgrade-cuba-ties-after-summit",
-        "source": "Bloomberg",
-        "publishedAt": "2026-12-27T19:38:01.000Z",
-        "category": "geopolitical",
-        "summary": "Guyanese President Irfaan Ali said Sunday he will decide whether to downgrade diplomatic relations with Cuba after he meets with regional leaders on Tuesday at US President Donald Trump’s Mar-a-Lago residence in Palm Beach, Florida.",
-        "bias": {
-          "score": -12,
-          "label": "Lean Left",
-          "source": "Bloomberg"
-        }
-      },
-      {
-        "title": "China warns US against attacking Cuba — despite balking at backward, struggling island",
-        "url": "https://nypost.com/2026/12/27/world-news/china-warns-us-against-attacking-cuba-despite-balking-at-backward-struggling-island/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-27T19:35:16.000Z",
-        "category": "geopolitical",
-        "summary": "China has warned the US against taking military action in Cuba — although Beijing has previously balked at how backward the communist regime is and about the hassle of helping the struggling island nation.",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "Sudan Says Paramilitaries Launched Cross-Border Attack From Ethiopia",
-        "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html",
-        "source": "The New York Times",
-        "publishedAt": "2026-12-27T19:34:21.000Z",
-        "category": "geopolitical",
-        "summary": "The attack followed weeks of warnings about a military buildup by the Sudanese paramilitaries, known as the Rapid Support Forces, inside Ethiopia’s border.",
-        "bias": {
-          "score": -32,
-          "label": "Lean Left",
-          "source": "The New York Times"
-        }
-      },
-      {
-        "title": "Oil Falls After Trump Rules Out Immediate Military Action Against Iran - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdUVpeWgzRHZXSU9OYmtPT0JCUjJIVm14eUVVRFNmVnJIOFgycWlGX2QwZzBvTHdhcmlrUFR3UkdJMndfOVlfUDNDczZpMmkzNVZQYzRFV0NJeDQxcTRnZ3pOQ2VXVnRXaDZBTVYyeDc0czJGbHNGbVhfZWpwSWFSUWJyZVJaSmh5LV9NSi02dGZsd2lDVXVLRGN1b1VUV1RkSTEyTmppMmZ3aUZhc0hFcHB6S09oTzF6a0JvcERDYktGcE9yN2Q2SjBObXYtZGc?oc=5",
+        "title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’ - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGlSSDI2Yi1SX18xQWZVc0pqeVJOV2dQbDhLUVRoZktIVTFaQ3FZMnl2Z3pFNXYtdFUwXzZ3bnIwcnBNRHpraG9ZYW1NZldEd1I1WWx2TVpBb1o5Uk9rdkd3M0xacERTdUhiYk01X3lYVUNVZW1SWnRpWW81WHF6ekxWSks1YmlJbDJobFhkZGtBUTF6ZHZzM2JxMGlkNFJhdFdmTE10RXFpLXBYSnV0dFZn?oc=5",
         "source": "WSJ",
-        "publishedAt": "2026-12-27T23:49:44.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "Breaking | Trump won’t sign ‘misguided’ China chip bill but will let it become law - South China Morning Post",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXBtekt3RVNVMzFwTjBFQ2x6R1ZocjFZeFUzRXFEWlp5eFF5NU1QVVE5b0ljQlV0dmFSNHgzc2NIdndVNV94NmpYOW15ZG9icU81Y0F4NzdGMWsyaGtFN0RCQ3kxNHNuWU1DYVZFYXEwRnpzMXdNM0x1YXRSYldoUlBWLUJKYTFzZEVGZWxjQzcyZXh6WUdHQlN2S3h6SlpHeU5MamU3R2J2UEpveHNWZ0RzRU1rWDBfQ3NNRjB2X19tNXdG0gHEAUFVX3lxTFB0VkYybUNVbjg1b2k1eEdaVGhYems3YkVMcXVVUl9sSVdveHp1SUkySDVmRjgyMWp3UC1FbEVDVjBEV3Q5VDctakpWYUljX0otMTJ6VTNCT3ZVX1BZNFBoQTV6RXdMU3c4dmY0dTF2TVI1WFdTb3JfaG1SRkhjTVVfeTVsalp4MXFuR0VLanJ6WS1CSXB6Z2tWX1FTQzFpV0x5Nm1lUnllQkw2R1JwVVhQY3o4dHhmUkxpeG9vajcxWFptMkI?oc=5",
-        "source": "South China Morning Post",
-        "publishedAt": "2026-12-27T22:04:26.000Z",
+        "publishedAt": "2026-12-27T21:31:22.000Z",
         "category": "geopolitical",
         "bias": null
       },
@@ -2504,45 +2403,6 @@
         "bias": null
       },
       {
-        "title": "‘Kamikaze drones’ in Cuba could reach as far as NYC, but threat level is low: experts",
-        "url": "https://nypost.com/2026/12/27/world-news/kamikaze-drones-in-cuba-could-reach-as-far-as-nyc-but-threat-level-is-low-experts/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-27T18:47:21.000Z",
-        "category": "geopolitical",
-        "summary": "Cuba could have an army of Iranian-made \"kamikaze drones\" capable of reaching as far north as New York City, but experts doubt Havana's aging military could pull off a successful strike with them.",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "China completes US trade barrier probes, holds back findings",
-        "url": "https://nypost.com/2026/12/27/business/china-completes-us-trade-barrier-probes-holds-back-findings/",
-        "source": "New York Post",
-        "publishedAt": "2026-12-27T18:26:28.000Z",
-        "category": "geopolitical",
-        "summary": "China said Sunday it had wrapped up two investigations into US trade barriers but did not disclose its findings, keeping Beijing’s next move open.",
-        "bias": {
-          "score": 52,
-          "label": "Lean Right",
-          "source": "New York Post"
-        }
-      },
-      {
-        "title": "Future of US military assistance to Israel in doubt with Trump threats",
-        "url": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
-        "source": "The Hill",
-        "publishedAt": "2026-12-27T17:00:00.000Z",
-        "category": "geopolitical",
-        "summary": "Correction: A previous version of this article incorrectly stated the voting position of Rep Lois Frankel. It has been updated. The military and security relationship between the U.S. and Israel is on the brink of a major transformation amid deepening negative feelings about Israel among American voters, with President",
-        "bias": {
-          "score": 6,
-          "label": "Center",
-          "source": "The Hill"
-        }
-      },
-      {
         "title": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
         "source": "WSJ",
@@ -2551,18 +2411,10 @@
         "bias": null
       },
       {
-        "title": "Secret Air Force study finds US vulnerable to a China war and unprepared for Trump’s Iran foray: report - The Independent",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTVpERVJuNG9aNDdOLUhqLUxGY29Kc2tHellweEhJS0U1OUlZMUVqa0VncS1MalhSQjN2azN2M2hvbXhnUk8xSUF0bGVnbllPcHdObmRmejdIaDFlaGVfOWt5dHVtQmRUTm1JdXFoX0pXUWpBSjVGNExHUEsxVm5sQ2JqdGtJd1dETTFFMHlHcHhfS3RFTG9zdjkwcWhTRGxLN2F4RF9pOFgzdms1SkpLR1F3?oc=5",
-        "source": "The Independent",
-        "publishedAt": "2026-12-27T18:19:00.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjM0SjhCMlhWLWQyMEUyek9qU0NZX1ktT2psTXhCV3QwenN2ejVIZDU2OTNqUzhNQWlnSUhnVUlEVDMtZDZ2UWhuSk9BT3NjS1NGVU5qb2taME5zRUQwdEh4Y2JvU0R6bEN1dV90dVpmckJKcUVvQ2pNMkt4bjl2MnpBaWdubTl2N3NhWFRuRGRrMHRGa08zLVo4QjNEd0JJZU1z?oc=5",
+        "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONUtNYVVIQnEwUF8zaGtzb01WZm1IdEtBSDdUZkdfXzdNdkpJZTVudXNjMkpiVXNWV3BMa3Q5b2t4dFNiQkU4YVhXTngtdmRKVzJNcWVucUlCa1hyZHZXRWs2S1JwMzRoOUpfX1pPckRyd09BdGxxWldGRnMxUXM1WFF2alprcGNCRTRTM19HS2NCVFJURTlERVpPNklKQW9mNEE?oc=5",
         "source": "WSJ",
-        "publishedAt": "2026-12-27T15:31:28.000Z",
+        "publishedAt": "2026-12-27T15:31:26.000Z",
         "category": "geopolitical",
         "bias": null
       },
@@ -2575,34 +2427,18 @@
         "bias": null
       },
       {
-        "title": "Rezaei: Iran to Foil US Plots against Ties with Iraq - Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajNoTUlab0EzQ0c0bldYVVFGTVd2QVFqR0NpQkZzc05oNlpnUVdlTzlGRXgwRllUVGszS0JzODVOaFc3VlZXVDFjS1ZWREVoWW42U3ZnSWY4blE4WFp6R1ktLWpTdFFYYmVhOXBuZXJYUzNmYVBmb0Jhd0N3cGc5YkpibEJuWVpWRHgxdU1mcjlEZjVueGZTTzdrRWhnVU9sSHNFQWJOVdIBrAFBVV95cUxOMVUxcmNlWmFhdDRWOXdaaFZDSFg5TTR0UDExUE9odkRDdGVmVGNOd212ZU83WWJ5WHJrU1lnaWY2b05HZE1FMHlVaWNkUmw2Q0R6cUZBTEhXcXRxNWJhY3ZCUkU0Q2VvLVVaNUNRWmdsNWNsYnM0b0dnaHpsMGxVS1pTVEVoQzJEWlhiU1d4QUhhc01rSlhHdWpRS0V4aDJoZTJyaG1pVUhFWm1B?oc=5",
-        "source": "Tasnim",
-        "publishedAt": "2026-12-27T08:27:43.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "Iran Backs Cuba, Condemns US Threats - Tasnim",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV0d1MUEycXFTRHRwNzlOcWswWmdGekFQeEwtMExVbFFoU0FGQ3lSOHkxRjNITzFNcnU4Ykwtajk4bkxhYWI1ajJKc29DT2JZUDN1cGRUVHlueFM3T1BGV2dHd0UxX3gtZUVQMFlFNWZYR3NJa1lIaWlrem5pZ09pZVpRaDVteXZNOUdiX2dhekF2Z9IBlwFBVV95cUxOYnVXWFc2NFF4bnlYUlJRVlBXUkhudzJVMnVmdzlMYWdGS25YYVFGend5SXBzQ3FSejNfdjhZRzZVbjRLaDJPMl9fNzZwRVQ0UEhRWXhIdTFNcWRYOTc1dWhmOEs1ZVdQeG5uSV9wb3ZFa0pXZEVNRDVvSkNBcXVLNjJheGZkQmI4UlVXVXlXTVRpeWVENmtr?oc=5",
-        "source": "Tasnim",
-        "publishedAt": "2026-12-27T06:42:36.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
-        "title": "Jensen Huang Resignation: Kress Interim, China Unproven - shattered.io",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0g0UTQ3WUlLdE9LVDFFdFgxTzB0T1Z3NE00VHNxRi14dlpxUFpqRUlvcS1MeXVPUDc5MnRlYld6c0lrbjQ5X3kySlhzN3JDMFJFM1lWcDlxZGhjNXBMTVdJLWVSampkTjZYNzA0Ymp6YkF0VjlDaXJYd0ZYc3VadE1LSlJYOWpyLWZuamI3M28zRmZ0OXlxYU5WbWVoYTRjRFIyZjZRQQ?oc=5",
-        "source": "shattered.io",
-        "publishedAt": "2026-12-27T06:23:44.000Z",
-        "category": "geopolitical",
-        "bias": null
-      },
-      {
         "title": "See How China’s Navy Is Advancing in the Pacific - WSJ",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTDNWUXNSSVRMWFQ1V1phNVEwRHJqcy1UVnZtVE5ldEQ1WE9PbmRqcEZ6UUEycHlaLUR0d0FRcjZoeDRsU2dqSU90eWRjb1pVRmtCSE1lYzctSGVZQmlTUlhpbnZlcDhVUlV2NVFKalNXTGlLc3Q3V3JpbjZoT0F3cmRUV1pxSm42UVUwejljMko?oc=5",
         "source": "WSJ",
         "publishedAt": "2026-12-27T03:00:00.000Z",
+        "category": "geopolitical",
+        "bias": null
+      },
+      {
+        "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjM0SjhCMlhWLWQyMEUyek9qU0NZX1ktT2psTXhCV3QwenN2ejVIZDU2OTNqUzhNQWlnSUhnVUlEVDMtZDZ2UWhuSk9BT3NjS1NGVU5qb2taME5zRUQwdEh4Y2JvU0R6bEN1dV90dVpmckJKcUVvQ2pNMkt4bjl2MnpBaWdubTl2N3NhWFRuRGRrMHRGa08zLVo4QjNEd0JJZU1z?oc=5",
+        "source": "WSJ",
+        "publishedAt": "2026-12-27T02:00:00.000Z",
         "category": "geopolitical",
         "bias": null
       },
@@ -2623,10 +2459,10 @@
         "bias": null
       },
       {
-        "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left - WSJ",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONUtNYVVIQnEwUF8zaGtzb01WZm1IdEtBSDdUZkdfXzdNdkpJZTVudXNjMkpiVXNWV3BMa3Q5b2t4dFNiQkU4YVhXTngtdmRKVzJNcWVucUlCa1hyZHZXRWs2S1JwMzRoOUpfX1pPckRyd09BdGxxWldGRnMxUXM1WFF2alprcGNCRTRTM19HS2NCVFJURTlERVpPNklKQW9mNEE?oc=5",
+        "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakhpUEtRblFJVHZHUURaOWZHbUlVcFV3R1Q0bWh5dXRqNURmbGpJdFVJeHBpd2Y0MlVNQ2J6Xzl5ZUFlSF9xRHlDbXVvbFp6cXVkVFZQc0ViZjFDWndSZVVpN0pjV0lqSnNBWkFWZ3BXaV9UZWI2T2R5WV9oaDNGY3c4bno3VVhL?oc=5",
         "source": "WSJ",
-        "publishedAt": "2026-12-26T03:00:00.000Z",
+        "publishedAt": "2026-12-26T08:00:00.000Z",
         "category": "geopolitical",
         "bias": null
       }
@@ -2640,6 +2476,30 @@
     {
       "source": "Washington Times:geopolitical",
       "error": "HTTP 403 for https://www.washingtontimes.com/rss/headlines/news/world/"
+    },
+    {
+      "source": "google-news:ai",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=AI%20regulation%20OR%20AI%20safety%20policy&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "google-news:financial",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=stock%20market%20today&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "google-news:political",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=site%3Anewsmax.com%20politics&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "google-news:political",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=US%20politics&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "google-news:economic",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=US%20economy%20inflation%20Federal%20Reserve&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "source": "google-news:financial",
+      "error": "HTTP 429 for https://news.google.com/rss/search?q=site%3Acnn.com%20business&hl=en-US&gl=US&ceid=US:en"
     }
   ]
 }
